@@ -9,8 +9,7 @@
 **Class:**  
 Bard
 
-**Level:**  
-1
+**Starting level:** 1
 
 **Origin/Home:**  
 Iroware Heights near Yhey (mountainous region)

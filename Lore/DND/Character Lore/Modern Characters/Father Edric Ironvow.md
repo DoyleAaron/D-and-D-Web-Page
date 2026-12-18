@@ -22,3 +22,5 @@ Edric could be recruited by framing the mission as resistance against infernal c
 ## Notable Quote
 
 > "Tyr's work is not for sale."
+
+[[Character Lore/Campaign One/The lake expedition|Ships and allies]] · [[Sessions/Notes/Session 24 Notes|Session 24]] · [[Character Lore/Beasts & Creatures/The Spehlina|Fate of the last guardian]]

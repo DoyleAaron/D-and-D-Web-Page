@@ -88,7 +88,7 @@ The nearest settlements know Plalisle Den as an old mine, possibly haunted. Few 
 ## Connections to Balthazar
 
 ### Who Was Balthazar?
-Balthazar was a wizard of immense power who lived during or shortly after the post-Tharnic chaos. His works include:
+Islefield remembered Balthazar as a wizard of immense power. The Eye Chamber later revealed the older name of the soul of Etheryia, [[General Lore of Dayner/Religion/Gods of Dayner/Gaia|Gaia]]. The works attributed to Balthazar include the following.
 - **The Chart of the Threefold Way** (the codex protected here)
 - **Compass of Safe Passage** (also recovered from the Den)
 - Various magical artifacts "gifted" to worthy individuals

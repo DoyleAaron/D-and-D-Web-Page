@@ -22,3 +22,5 @@ Harlan was one of the captains available to support the party's lake operation a
 ## Notable Detail
 
 Harlan calls Captain Kirk "old barnacle" and treats their long friendship as both a burden and an obligation he would never abandon.
+
+[[Character Lore/Campaign One/The lake expedition|Ships and allies]] · [[Sessions/Notes/Session 24 Notes|Session 24]] · [[Character Lore/Beasts & Creatures/The Spehlina|Fate of the last guardian]]

@@ -1,4 +1,3 @@
-
 **Name:** Amdir Aeristel
 
 ![Amdir](/static/images/Amdir.jpg)
@@ -9,8 +8,7 @@
 **Class:**  
 Wizard
 
-**Level:**  
-1
+**Starting level:** 1
 
 **Origin/Home:**  
 Shercam Forest but was banished and now resides in the small town of Ansdale
@@ -59,3 +57,17 @@ Amdir is sly and calculating, always several steps ahead in both conversation an
 - **Exiled Elegance:**  Though stripped of title, Amdir still carries himself with noble poise. His robes are immaculate, his posture regal, and his disdain finely sharpened.
     
 - **Shadow-Touched Mind:** Long exposure to necromantic forces and eldritch tomes has left subtle marks—he sometimes speaks to things others cannot see, and the dead seem oddly drawn to him.
+
+## Campaign One
+
+Amdir stopped Tearitus burning the warehouse, solved the counterweight with dead bats and offered his pendant at Plalisle. His friendship with Aric began on escort duty. He found Adrian and Liora's correspondence about Balthazar's gifts in Darwaeton.
+
+Liora gave him a grimoire and the Queen a Cloak of Displacement. Amdir survived death saving throws on the lake. The Islefield commission temporarily lifted the travel restrictions affecting him and Morjor.
+
+[[Sessions/Notes/Session 4 Notes|Session 4]] · [[Sessions/Notes/Session 12 Notes|Session 12]] · [[Sessions/Notes/Session 14 Notes|Session 14]] · [[Sessions/Notes/Session 27 Notes|Session 27]]
+
+## The envoy
+
+Amdir helped [[Character Lore/Modern Characters/Lady Envoy Myrelle|Myrelle]] in hopes of gaining entry and standing in Kluimont. In Darwaeton he learned that Bram also worked for her, the Queen suspected the clerk of treason and the envoy wanted the Trinity pieces delivered to Lavalto's purebloods.
+
+[[General Lore of Dayner/History/Recovered Books and Tomes/Mirelle's Correspondence|Mirelle's Correspondence]]

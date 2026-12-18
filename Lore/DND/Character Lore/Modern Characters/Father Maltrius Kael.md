@@ -37,3 +37,8 @@ Serves as spiritual authority for those vampires who follow infernal paths. Cond
 ## Notable Quote
 > "Hell does not ask for faith. Hell offers contracts. I find the clarity... refreshing."
 
+## Campaign One
+
+Vampires acting for Maltrius took [[Character Lore/Player Characters/Tarth|Tarth]] at night. Maltrius wiped the party's memory of the diplomat. His brood also held Liora at Blackthorn House. The party rescued her on their second attempt.
+
+His worship of Asmodeus sent infernal energy through the volcanic springs. The last guardian of [[Kingdoms/Lavalto/POI/Lavalto Lake|Lavalto Lake]] absorbed it for decades. Varin cleansed the lake after the creature died in [[Sessions/Notes/Session 25 Notes|Session 25]].

@@ -92,3 +92,9 @@ The free population is predominantly human and elf, with smaller dwarf, half-elf
 - Prison treatment includes common lashings, deaths recorded as sentence complications, and deliberate public avoidance by free residents.
 - The copper dragon in the Iroware Heights has not attacked Resross in living memory. Its exact relationship to Guatpool's offerings remains flexible.
 - The Ossian Vault lies roughly six miles from Resross along a narrow branch from the Heights road.
+
+[[Sessions/The Ossian Vault|The vault expedition and the three questions]] · [[Sessions/Notes/Session 30 Notes|Session 30]]
+
+[[Character Lore/Campaign One/Shops and keepers|Shops, inns and shrine keepers in Resross]]
+
+[[Character Lore/Campaign One/Resross market|Resross shops, prices and services]] · [[Character Lore/Campaign One/Shops and keepers|Shopkeepers along the route]]

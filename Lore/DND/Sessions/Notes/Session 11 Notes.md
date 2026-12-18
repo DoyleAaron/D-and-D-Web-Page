@@ -1,3 +1,5 @@
+# Session 11 · Three questions and shared nightmares
+
 ## **1. Accepting Liora’s Offer**
 
 - The party returns to **Liora** and formally **accepts her proposed job**.

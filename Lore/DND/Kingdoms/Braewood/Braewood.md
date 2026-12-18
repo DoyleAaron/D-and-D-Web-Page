@@ -1,4 +1,3 @@
-
 ## General Overview
 ### Geography & Climate
 
@@ -18,3 +17,7 @@
 - **Human Majority & Racial Tensions**
     - Humans form the **vast majority** of Braewood’s population. Other races are legally permitted, but prejudice runs high, particularly in **northern frontier** towns.
     - Elves and dwarves with strong ties to trade or government usually fare better, but half-orcs, tieflings, and other “less accepted” races may face real hostility in certain regions.
+
+## The crown in March 1225
+
+Queen Maera named Bram Stone as a traitor and backed the search for a Chosen of Balthazar in [[Sessions/Notes/Session 21 Notes|Session 21]]. Braewood also shared the bounty for the final Spehlina with Darwaeton. [[Character Lore/Modern Characters/Aldec Tyne|Aldec Tyne]] paid it on [[Calendar/1225-03-14|March 14]]. The queens' meeting was scheduled for [[Calendar/1225-04-23|April 23]].

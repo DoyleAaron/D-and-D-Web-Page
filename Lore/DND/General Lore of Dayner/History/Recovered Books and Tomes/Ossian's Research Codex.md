@@ -29,7 +29,7 @@ The Eye Chamber's Sight offered each visitor a permanent one-use opportunity to 
 
 ## Why the Codex Matters
 
-Before the codex was recovered, Balthazar could be understood as an ancient wizard who created powerful artefacts. Ossian's work changes that scale: Gaia is described as the earth made capable of acting, creating, and speaking through a name known in the modern age as Balthazar.
+Before the codex was recovered, Balthazar could be understood as an ancient wizard who created powerful artefacts. Ossian's work changes that scale: Gaia is described as the soul of Etheryia, the whole planet that includes Dayner. See [[General Lore of Dayner/Religion/Gods of Dayner/Gaia|Gaia and the Threefold Way]].
 
 The codex also turns the Threefold artefacts from unrelated treasures into one deliberate system.
 

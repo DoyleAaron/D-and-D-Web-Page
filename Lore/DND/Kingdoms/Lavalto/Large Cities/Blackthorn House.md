@@ -6,8 +6,8 @@
 |---|---|
 | **Type** | Noble manor estate |
 | **Region** | Lavalto approach road, outside Darwaeton |
-| **Current Occupants** | Valdris vampire household and collared servants |
-| **Status** | Active threat node |
+| **Household at the time of the rescue** | Valdris vampire household and collared servants |
+| **Status** | Liora rescued, basement golem destroyed |
 
 ---
 
@@ -24,11 +24,11 @@ The household uses controlled human servants wearing rune-etched metal collars. 
 - **Attic:** Sealed storage, occult traces, hidden trunks
 - **Basement:** Cells, ritual spaces, blood channels, secure vault
 
-## Role in Current Arc
+## The rescue
 
-- Base of operations for vampire raids linked to recent Darwaeton incidents.
-- Source location for intelligence on Maltrius-linked pressure operations.
-- Possible recovery site for enchanted items and control-collar evidence.
+Mayor Adrian pointed the party here after Liora disappeared. On their first attempt the household ambushed them. They escaped through a broken window. Varin scouted in fly form before the second entry. The party used the rear entrance, sunlight and radiant magic to reach the basement. They destroyed the guarding golem and freed Liora. The rescue left Maltrius's wider network active.
+
+[[Sessions/Notes/Session 22 Notes|Session 22]] · [[Sessions/Notes/Session 23 Notes|Session 23]] · [[Calendar/1225-03-07_to_03-13|March 7–13, 1225]]
 
 ## Notable Detail
 

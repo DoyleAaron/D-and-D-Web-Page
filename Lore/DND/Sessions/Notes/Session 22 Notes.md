@@ -2,6 +2,8 @@
 
 ## Return to Darwaeton
 
+- On the coast road the party fought and defeated Volcanic Screechers before reaching the shore.
+
 - The party returned to Darwaeton after the royal audience in Braewood.
 - They went looking for Liora, expecting to follow up on the Queen's payment and the growing vampire threat.
 - Instead, they learned that Liora had been captured by vampires.

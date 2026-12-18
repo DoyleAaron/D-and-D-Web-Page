@@ -11,7 +11,7 @@
 ## Claiming the Reward
 
 - The party claimed the 10,000 gp reward for completing the Spehlina mission.
-- The payment was handled through the crown's local representative, with the money available for the party to split and spend.
+- On March 14, Aldec Tyne settled the bounty on behalf of the city and the crown, with the money available for the party to split and spend.
 - The victory strengthened the party's standing with Braewood and Darwaeton.
 
 ---

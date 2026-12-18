@@ -10,6 +10,7 @@
 | **Age** | Late 40s |
 | **Race** | Human |
 | **Location** | Sheyton, Braewood |
+| **Fate** | Killed beneath the church on [[Calendar/1225-02-10|February 10, 1225]]. The surviving captives went free when the pendant lost its hold. |
 
 ---
 

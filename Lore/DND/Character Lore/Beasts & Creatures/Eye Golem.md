@@ -23,3 +23,5 @@ Unlike a simple guardian, it adapted to repeated attacks. Methods that worked on
 - Adapted its defences against repeated forms of damage.
 - Suppressed magic within its gaze.
 - Contained a cracked Arcane Lens that retained part of its adaptive power.
+
+[[Sessions/The Ossian Vault|The vault expedition and the three questions]] · [[Sessions/Notes/Session 30 Notes|Session 30]]

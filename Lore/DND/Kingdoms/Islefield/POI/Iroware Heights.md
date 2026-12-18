@@ -60,3 +60,5 @@ One abandoned mining complex was later occupied and transformed by **[Valdrek Os
 
 - The simplest interpretation is that one copper dragon accounts for sightings and Guatpool's attacks, but additional dragons can be introduced later if needed.
 - Use Iroware as the formal geographic name and Ironwarf as a well-established local or historical variant rather than treating them as separate ranges.
+
+[[Sessions/The Ossian Vault|The vault expedition and the three questions]] · [[Sessions/Notes/Session 30 Notes|Session 30]]

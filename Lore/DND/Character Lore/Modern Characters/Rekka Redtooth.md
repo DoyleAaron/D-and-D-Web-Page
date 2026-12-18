@@ -21,3 +21,9 @@ Rekka was willing to join the Spehlina operation without payment if Varin approv
 ## Notable Quote
 
 > "Bahamut says protect the innocent, and that thing is a prisoner!"
+
+## Campaign One
+
+Varin saved Rekka during the statue job in Tidewatch in [[Sessions/Notes/Session 15 Notes|Session 15]]. After the losses at sea he entrusted her with 1,000 gp for the surviving goblins and dwarves in [[Sessions/Notes/Session 19 Notes|Session 19]].
+
+[[Character Lore/Campaign One/The lake expedition|Ships and allies]] · [[Sessions/Notes/Session 24 Notes|Session 24]] · [[Character Lore/Beasts & Creatures/The Spehlina|Fate of the last guardian]]

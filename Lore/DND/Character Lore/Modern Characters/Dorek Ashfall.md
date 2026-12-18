@@ -17,3 +17,5 @@ Dorek Ashfall is the quiet tracker of the Driftwood Four. He specializes in aber
 ## Spehlina Mission
 
 Dorek had studied the Spehlina from a distance and understood that it was an aberrant, corrupted guardian rather than a normal predator. He was privately sympathetic to saving it, though he followed Seyla Vane's lead and rarely volunteered his opinion.
+
+[[Character Lore/Campaign One/The lake expedition|Ships and allies]] · [[Sessions/Notes/Session 24 Notes|Session 24]] · [[Character Lore/Beasts & Creatures/The Spehlina|Fate of the last guardian]]

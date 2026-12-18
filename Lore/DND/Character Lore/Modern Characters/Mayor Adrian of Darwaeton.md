@@ -54,3 +54,7 @@ Amdir discovered written notes exchanged between Adrian and Liora, referencing o
 ## Notable Quote
 
 > "Welcome to our library. Darwaeton has always valued knowledge—it is, after all, the currency that never depreciates."
+
+## Campaign One
+
+When the party returned from the royal audience and found Liora missing, Adrian told them where she had last been seen. The lead took them to Blackthorn House. They rescued her on their second attempt. [[Sessions/Notes/Session 22 Notes|Session 22]] · [[Sessions/Notes/Session 23 Notes|Session 23]]

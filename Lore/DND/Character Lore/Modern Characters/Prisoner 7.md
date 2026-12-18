@@ -55,3 +55,5 @@ The Warden has requested guidance from Crown intelligence. No response yet.
 *Recorded fragment from 1080 C.C.:* "I was a smith. I made beautiful things. Then the tunnel collapsed and we had nothing. Nothing but each other. And... and the Tharnics we'd captured. We were so hungry. So hungry. And He whispered that hunger could be holy. That if we ate enough... we'd never be hungry again. He lied. He always lies. We're still hungry. We'll be hungry forever."
 
 *Most recent screaming (three nights ago):* "THE DOOR THE DOOR THE DOOR IT REMEMBERS IT REMEMBERS IT REMEMBERS HE'S WAKING UP THE HOLLOW FATHER REMEMBERS HIS CHILDREN AND HE'S CALLING THEM HOME—"
+
+[[Sessions/The Ossian Vault|The vault expedition and the three questions]] · [[Sessions/Notes/Session 30 Notes|Session 30]]

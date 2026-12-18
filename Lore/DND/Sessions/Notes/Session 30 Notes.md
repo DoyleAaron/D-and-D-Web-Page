@@ -45,7 +45,7 @@ The Eye Chamber contains Ossian's Research Codex, which reveals the vault's deep
 - The act of hiding them forced even Gaia to lose exact knowledge of where they rested.
 - Gaia made the Eye as a companion and watcher.
 - Ossian identifies the Eye as Avethis.
-- The central reveal: **Gaia is Balthazar**.
+- **Gaia is Balthazar**. The mage of Islefield is one appearance of the soul of Etheryia. Dayner is a country on that planet. See [[General Lore of Dayner/Religion/Gods of Dayner/Gaia|Gaia and the Three]].
 - Ossian's final clue points toward records of Gaia beneath Islefield, in a sealed lower archive.
 
 ---

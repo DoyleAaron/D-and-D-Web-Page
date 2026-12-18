@@ -4,6 +4,7 @@
 |---|---|
 | **Domains** | Justice, protection, honour, metallic dragons |
 | **Alignment** | Lawful Good |
+| **Divine Rank** | 10 - Lesser deity (D&D numerical ranking used for Dayner) |
 | **Symbol** | A platinum dragon's head in profile |
 | **Worship Centres** | Sord, scattered temples and military chapels |
 

@@ -58,3 +58,9 @@ After the party defeated Father Halden, Liora granted them their three questions
 ## Notable Quote
 
 > "Gold loses value. Favors are forgotten. But a question truthfully answered? That is a debt that cannot be repaid with lies."
+
+## Campaign One
+
+After Halden's defeat she gave Varin a holy-water focus, Amdir a grimoire and Morjor a claw insignia. A blood pact bound both sides to secrecy. She offered 5,000 gp towards a 15,000 gp locator for a Chosen of Balthazar.
+
+When the party returned to Darwaeton, Liora was missing. Mayor Adrian traced her last movements. A second assault on Blackthorn House brought her out alive. She arranged the crown's contribution. The scroll was due on [[Calendar/1225-03-31|March 31]].

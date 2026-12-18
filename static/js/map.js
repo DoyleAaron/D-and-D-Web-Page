@@ -60,9 +60,9 @@ const MapModule = (function() {
           population: 220000,
           leader: 'King Tarvin Braeden IV',
           leaderTitle: 'King of Braewood',
-          wealth: 5,
+          wealth: 3.5,
           military: 5,
-          happiness: 4,
+          happiness: 3.5,
           description: 'The grand capital of Braewood, seat of King Tarvin Braeden IV. A massive walled city that serves as the military, political, and economic heart of the kingdom.',
           file: 'Kingdoms/Braewood/Capital/Braewood City.md',
           x: 80.2, y: 42.9
@@ -77,8 +77,8 @@ const MapModule = (function() {
           leader: 'Lord-Regent Hallovar Greythorne',
           leaderTitle: 'Lord-Regent',
           wealth: 4,
-          military: 4,
-          happiness: 3.5,
+          military: 4.5,
+          happiness: 4,
           description: 'A major administrative hub in southern Braewood, known for its merchant courts and strategic position.',
           file: 'Kingdoms/Braewood/Large Cities/Eaveton.md',
           x: 76.9, y: 66.3
@@ -90,9 +90,9 @@ const MapModule = (function() {
           population: 80000,
           leader: 'Lord-Marshal Caelric Ironward',
           leaderTitle: 'Lord-Marshal',
-          wealth: 3.5,
+          wealth: 3,
           military: 5,
-          happiness: 3,
+          happiness: 3.5,
           description: 'The military heart of Braewood, home to the War College and the kingdom\'s largest standing garrison.',
           file: 'Kingdoms/Braewood/Large Cities/Mortling Stronghold.md',
           x: 68.3, y: 40.5
@@ -104,9 +104,9 @@ const MapModule = (function() {
           population: 90000,
           leader: 'Lord-Governor Callum Westmarch',
           leaderTitle: 'Lord-Governor',
-          wealth: 4.5,
-          military: 3.5,
-          happiness: 4,
+          wealth: 4,
+          military: 4.5,
+          happiness: 4.5,
           description: 'A prosperous bridge city controlling vital crossings, known for trade and diplomacy with Kluimont.',
           file: 'Kingdoms/Braewood/Large Cities/Phine.md',
           x: 53.8, y: 16.4
@@ -120,9 +120,9 @@ const MapModule = (function() {
           population: 14000,
           leader: 'Magistrate Vorn Hallas',
           leaderTitle: 'Magistrate',
-          wealth: 3.5,
-          military: 4.5,
-          happiness: 2.5,
+          wealth: 4,
+          military: 4,
+          happiness: 3,
           description: 'Northern checkpoint city guarding the Iron Gate. A hard frontier town with strong dwarven influence.',
           file: 'Kingdoms/Braewood/Medium City/Barge.md',
           x: 71.5, y: 24.6
@@ -137,7 +137,7 @@ const MapModule = (function() {
           wealth: 4.5,
           military: 3.5,
           happiness: 3,
-          description: 'Major trade crossroads between the capital and southern settlements. Home to the mysterious Red Scarves.',
+          description: 'Major trade crossroads between the capital and southern settlements. Home to the mysterious Red Scarves. About 14,000 people live within the walls. The larger count includes the surrounding hamlets and estates.',
           file: 'Kingdoms/Braewood/Medium City/Sheyton.md',
           x: 69.5, y: 53.3
         },
@@ -151,7 +151,7 @@ const MapModule = (function() {
           wealth: 3,
           military: 3,
           happiness: 3.5,
-          description: 'Peninsula hub on Lake Strane with ancient Tharnic ruins. Home to the Arcanist\'s Lodge.',
+          description: 'Peninsula hub on Lake Strane with ancient Tharnic ruins. Home to the Arcanist\'s Lodge. About 11,000 live within the walls, rising to 14,000 with Vorton and the surrounding peninsula.',
           file: 'Kingdoms/Braewood/Medium City/Strane.md',
           x: 46.5, y: 4.2
         },
@@ -163,9 +163,9 @@ const MapModule = (function() {
           leader: 'Bridge-Warden Elara Thornguard',
           leaderTitle: 'Bridge-Warden',
           wealth: 5,
-          military: 4,
-          happiness: 4,
-          description: 'The largest medium city, home to the Grand Span bridge. A joint Crown administration with Islefield.',
+          military: 5,
+          happiness: 3.5,
+          description: 'The largest medium city, home to the Grand Span bridge. A joint Crown administration with Islefield. About 18,000 live within the walls. The full count includes the bridge towns and surrounding settlements.',
           file: 'Kingdoms/Braewood/Medium City/Kadena.md',
           x: 56.2, y: 74.3
         }
@@ -178,10 +178,10 @@ const MapModule = (function() {
           population: 12000,
           leader: 'Warden-Mayor Lysa Thorne',
           leaderTitle: 'Warden-Mayor',
-          wealth: 3.5,
+          wealth: 4,
           military: 3,
-          happiness: 4,
-          description: 'Trade crossroads on the Golden Route, known for its lantern tradition and River Vael ferries.',
+          happiness: 3.5,
+          description: 'Trade crossroads on the Golden Route, known for its lantern tradition and River Vael ferries. About 9,000 live within the walls. The full count includes nearby farms and river hamlets.',
           file: 'Kingdoms/Braewood/Town/Cleamond.md',
           x: 72.6, y: 46.1
         },
@@ -192,9 +192,9 @@ const MapModule = (function() {
           population: 3200,
           leader: 'Thane Aldric Borugh',
           leaderTitle: 'Thane',
-          wealth: 3,
-          military: 2.5,
-          happiness: 2.5,
+          wealth: 2,
+          military: 3,
+          happiness: 3,
           description: 'Insular dwarven town with hereditary leadership. Known for xenophobia and old customs.',
           file: 'Kingdoms/Braewood/Town/Borugham.md',
           x: 75.9, y: 13.6
@@ -206,10 +206,10 @@ const MapModule = (function() {
           population: 4200,
           leader: 'Portreeve Garrett Dunholm',
           leaderTitle: 'Portreeve',
-          wealth: 3,
-          military: 2.5,
+          wealth: 4,
+          military: 3,
           happiness: 2,
-          description: 'Coastal trade town with rising dwarven nationalist tensions. Gateway to Yotherdon.',
+          description: 'Inland trading town a few kilometres from the east coast. The Stone Pier serves its coastal trade.',
           file: 'Kingdoms/Braewood/Town/Ardismouth.md',
           x: 86.7, y: 32.5
         },
@@ -220,10 +220,10 @@ const MapModule = (function() {
           population: 5200,
           leader: 'Reeve Arton Fellmark',
           leaderTitle: 'Reeve',
-          wealth: 3.5,
+          wealth: 4,
           military: 3,
-          happiness: 4,
-          description: 'Connector town between Kadena and Eaveton. Known for its hospitality and the Seven Bells Inn.',
+          happiness: 4.5,
+          description: 'Connector town between Kadena and Eaveton. Known for its hospitality and the Seven Bells Inn. About 3,800 live in town. The wider count includes farmsteads and waypoints.',
           file: 'Kingdoms/Braewood/Town/Gitstin.md',
           x: 66.8, y: 69.6
         },
@@ -234,10 +234,10 @@ const MapModule = (function() {
           population: 4000,
           leader: 'High Steward Merylla Davross',
           leaderTitle: 'High Steward',
-          wealth: 2.5,
+          wealth: 3,
           military: 2,
-          happiness: 4.5,
-          description: 'Heart of the south, religious pilgrimage hub. Protected four nearby villages during the Plague Years.',
+          happiness: 5,
+          description: 'Heart of the south, religious pilgrimage hub. Protected four nearby villages during the Plague Years. About 2,500 live in town. The wider count includes the hamlets and festival visitors.',
           file: 'Kingdoms/Braewood/Town/Osegas.md',
           x: 71.2, y: 75.5
         },
@@ -248,9 +248,9 @@ const MapModule = (function() {
           population: 4800,
           leader: 'High Elder Korrin Steelhand',
           leaderTitle: 'High Elder',
-          wealth: 4,
-          military: 3,
-          happiness: 3,
+          wealth: 3,
+          military: 4,
+          happiness: 4,
           description: 'Dwarven mining town with elected leadership. Rich iron and copper deposits.',
           file: 'Kingdoms/Braewood/Town/Yotherdon.md',
           x: 87.7, y: 15.3
@@ -265,7 +265,7 @@ const MapModule = (function() {
           leader: 'Harbormaster Edric Salthollow',
           leaderTitle: 'Harbormaster',
           wealth: 2,
-          military: 1.5,
+          military: 1,
           happiness: 3,
           description: 'Westernmost village on the northern peninsula. Ancient Tharnic watchtower overlooks mysterious eastern lights.',
           file: 'Kingdoms/Braewood/Village/Vorton.md',
@@ -279,8 +279,8 @@ const MapModule = (function() {
           leader: 'Elder Grunhild Chainbreaker',
           leaderTitle: 'Elder',
           wealth: 2,
-          military: 2,
-          happiness: 3.5,
+          military: 4,
+          happiness: 5,
           description: 'Extreme dwarven republican village on the coastal heel. Seven generations of Chainbreaker leadership.',
           file: 'Kingdoms/Braewood/Village/Slada.md',
           x: 89.3, y: 6.3
@@ -292,10 +292,10 @@ const MapModule = (function() {
           population: 1100,
           leader: 'Harbor-Warden Colm Ravencroft',
           leaderTitle: 'Harbor-Warden',
-          wealth: 2.5,
-          military: 3,
-          happiness: 2.5,
-          description: 'Ghost docks village housing elite Crown sailors. Strategic river split location.',
+          wealth: 2,
+          military: 5,
+          happiness: 3,
+          description: 'Crown sailors at the Ghost Docks. Captain Kirk lives here. The party regrouped here after the Rimduff rescue.',
           file: 'Kingdoms/Braewood/Village/Adaham.md',
           x: 72.3, y: 36
         },
@@ -306,10 +306,10 @@ const MapModule = (function() {
           population: 900,
           leader: 'Warden-Captain Halvard Grimstone',
           leaderTitle: 'Warden-Captain',
-          wealth: 1.5,
+          wealth: 1,
           military: 4,
-          happiness: 1.5,
-          description: 'Isolated prison village holding Debourg survivors. The mad Prisoner 7 whispers of ancient horrors.',
+          happiness: 1,
+          description: 'Isolated prison village holding Debourg survivors. The mad Prisoner 7 whispers of ancient horrors. About 400 prisoners are held here in addition to the 900 residents.',
           file: 'Kingdoms/Braewood/Village/Oyard.md',
           x: 91.4, y: 41
         },
@@ -317,13 +317,13 @@ const MapModule = (function() {
           id: 'ineross',
           name: 'Ineross',
           type: 'village',
-          population: 340,
+          population: 1100,
           leader: 'Elder Mira Fell',
           leaderTitle: 'Elder (Compromised)',
-          wealth: 1,
-          military: 0.5,
-          happiness: 1,
-          description: 'Horror village with standing stones. Something ancient claims the villagers one by one.',
+          wealth: 2,
+          military: 1,
+          happiness: 0,
+          description: 'Horror village with standing stones. Something ancient claims the villagers one by one. The official population is about 1,100. The actual count is unknown.',
           file: 'Kingdoms/Braewood/Village/Ineross.md',
           x: 75.7, y: 53
         },
@@ -335,7 +335,7 @@ const MapModule = (function() {
           leader: 'Watch-Keeper Jareth Dunwald',
           leaderTitle: 'Watch-Keeper',
           wealth: 2,
-          military: 3,
+          military: 4,
           happiness: 3,
           description: 'Crown surveillance village watching Lavalto Lake. Signal fires report directly to the Queen.',
           file: 'Kingdoms/Braewood/Village/Eimgend.md',
@@ -348,9 +348,9 @@ const MapModule = (function() {
           population: 820,
           leader: 'Knight-Commander Cedric Hallam',
           leaderTitle: 'Knight-Commander',
-          wealth: 2.5,
-          military: 4,
-          happiness: 3.5,
+          wealth: 3,
+          military: 5,
+          happiness: 3,
           description: 'The Queen\'s Escape - a knight training village that always has a ship ready for royal evacuation.',
           file: 'Kingdoms/Braewood/Village/Ioxyhull.md',
           x: 92.9, y: 60.1
@@ -363,9 +363,9 @@ const MapModule = (function() {
           leader: 'Drill-Master Vance Korrath',
           leaderTitle: 'Drill-Master',
           wealth: 2,
-          military: 4.5,
+          military: 5,
           happiness: 3,
-          description: 'Military training village supplying Span Wardens for the Grand Span bridge.',
+          description: 'Military training village supplying Span Wardens for the Grand Span bridge. Roughly 1,200 residents and 800 trainees live here.',
           file: 'Kingdoms/Braewood/Village/Olkgend.md',
           x: 64.6, y: 73.7
         },
@@ -376,9 +376,9 @@ const MapModule = (function() {
           population: 850,
           leader: 'Root-Mother Yseult Greenbough',
           leaderTitle: 'Root-Mother',
-          wealth: 2,
+          wealth: 3,
           military: 1,
-          happiness: 4.5,
+          happiness: 4,
           description: 'Herbalism and healing village with the Root-Mother tradition. Saved by Osegas during the Plague Years.',
           file: 'Kingdoms/Braewood/Village/Frore.md',
           x: 80.5, y: 80
@@ -391,7 +391,7 @@ const MapModule = (function() {
           leader: 'Headman Cotter Marsh',
           leaderTitle: 'Headman',
           wealth: 2,
-          military: 1.5,
+          military: 1,
           happiness: 3.5,
           description: 'Fishing and salt village on the coast. Saved by Osegas during the Plague Years.',
           file: 'Kingdoms/Braewood/Village/Dalo.md',
@@ -404,7 +404,7 @@ const MapModule = (function() {
           population: 1100,
           leader: 'Elder Maeven Shawl',
           leaderTitle: 'Elder',
-          wealth: 2,
+          wealth: 3,
           military: 1,
           happiness: 4,
           description: 'Shepherding and wool village with the Gratitude Stone commemorating Osegas\'s aid.',
@@ -419,7 +419,7 @@ const MapModule = (function() {
           leader: 'Harbor-Elder Brennan Cole',
           leaderTitle: 'Harbor-Elder',
           wealth: 2,
-          military: 2,
+          military: 1,
           happiness: 3.5,
           description: 'Southernmost village in Braewood, end of the road. Saved by Osegas during the Plague Years.',
           file: 'Kingdoms/Braewood/Village/Rens.md',
@@ -487,7 +487,7 @@ const MapModule = (function() {
           leader: 'Queen Atheliana Aeristel',
           leaderTitle: 'Queen of Islefield',
           wealth: 5,
-          military: 3.5,
+          military: 3,
           happiness: 4.5,
           description: 'The elegant elven capital, known for its soaring architecture, grand libraries, and diplomatic influence.',
           file: 'Kingdoms/Islefield/Capital/Islefield City.md',
@@ -502,8 +502,8 @@ const MapModule = (function() {
           population: 105000,
           leader: 'Unknown',
           leaderTitle: 'Governor',
-          wealth: 4.5,
-          military: 3,
+          wealth: 4,
+          military: 4.5,
           happiness: 4,
           description: 'Major bridge city on the Islefield side of the Grand Span. Twin to Kadena.',
           file: 'Kingdoms/Islefield/Large Cities/Rye.md',
@@ -574,10 +574,10 @@ const MapModule = (function() {
           name: 'Beyross',
           type: 'town',
           population: 5400,
-          leader: 'Unknown',
-          leaderTitle: 'Town Elder',
-          wealth: 3,
-          military: 2.5,
+          leader: 'Road Reeve and local council',
+          leaderTitle: 'Local government',
+          wealth: 3.5,
+          military: 3,
           happiness: 4,
           description: 'The last mixed mainland town before the controlled bridge into Islefield\'s capital-side territory.',
           file: 'Kingdoms/Islefield/Town/Beyross.md',
@@ -588,10 +588,10 @@ const MapModule = (function() {
           name: 'Halten',
           type: 'town',
           population: 6800,
-          leader: 'Unknown',
-          leaderTitle: 'Mayor',
-          wealth: 3.5,
-          military: 2,
+          leader: 'Elected Mayor',
+          leaderTitle: 'Local government',
+          wealth: 4,
+          military: 3,
           happiness: 4,
           description: 'A road stop between Praso and Antstel that grew rapidly into a prosperous hospitality town.',
           file: 'Kingdoms/Islefield/Town/Halten.md',
@@ -602,9 +602,9 @@ const MapModule = (function() {
           name: 'Avinin',
           type: 'town',
           population: 5200,
-          leader: 'Unknown',
-          leaderTitle: 'Town Warden',
-          wealth: 3,
+          leader: 'Royal Town Warden',
+          leaderTitle: 'Local government',
+          wealth: 4,
           military: 4,
           happiness: 4,
           description: 'The northern point of the planned Rye-Antstel-Avinin trade and defence triangle.',
@@ -616,8 +616,8 @@ const MapModule = (function() {
           name: 'Slido',
           type: 'town',
           population: 8600,
-          leader: 'Unknown',
-          leaderTitle: 'Reeve',
+          leader: 'Merchant Reeve',
+          leaderTitle: 'Local government',
           wealth: 4.5,
           military: 4,
           happiness: 4,
@@ -632,8 +632,8 @@ const MapModule = (function() {
           name: 'Cok',
           type: 'village',
           population: 1350,
-          leader: 'Unknown',
-          leaderTitle: 'Elder',
+          leader: 'Checkpoint Captain and household Elder',
+          leaderTitle: 'Local government',
           wealth: 3.5,
           military: 5,
           happiness: 3.5,
@@ -646,11 +646,11 @@ const MapModule = (function() {
           name: 'Stanron (Destroyed)',
           type: 'village',
           population: 0,
-          leader: 'None',
-          leaderTitle: 'Abandoned',
+          leader: 'Royal household and burial keepers',
+          leaderTitle: 'Local government',
           wealth: 0,
-          military: 0,
-          happiness: 0,
+          military: 4,
+          happiness: null,
           description: 'Destroyed royal burial village whose sealed necropolis remains under crown protection.',
           file: 'Kingdoms/Islefield/Village/Stanron.md',
           x: 25.9, y: 91.9
@@ -660,8 +660,8 @@ const MapModule = (function() {
           name: 'Ulsall',
           type: 'village',
           population: 1150,
-          leader: 'Unknown',
-          leaderTitle: 'Elder',
+          leader: 'Hospitality Council',
+          leaderTitle: 'Local government',
           wealth: 5,
           military: 2,
           happiness: 4.5,
@@ -674,8 +674,8 @@ const MapModule = (function() {
           name: 'Praso',
           type: 'village',
           population: 1000,
-          leader: 'Unknown',
-          leaderTitle: 'Headman',
+          leader: 'Village Elder',
+          leaderTitle: 'Local government',
           wealth: 3,
           military: 2.5,
           happiness: 4,
@@ -688,8 +688,8 @@ const MapModule = (function() {
           name: 'Eighwood',
           type: 'village',
           population: 1300,
-          leader: 'Unknown',
-          leaderTitle: 'Elder',
+          leader: 'Road Elder and council',
+          leaderTitle: 'Local government',
           wealth: 3.5,
           military: 3,
           happiness: 4,
@@ -702,8 +702,8 @@ const MapModule = (function() {
           name: 'Wrando',
           type: 'village',
           population: 1400,
-          leader: 'Unknown',
-          leaderTitle: 'Elder',
+          leader: 'Harbour Elder',
+          leaderTitle: 'Local government',
           wealth: 4,
           military: 3,
           happiness: 4,
@@ -730,8 +730,8 @@ const MapModule = (function() {
           name: 'Okcaster',
           type: 'village',
           population: 1100,
-          leader: 'Unknown',
-          leaderTitle: 'Elder',
+          leader: 'Council of elven purity elders and human Tharnic restorationists',
+          leaderTitle: 'Local government',
           wealth: 2.5,
           military: 3.5,
           happiness: 2,
@@ -744,9 +744,9 @@ const MapModule = (function() {
           name: 'Guatpool',
           type: 'village',
           population: 850,
-          leader: 'Unknown',
-          leaderTitle: 'Elder',
-          wealth: 2,
+          leader: 'Village Elder',
+          leaderTitle: 'Local government',
+          wealth: 2.5,
           military: 2,
           happiness: 2.5,
           description: 'Mineral-spring village at the Iroware foothills whose residents leave offerings for a copper dragon.',
@@ -763,7 +763,7 @@ const MapModule = (function() {
           wealth: 3,
           military: 4,
           happiness: 2.5,
-          description: 'River port and prison town controlling Islefield\'s northern route into the Iroware Heights.',
+          description: 'River port and prison town on the route into the Iroware Heights near the Ossian Vault.',
           file: 'Kingdoms/Islefield/Town/Resross.md',
           x: 28.7, y: 41.8
         },
@@ -772,8 +772,8 @@ const MapModule = (function() {
           name: 'Sable',
           type: 'village',
           population: 1200,
-          leader: 'Unknown',
-          leaderTitle: 'Elder',
+          leader: 'Gate Keepers, Birth Keepers and senior guardians',
+          leaderTitle: 'Local government',
           wealth: 3.5,
           military: 5,
           happiness: 3.5,
@@ -827,8 +827,8 @@ const MapModule = (function() {
           leader: 'High Archon Lysanthe Kilmora',
           leaderTitle: 'High Archon',
           wealth: 4,
-          military: 4,
-          happiness: 3,
+          military: 3.5,
+          happiness: 4,
           description: 'The secretive arcane capital, shrouded in magical mists. Home to the Archon\'s Tower.',
           file: 'Kingdoms/Kluimont/Capital/Kluimont City.md',
           x: 10.7, y: 12.9
@@ -843,8 +843,8 @@ const MapModule = (function() {
           leader: 'Unknown',
           leaderTitle: 'Archmage',
           wealth: 4,
-          military: 3.5,
-          happiness: 3.5,
+          military: 4.5,
+          happiness: 3,
           description: 'Major city of Kluimont, known for its arcane academies.',
           file: 'Kingdoms/Kluimont/Large Cities/Eimgend.md',
           x: 28.2, y: 35.4
@@ -856,8 +856,8 @@ const MapModule = (function() {
           name: 'Qrey',
           type: 'medium-city',
           population: 26500,
-          leader: 'Unknown',
-          leaderTitle: 'Magister',
+          leader: 'Harbour Magistry',
+          leaderTitle: 'Local government',
           wealth: 5,
           military: 5,
           happiness: 4,
@@ -870,11 +870,11 @@ const MapModule = (function() {
           name: 'Slonmore',
           type: 'medium-city',
           population: 14200,
-          leader: 'Unknown',
-          leaderTitle: 'Warden',
+          leader: 'Mainland Warden and civic court',
+          leaderTitle: 'Local government',
           wealth: 3,
           military: 3.5,
-          happiness: 3,
+          happiness: 2.5,
           description: 'Diverse mainland border city reached first from Phine, marked by crime, trade, and uneven rule.',
           file: 'Kingdoms/Kluimont/Medium Cities/Slonmore.md',
           x: 50.9, y: 27.1
@@ -886,12 +886,12 @@ const MapModule = (function() {
           name: 'Sord',
           type: 'town',
           population: 7400,
-          leader: 'Unknown',
-          leaderTitle: 'Town Mage',
+          leader: 'The Crossroad Magistracy',
+          leaderTitle: 'Civic authority',
           wealth: 4,
           military: 4,
           happiness: 3,
-          description: 'Large central crossroads town where most of Kluimont\'s mainland routes converge.',
+          description: 'Mainland crossroads and home of the Gilded Hand behind Rook & Ledger.',
           file: 'Kingdoms/Kluimont/Town/Sord.md',
           x: 45.3, y: 31.5
         },
@@ -905,7 +905,7 @@ const MapModule = (function() {
           wealth: 4,
           military: 4,
           happiness: 3.5,
-          description: 'Pirate harbour covering most of a small Rimduff island and governed by a captains\' compact.',
+          description: 'Pirate harbour covering most of a small Rimduff island and governed by a captains\' compact. The population often rises above 6,000 when pirate crews shelter in port.',
           file: 'Kingdoms/Kluimont/Town/Tarora.md',
           x: 18.5, y: 24.7
         }
@@ -916,11 +916,11 @@ const MapModule = (function() {
           name: 'Lloy (Destroyed)',
           type: 'village',
           population: 0,
-          leader: 'None',
-          leaderTitle: 'Abandoned',
+          leader: 'Qrey’s island wardens',
+          leaderTitle: 'Local government',
           wealth: 0,
-          military: 0,
-          happiness: 0,
+          military: 4,
+          happiness: null,
           description: 'Village destroyed during the Storm of Unbound Chains, now used for controlled military exercises.',
           file: 'Kingdoms/Kluimont/Village/Lloy.md',
           x: 20.1, y: 10.1
@@ -930,8 +930,8 @@ const MapModule = (function() {
           name: 'Aresphia',
           type: 'village',
           population: 1250,
-          leader: 'Unknown',
-          leaderTitle: 'Elder',
+          leader: 'Sailors’ council',
+          leaderTitle: 'Local government',
           wealth: 3,
           military: 2,
           happiness: 4.5,
@@ -944,8 +944,8 @@ const MapModule = (function() {
           name: 'Kilson',
           type: 'village',
           population: 950,
-          leader: 'Unknown',
-          leaderTitle: 'Elder',
+          leader: 'Temple council of Valkur',
+          leaderTitle: 'Local government',
           wealth: 2.5,
           military: 2,
           happiness: 3.5,
@@ -958,8 +958,8 @@ const MapModule = (function() {
           name: 'Yuosburn',
           type: 'village',
           population: 1500,
-          leader: 'Unknown',
-          leaderTitle: 'Elder',
+          leader: 'Watch-Reeve',
+          leaderTitle: 'Local government',
           wealth: 4,
           military: 4.5,
           happiness: 3,
@@ -972,8 +972,8 @@ const MapModule = (function() {
           name: 'Ukrolis',
           type: 'village',
           population: 1350,
-          leader: 'Unknown',
-          leaderTitle: 'Elder',
+          leader: 'Harbour Elder',
+          leaderTitle: 'Local government',
           wealth: 2.5,
           military: 3.5,
           happiness: 3,
@@ -986,9 +986,9 @@ const MapModule = (function() {
           name: 'Ajag',
           type: 'village',
           population: 1100,
-          leader: 'Unknown',
-          leaderTitle: 'Elder',
-          wealth: 2,
+          leader: 'Dock Elder and boat-owning families',
+          leaderTitle: 'Local government',
+          wealth: 3,
           military: 2.5,
           happiness: 3.5,
           description: 'Inland lake port connected to the ocean by river and known for dubious water shrines.',
@@ -1000,8 +1000,8 @@ const MapModule = (function() {
           name: 'Ansdale',
           type: 'village',
           population: 1600,
-          leader: 'Unknown',
-          leaderTitle: 'Elder',
+          leader: 'Border Reeve',
+          leaderTitle: 'Local government',
           wealth: 3.5,
           military: 3.5,
           happiness: 3,
@@ -1014,8 +1014,8 @@ const MapModule = (function() {
           name: 'Klovine',
           type: 'village',
           population: 1450,
-          leader: 'Unknown',
-          leaderTitle: 'Elder',
+          leader: 'Fort Reeve',
+          leaderTitle: 'Local government',
           wealth: 2,
           wealth: 3,
           military: 4,
@@ -1084,12 +1084,12 @@ const MapModule = (function() {
           name: 'Darwaeton',
           type: 'large-city',
           population: 85000,
-          leader: 'Lord Adrian Silwynn',
-          leaderTitle: 'Lord of Lavalto',
+          leader: 'Mayor Adrian',
+          leaderTitle: 'Chair of the Darwaeton Council',
           wealth: 4,
           military: 3.5,
           happiness: 2,
-          description: 'Lavalto\'s principal port, diplomatic centre, and market for volcanic resources.',
+          description: 'Lavalto’s principal port and home of Wavecrest Hall. The final Spehlina bounty was paid here on March 14, 1225.',
           file: 'Kingdoms/Lavalto/Large Cities/Darwaeton.md',
           x: 58.8, y: 52.7
         }
@@ -1140,8 +1140,8 @@ const MapModule = (function() {
           id: 'lavalto-lake',
           name: 'Lavalto Lake',
           type: 'poi',
-          description: 'Volcanic lake with hot springs and rumored mystical properties.',
-          file: null,
+          description: 'The final Spehlina died here in March 1225. Varin purified the lake after the death blast.',
+          file: 'Kingdoms/Lavalto/POI/Lavalto Lake.md',
           x: 56.8, y: 47.1
         },
         {
@@ -2169,21 +2169,14 @@ const MapModule = (function() {
   }
   
   // Focus on a specific settlement (zoom and center)
-  function focusOnSettlement(settlement) {
+  function centerOnSettlement(settlement) {
     if (!settlement || !mapContainer) return;
     
-    const containerRect = mapContainer.getBoundingClientRect();
-    
-    // Zoom in to see the settlement
+    // Marker positions are percentages of the image, whose size varies with the viewport.
     mapScale = 1.8;
-    
-    // Calculate pan to center the settlement
-    const offsetX = (50 - settlement.x) / 100 * containerRect.width * mapScale;
-    const offsetY = (50 - settlement.y) / 100 * containerRect.height * mapScale;
-    
-    mapX = offsetX;
-    mapY = offsetY;
-    
+    mapX = (50 - settlement.x) / 100 * mapWrapper.offsetWidth * mapScale;
+    mapY = (50 - settlement.y) / 100 * mapWrapper.offsetHeight * mapScale;
+
     updateMapTransform();
     updateZoomDisplay();
   }
@@ -2527,7 +2520,7 @@ const MapModule = (function() {
     });
 
     // Zoom to the settlement
-    focusOnSettlement(settlement);
+    centerOnSettlement(settlement);
 
     // Update panel content
     updatePanel(settlement);
@@ -2676,14 +2669,11 @@ const MapModule = (function() {
   }
 
   function formatNumber(num) {
-    if (!num) return '—';
-    if (num >= 1000000) return (num / 1000000).toFixed(1) + 'M';
-    if (num >= 1000) return (num / 1000).toFixed(0) + 'k';
-    return num.toString();
+    return num == null ? '—' : num.toLocaleString('en-GB');
   }
 
   function renderStars(rating) {
-    if (rating === undefined) return '<span class="rating-stars">—</span>';
+    if (rating == null) return '<span class="rating-stars">—</span>';
     
     const stars = [];
     for (let i = 1; i <= 5; i++) {
@@ -2704,69 +2694,28 @@ const MapModule = (function() {
   
   // Get all settlements as a flat array with kingdom info
   function getAllSettlements() {
-    const all = [];
-    Object.keys(SETTLEMENTS).forEach(kingdom => {
-      Object.keys(SETTLEMENTS[kingdom]).forEach(type => {
-        SETTLEMENTS[kingdom][type].forEach(s => {
-          all.push({
-            ...s,
-            kingdom: kingdom,
-            type: type
-          });
-        });
-      });
-    });
-    return all;
+    return Object.entries(SETTLEMENTS).flatMap(([kingdom, groups]) =>
+      Object.values(groups).flat().map(place => ({ ...place, kingdom })));
   }
 
-  // Focus on a specific settlement (by name string or settlement object)
-  function focusOnSettlement(settlementOrName) {
-    let settlement;
-    
-    if (typeof settlementOrName === 'string') {
-      const settlements = getAllSettlements();
-      settlement = settlements.find(s => 
-        s.name.toLowerCase() === settlementOrName.toLowerCase()
-      );
-    } else {
-      // It's already a settlement object
-      settlement = settlementOrName;
+  function focusOnSettlement(place) {
+    const settlement = typeof place === 'string'
+      ? getAllSettlements().find(s => s.id === place) ||
+        getAllSettlements().find(s => s.name.toLowerCase() === place.toLowerCase() ||
+          s.file?.split('/').pop().toLowerCase() === place.toLowerCase() + '.md')
+      : place;
+    if (!settlement) return;
+    if (settlement.kingdom && currentKingdom !== 'all' && settlement.kingdom !== currentKingdom) {
+      document.querySelector('.region-tab[data-kingdom="' + settlement.kingdom + '"]')?.click();
     }
-    
-    if (settlement) {
-      // Switch to the correct kingdom tab if needed
-      if (settlement.kingdom && currentKingdom !== settlement.kingdom && currentKingdom !== 'all') {
-        currentKingdom = settlement.kingdom;
-        renderTabs();
-        renderSettlements();
-      }
-      
-      // Focus on the settlement coordinates
-      const coords = settlement.coords;
-      if (coords) {
-        const targetX = -coords.x * mapScale + window.innerWidth / 2;
-        const targetY = -coords.y * mapScale + window.innerHeight / 2;
-        mapX = targetX;
-        mapY = targetY;
-        mapScale = 2; // Zoom in
-        updateMapTransform();
-        updateZoomDisplay();
-        
-        // Show the settlement panel
-        currentSettlement = settlement;
-        showPanel(settlement);
-      }
-    }
+    selectSettlement(settlement);
   }
 
-  // Check URL params for settlement navigation
   function checkURLParams() {
-    const params = new URLSearchParams(window.location.search);
-    const settlementName = params.get('settlement');
-    if (settlementName) {
-      // Small delay to ensure map is ready
-      setTimeout(() => focusOnSettlement(settlementName), 500);
-    }
+    const name = new URLSearchParams(location.search).get('settlement');
+    if (!name || !mapImage) return;
+    if (mapImage.complete) focusOnSettlement(name);
+    else mapImage.addEventListener('load', () => focusOnSettlement(name), { once: true });
   }
 
   return {

@@ -1,4 +1,4 @@
-﻿# Queen Maera Braeden
+# Queen Maera Braeden
 
 ![Queen Maera Braeden](/static/images/Queen%20Maera%20Braeden.png)
 
@@ -38,3 +38,7 @@ The Queen manages court politics while the King focuses on military matters. She
 
 ## Notable Quote
 > "A sword can only kill. Words can build empires or burn them. I prefer to build."
+
+## Campaign One
+
+At the [[Calendar/1225-03-04|March 4 audience]], Maera identified Bram Stone as a traitor and committed the crown to the party's 10,000 gp share of Liora's locator. The [[Calendar/1225-04-23|April 23 summit]] with Islefield remained on the calendar.

@@ -23,3 +23,5 @@ Her command of water, lightning, radiant magic, and resurrection made her one of
 ## Notable Quote
 
 > "If there is a way to save the creature rather than kill it, we take it."
+
+[[Character Lore/Campaign One/The lake expedition|Ships and allies]] · [[Sessions/Notes/Session 24 Notes|Session 24]] · [[Character Lore/Beasts & Creatures/The Spehlina|Fate of the last guardian]]

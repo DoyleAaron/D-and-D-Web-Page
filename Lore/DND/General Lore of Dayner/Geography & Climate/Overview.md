@@ -1,6 +1,6 @@
 # Geography and Climate of Dayner
 
-Dayner consists of a broad mainland, a northwestern island chain, and the volcanic island of Lavalto within the Great Lavalto Lake. Historical estimates place the mapped region at roughly **1,040 miles north to south** and **900 miles east to west**, though distances vary between crown surveys and modern road measurements.
+Dayner is a country on **Etheryia**, the planet whose soul is [[General Lore of Dayner/Religion/Gods of Dayner/Gaia|Gaia]]. It consists of a broad mainland, a northwestern island chain, and the volcanic island of Lavalto within the Great Lavalto Lake. Historical estimates place the mapped region at roughly **1,040 miles north to south** and **900 miles east to west**, though distances vary between crown surveys and modern road measurements.
 
 There is no single continental capital. [[Kingdoms/Braewood/Capital/Braewood City|Braewood City]] is the largest political and military seat, but Islefield and Kluimont recognise only their own governments.
 

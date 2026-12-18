@@ -31,12 +31,12 @@ He calls himself "the bees' knees." Everyone else calls him "the audit."
 - **Self-serving:** Lawful neutral in the worst way—follows rules that benefit him.
 
 ## Role in the Kingdom
-Third seat on the **Council of Ten**, [Kluimont's](../../Kingdoms/Kluimont/Kluimont.md) secretive ruling circle of mages. He oversees arcane compliance, containment protocols, and "field audits" of sensitive projects—including the binding wards around [Bagi](../../Character%20Lore/Historic%20Characters/Bagi%20the%20Brass%20Tempest.md).
+Third seat on the **Council of Ten**, [Kluimont's](../../Kingdoms/Kluimont/Kluimont.md) secretive ruling circle of mages. He oversees arcane compliance, containment protocols, and "field audits" of sensitive projects—including the binding wards around [Bagi](../../Character%20Lore/Beasts%20%26%20Creatures/Bagi%20the%20Brass%20Tempest.md).
 
 ## Relationships
 - **[High Archon Lysanthe Kilmora](../../Character%20Lore/Modern%20Characters/High%20Archon%20Lysanthe%20Kilmora.md):** His patron. She values his efficiency and ignores his personality.
 - **[Scrit](../../Character%20Lore/Modern%20Characters/Scrit.md):** His familiar construct. Obedient, fussy, always recording.
-- **[Bagi the Brass Tempest](../../Character%20Lore/Historic%20Characters/Bagi%20the%20Brass%20Tempest.md):** A research subject. Chris studies the binding and dreams of extracting more.
+- **[Bagi the Brass Tempest](../../Character%20Lore/Beasts%20%26%20Creatures/Bagi%20the%20Brass%20Tempest.md):** A research subject. Chris studies the binding and dreams of extracting more.
 - **Fellow Synod Mages:** They tolerate him. None trust him.
 
 ## Notable Quote

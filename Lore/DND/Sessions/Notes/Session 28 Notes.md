@@ -12,7 +12,7 @@
 
 - The party spent **12 hours inside the dungeon** during this stretch.
 - **4 of those hours included a rest**.
-- Because the Ossian Vault has unusual time behavior, the outside-calendar impact should be confirmed carefully against when the party entered and exited.
+- At the rate confirmed in Session 29, twelve days passed outside during those hours. The exact entry and exit dates remain unknown.
 
 ---
 

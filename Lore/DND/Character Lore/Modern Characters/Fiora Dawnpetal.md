@@ -21,3 +21,5 @@ The prospect of fighting an enormous lake creature thrilled Fiora more than it f
 ## Notable Quote
 
 > "The magic is enough."
+
+[[Character Lore/Campaign One/The lake expedition|Ships and allies]] · [[Sessions/Notes/Session 24 Notes|Session 24]] · [[Character Lore/Beasts & Creatures/The Spehlina|Fate of the last guardian]]

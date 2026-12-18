@@ -681,9 +681,11 @@
           reward: '175 gp (Bonus: 50 gp for discretion)',
           combat: 'Likely – Hired thugs protecting debtor',
           travel: 'None – Mission within the city',
-          description: 'A marble statue was stolen by a debtor who fled to the slums. Retrieve the statue intact—it cannot be damaged. The slums are gang territory—navigate carefully.',
-          requirements: 'C-Tier rank or higher. Statue must not be damaged.',
-          type: 'Recovery'
+          description: 'Madame Vance wanted her marble statue returned intact. The party took the job in Session 15. The target building exploded in Tidewatch and Varin saved Rekka Redtooth.',
+          requirements: 'The account leaves the fate of the statue and the bonus open.',
+          type: 'Recovery',
+          subtitle: 'Taken · Session 15',
+          closed: 'Taken'
         },
         'C-04': {
           tier: 'C',
@@ -727,19 +729,19 @@
         },
         'A-01': {
           tier: 'A',
-          title: 'Terror of Lavalto Lake – The Spehlina',
-          client: 'Joint Bounty (City & Crown)',
+          title: 'The final Spehlina of Lavalto Lake',
+          client: 'Darwaeton and the Braewood crown',
           location: 'Lavalto Lake',
-          duration: 'Unknown – Previous attempts failed',
-          reward: '10,000 gp (5,000 + 5,000)',
-          combat: 'Yes – Gargantuan aquatic monster',
-          travel: 'Sea/lake travel required',
-          description: 'A massive creature terrorizes the lake. 12 ships destroyed, 60+ deaths in the past year. Called "The Bleeding Shadow" by locals. Only attacks at night. All previous hunting attempts have failed.',
-          requirements: 'B-Tier rank or higher to accept. Naval support available.',
-          type: 'Monster Hunt',
-          subtitle: 'The Spehlina',
-          deaths: '60+ confirmed deaths',
-          majorBounty: true
+          duration: 'March 7–13, 1225 · Session 25',
+          reward: '10,000 gp paid on March 14, 1225',
+          combat: 'The last guardian was killed',
+          travel: 'Survivors returned to Darwaeton',
+          description: 'The dying Spehlina released decades of infernal corruption. Allies died in the blast. Morjor and Amdir survived, and Varin purified the lake with his draconic arm. Aldec Tyne paid the full bounty in Darwaeton.',
+          requirements: 'This joint city and crown contract is closed.',
+          type: 'Completed bounty',
+          subtitle: 'Paid · March 14, 1225',
+          closed: 'Paid',
+          contact: { contact: 'Aldec Tyne', location: 'Darwaeton' }
         }
       },
       'braewood-city': {
@@ -880,6 +882,7 @@
 
       locationSelect.addEventListener('change', () => {
         currentLocation = locationSelect.value;
+        updateMissionCounts();
         updateChapterInfo();
         renderMissions('all');
         // Reset to "all" tab
@@ -914,7 +917,13 @@
       document.getElementById('personalTodoBtn').addEventListener('click', addToPersonalTodo);
 
       // Listen for auth state
-      window.firebaseAuth.onAuthStateChanged(handleAuthStateChange);
+      if (window.firebaseAuth) {
+        window.firebaseAuth.onAuthStateChanged(handleAuthStateChange);
+      } else {
+        const login = document.getElementById('showLoginBtn');
+        login.disabled = true;
+        login.textContent = 'Sign-in unavailable. Reload to try again.';
+      }
     });
 
     // ========================================
@@ -931,6 +940,7 @@
     }
 
     function getContactForMission(mission) {
+      if (mission.contact) return mission.contact;
       const loc = guildLocations[currentLocation];
       if (!loc) return { contact: 'Guild Representative', location: 'Local Chapter' };
       
@@ -1130,7 +1140,7 @@
           allAcceptedMissions = snapshot.docs.map(doc => ({
             docId: doc.id,
             ...doc.data()
-          }));
+          })).filter(entry => !Object.values(missionsByLocation).some(board => board[entry.missionId]?.closed));
           
           // For admin, acceptedMissions is also all missions
           acceptedMissions = allAcceptedMissions;
@@ -1147,7 +1157,7 @@
           acceptedMissions = snapshot.docs.map(doc => ({
             docId: doc.id,
             ...doc.data()
-          }));
+          })).filter(entry => !Object.values(missionsByLocation).some(board => board[entry.missionId]?.closed));
         }
 
         updateMissionCounts();
@@ -1257,7 +1267,7 @@
       const article = document.createElement('article');
       
       // Check if this tier is locked for the party
-      const isLocked = isTierLocked(mission.tier);
+      const isLocked = !mission.closed && isTierLocked(mission.tier);
       
       let classes = 'mission-paper';
       if (mission.tier === 'C') classes += ' parchment-aged';
@@ -1283,7 +1293,9 @@
       let acceptedBadge = '';
       let partyBadge = '';
       
-      if (isAccepted && acceptance) {
+      if (mission.closed) {
+        acceptedBadge = '<div class="accepted-badge"><i class="fas fa-check"></i> ' + mission.closed.toUpperCase() + '</div>';
+      } else if (isAccepted && acceptance) {
         acceptedBadge = '<div class="accepted-badge"><i class="fas fa-check"></i> ACCEPTED</div>';
         if (isAdmin) {
           partyBadge = `<div class="party-badge"><i class="fas fa-users"></i> ${acceptance.partyName}</div>`;
@@ -1339,7 +1351,7 @@
       currentMissionId = missionId;
       
       // Check if mission is locked
-      const isLocked = isTierLocked(mission.tier);
+      const isLocked = !mission.closed && isTierLocked(mission.tier);
 
       const contactInfo = getContactForMission(mission);
 
@@ -1363,7 +1375,11 @@
       const personalTodoBtn = document.getElementById('personalTodoBtn');
       const lockedNotice = document.getElementById('lockedNotice');
 
-      if (isAccepted) {
+      if (mission.closed) {
+        for (const button of [acceptBtn, completeBtn, abandonBtn, personalTodoBtn, lockedNotice]) {
+          if (button) button.style.display = 'none';
+        }
+      } else if (isAccepted) {
         acceptBtn.style.display = 'none';
         completeBtn.style.display = 'inline-flex';
         abandonBtn.style.display = 'inline-flex';
@@ -1388,7 +1404,7 @@
       document.body.style.overflow = 'hidden';
       
       // Check for mission modal tutorial
-      checkMissionModalTutorial(isAccepted);
+      if (!mission.closed) checkMissionModalTutorial(isAccepted);
     }
 
     function closeMissionModal() {
@@ -1402,8 +1418,8 @@
 
       const missions = getMissionsForCurrentLocation();
       const mission = missions[currentMissionId];
-      if (!mission) return;
-      
+      if (!mission || mission.closed) return;
+
       try {
         await window.firebaseDb.collection('partyMissions').add({
           partyId: userProfile.partyId,
@@ -1544,7 +1560,7 @@
     function updateMissionCounts() {
       const missions = getMissionsForCurrentLocation();
       const acceptedIds = acceptedMissions.map(m => m.missionId);
-      const availableCount = Object.keys(missions).filter(id => !acceptedIds.includes(id)).length;
+      const availableCount = Object.keys(missions).filter(id => !missions[id].closed && !acceptedIds.includes(id)).length;
       
       document.getElementById('missionCount').textContent = availableCount;
       document.getElementById('acceptedCount').textContent = acceptedMissions.length;
