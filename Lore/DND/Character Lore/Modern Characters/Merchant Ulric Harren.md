@@ -23,7 +23,7 @@ In reality, [Ulric Harren](../../Character%20Lore/Modern%20Characters/Merchant%2
 
 He is very good at his job. No one in [Oyard](../../Kingdoms/Braewood/Village/Oyard.md) suspects him — not even the paranoid Lieutenant Valk, though she watches him carefully. He has cultivated an image of a slightly nervous, overly curious trader who asks too many questions because he's bored and lonely. It's an act. [Ulric Harren](../../Character%20Lore/Modern%20Characters/Merchant%20Ulric%20Harren.md) is neither bored nor lonely. He is watching.
 
-Recently, his reports have become more urgent. [Prisoner 7](../../Character%20Lore/Modern%20Characters/Prisoner%207.md)'s ravings. The tunnel. The increased activity near [Debourg Grotto](../../Kingdoms/Braewood/POI/Debourg%20Grotto.md). Something is happening, and Ulric needs to find out what before it's too late.
+His reports cover [[Character Lore/Modern Characters/Prisoner 7|Prisoner 7]], the tunnelling at Oyard and the increased activity near [[Kingdoms/Braewood/POI/Debourg Grotto|Debourg Grotto]].
 
 ## Personality
 - **Professionally invisible** — blends into any environment
@@ -48,4 +48,4 @@ Recently, his reports have become more urgent. [Prisoner 7](../../Character%20Lo
 
 ---
 
-*"The road to [Oyard](../../Kingdoms/Braewood/Village/Oyard.md) is forty-five kilometers of nothing. Rock, scrub, more rock. No one takes that road unless they have to. I take it every month, bringing salt pork and lamp oil to a prison full of people the kingdom wants to forget. That's my job. Officially. Unofficially, I take notes. Who's talking to whom. What the prisoners are saying. Whether the guards are steady or slipping. Lately my notes have been... concerning. The old dwarf in isolation is screaming things that match reports from the Debourg area. The Warden pretends it's nothing. The Lieutenant knows it isn't. And someone is digging a tunnel. I don't know who or why, but I intend to find out. That's also my job."*
+*"The road to [Oyard](../../Kingdoms/Braewood/Village/Oyard.md) is forty-five kilometers of nothing. Rock, scrub, more rock. No one takes that road unless they have to. I take it every month, bringing salt pork and lamp oil to a prison full of people the kingdom wants to forget. That's my job. Officially. Unofficially, I take notes. Who's talking to whom. What the prisoners are saying. Whether the guards are steady or slipping."*

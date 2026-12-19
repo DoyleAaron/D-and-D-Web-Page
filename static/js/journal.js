@@ -282,26 +282,11 @@ const JournalModule = (function() {
       
       if (journalsToCreate.length === 0) return;
       
-      const calendarDates = [
-        { date: 'February 9, 1225', heading: '## February 9, 1225 - The Meeting' },
-        { date: 'February 10, 1225', heading: '## February 10, 1225' },
-        { date: 'February 11, 1225', heading: '## February 11, 1225' },
-        { date: 'February 12, 1225', heading: '## February 12, 1225' },
-        { date: 'February 13, 1225', heading: '## February 13, 1225' },
-        { date: 'February 14, 1225', heading: '## February 14, 1225' },
-        { date: 'February 15, 1225', heading: '## February 15, 1225' },
-        { date: 'February 16, 1225', heading: '## February 16, 1225' },
-        { date: 'February 17, 1225', heading: '## February 17, 1225' },
-        { date: 'February 18, 1225', heading: '## February 18, 1225' },
-        { date: 'February 19, 1225', heading: '## February 19, 1225' },
-        { date: 'February 20, 1225', heading: '## February 20, 1225' },
-        { date: 'February 21, 1225', heading: '## February 21, 1225' }
-      ];
       
       const batch = window.firebaseDb.batch();
       
       for (const character of journalsToCreate) {
-        const headingsContent = calendarDates.map(d => `${d.heading}\n\n*What happened on this day...*\n`).join('\n---\n\n');
+        const headingsContent = window.getJournalHeadings();
         const defaultContent = `# ${character.name}'s Journal
 
 *A record of my adventures in the realm of Dayner...*
@@ -373,23 +358,8 @@ ${headingsContent}`;
       }
 
       // No placeholder found, create a new journal
-      const calendarDates = [
-        { date: 'February 9, 1225', heading: '## February 9, 1225 - The Meeting' },
-        { date: 'February 10, 1225', heading: '## February 10, 1225' },
-        { date: 'February 11, 1225', heading: '## February 11, 1225' },
-        { date: 'February 12, 1225', heading: '## February 12, 1225' },
-        { date: 'February 13, 1225', heading: '## February 13, 1225' },
-        { date: 'February 14, 1225', heading: '## February 14, 1225' },
-        { date: 'February 15, 1225', heading: '## February 15, 1225' },
-        { date: 'February 16, 1225', heading: '## February 16, 1225' },
-        { date: 'February 17, 1225', heading: '## February 17, 1225' },
-        { date: 'February 18, 1225', heading: '## February 18, 1225' },
-        { date: 'February 19, 1225', heading: '## February 19, 1225' },
-        { date: 'February 20, 1225', heading: '## February 20, 1225' },
-        { date: 'February 21, 1225', heading: '## February 21, 1225' }
-      ];
 
-      const headingsContent = calendarDates.map(d => `${d.heading}\n\n*What happened on this day...*\n`).join('\n---\n\n');
+      const headingsContent = window.getJournalHeadings();
       
       const defaultContent = `# ${characterName}'s Journal
 

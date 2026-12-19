@@ -72,3 +72,7 @@ The Mogged Pigeon is located in Sheyton's working-class district, convenient to 
 
 > "The Mogged Pigeon ain't pretty, but it's honest. The ale's watered, the food's greasy, and nobody asks questions. That's why we come here."
 > — Old Brann
+
+## February 9, 1225
+
+A girl burst in to raise the alarm about a robbery. The pursuit brought four strangers together, led them to Rook’s warehouse and ended in the cells. [[Sessions/Notes/Session 1 Notes|Session 1]] · [[Character Lore/People and Places/Sheyton and the northern road|Sheyton and the northern road]]

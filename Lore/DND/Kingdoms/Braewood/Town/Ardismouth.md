@@ -53,13 +53,13 @@ Town
 ### **Geography & Climate:**
 
 **Position:**
-Ardismouth occupies a natural harbor on [Braewood](../../../Kingdoms/Braewood/Braewood.md)'s east coast:
+Ardismouth lies a few kilometres inland from [Braewood](../../../Kingdoms/Braewood/Braewood.md)'s east coast. The town is not on the beach:
 - **35km northeast of Braewood City** (right road from capital)
 - On the **coastal road to Yotherdon** (which passes the [Debourg Grotto](../../../Kingdoms/Braewood/POI/Debourg%20Grotto.md))
 - Part of the **ring road network**: [Braewood](../../../Kingdoms/Braewood/Braewood.md) City → Ardismouth → [Yotherdon](../../../Kingdoms/Braewood/Town/Yotherdon.md) → [Barge](../../../Kingdoms/Braewood/Medium%20City/Barge.md) → [Braewood](../../../Kingdoms/Braewood/Braewood.md) City
 
 **The Harbor:**
-A decent natural harbor, though nothing compared to Mortling. Small to medium vessels can dock safely. The harbor serves two purposes: coastal fishing and trade with dwarven caravans heading to/from the northern settlements.
+The town is inland. Any harbour or landing associated with its coastal trade is a separate site; its exact position and connection to Ardismouth remain unset.
 
 **Key Distances:**
 - **To Braewood City:** 35km southwest
@@ -68,10 +68,10 @@ A decent natural harbor, though nothing compared to Mortling. Small to medium ve
 - **To Oyard:** 14km up the [Braewood](../../../Kingdoms/Braewood/Braewood.md) road, then 35km down a side road
 
 **Terrain:**
-Coastal cliffs and rocky beaches. The town is built where a river meets the sea, providing fresh water and a defensible position. The land rises steeply inland — the road to [Braewood](../../../Kingdoms/Braewood/Braewood.md) climbs through forested hills.
+Rocky inland ground a few kilometres from the coast. Dry temperate terrain, thin soil, scrub, grass and scattered trees. The town is not built at a river mouth or directly on the shoreline.
 
 **Climate:**
-Maritime, with salt spray and frequent storms. Milder than inland but windier. Fog rolls in regularly.
+Maritime influence, wind, storms and occasional fog. The town is several kilometres from direct surf and salt spray.
 
 ---
 
@@ -96,7 +96,7 @@ Many dwarves from the northern settlements ([Yotherdon](../../../Kingdoms/Braewo
 ### **History:**
 
 **Tharnic Era (pre-730 C.C.):**
-A fishing village and minor port. The Tharnics considered the coastal road to the north too dangerous to develop fully — the terrain favored ambushes.
+A small inland settlement near the fishing coast, heavily fortified by the Tharnic Empire during the war. The terrain along the northern coastal road favoured ambushes.
 
 **Post-Empire Period:**
 Ardismouth remained small until dwarven trade from the north increased. As [Barge](../../../Kingdoms/Braewood/Medium%20City/Barge.md) grew crowded, some dwarven merchants sought alternatives. Ardismouth was perfectly positioned.
@@ -111,8 +111,8 @@ Ardismouth has become a powder keg. Dwarven merchants have significant economic 
 
 ### **Notable Locations:**
 
-- **The Stone Pier:** Dwarven-built dock extension, paid for by merchant guilds, source of controversy (humans say it was built without proper permission)
-- **Dunholm House:** Portreeve's residence and administrative center, built on the cliff overlooking the harbor
+- **The Stone Pier:** Coastal dock extension associated with the town's trade, outside the inland settlement; exact location unset. Paid for by merchant guilds and disputed by residents.
+- **Dunholm House:** Portreeve's residence and administrative centre in town; precise site unset.
 - **The Hammer Hall:** Dwarven meeting house, officially a "trade guild" but functions as a political headquarters
 - **The Sailor's Rest:** Human-majority tavern, counterweight to dwarven influence, sometimes used for Crown meetings
 - **The Coastal Watch:** Stone tower overlooking the road north, watching for... something. The guards are vague about what.

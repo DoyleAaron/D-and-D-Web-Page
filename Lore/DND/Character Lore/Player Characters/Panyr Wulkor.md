@@ -60,3 +60,7 @@ He must decide whether to attempt the dangerous journey back to Kluimont, find a
 ## Notable Quote
 
 > "I was trained to fight and die for Kluimont. The sea took half of that bargain. What remains is mine to decide."
+
+## Campaign One
+
+Called Paynr in [[Sessions/Notes/Session 2 Notes|Session 2]], Panyr was briefly attached to the group sent to recover Veyner's pendant. He killed Tearitus's friend, the bicycle mechanic. Tearitus killed the rookie soldier to reach Panyr, then captured and mutilated him.

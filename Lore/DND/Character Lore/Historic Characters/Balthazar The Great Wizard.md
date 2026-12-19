@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Title** | The Great Wizard, The Eternal, The Unseen Hand |
-| **Age** | Over 1,000 years (exact birth unknown) |
-| **Race** | Human (Transcended) |
+| **Older name** | [[General Lore of Dayner/Religion/Gods of Dayner/Gaia|Gaia]] |
+| **Nature** | Animating soul of Etheryia |
 | **Location** | Unknown (operates through vessels and agents) |
 
 ---
@@ -16,13 +16,11 @@ Those rare few who claim to have seen Balthazar's true form describe an impossib
 
 ## Backstory
 
-### Origins (Unknown)
-Balthazar's birth is lost to history. He predates the Tharnic Empire, predates the written records of most civilizations, and speaks of events that historians consider myth. What is known: he was once mortal, once a wizard of exceptional talent, and somewhere in the centuries he crossed a threshold that few have names for.
+### The wizard in the histories
 
-### The Journey to Transcendence
-Balthazar did not seek godhood—he sought *understanding*. Through centuries of study, experimentation, and travels to planes that have no names in common tongues, he accumulated power that warped his very existence. He crafted artifacts of legendary potency. He spoke with entities that predate creation. He died, perhaps more than once, and returned each time more *other* than before.
+The story of a human wizard who attained divinity was the old explanation for Balthazar's many appearances. The final entry of [[General Lore of Dayner/History/Recovered Books and Tomes/Ossian's Research Codex|Ossian's Research Codex]] identifies the wizard as Gaia. The soul of Etheryia predates written memory and has taken many forms. The mage associated with the Queen of Islefield was one of those appearances. The Second Council later suppressed the name.
 
-By the time the Tharnic Empire rose and fell, Balthazar had already become something between mortal and divine—a consciousness that could inhabit vessels, speak through willing agents, and shape the world from the shadows.
+The party first addressed Balthazar at the Quad Fountain in [[Sessions/Notes/Session 5 Notes|Session 5]]. Only after they passed the sealed door in [[Sessions/Notes/Session 30 Notes|Session 30]] could they put the two names together.
 
 ### The Love That Shaped a Kingdom
 Before [Islefield](../../Kingdoms/Islefield/Islefield.md) existed as a kingdom—when the southern lands were scattered elven fiefs with no unity—Balthazar encountered an elven woman of remarkable spirit. She was the grandmother of the current [Queen of Islefield](../../Character%20Lore/Modern%20Characters/Queen%20Atheliana%20Aeristel.md), though centuries separated their lives.
@@ -42,7 +40,7 @@ His goals remain unclear. Some believe he protects the elven kingdom out of ling
 - **Patient beyond measure:** A thousand years teaches one to think in generations, not moments.
 - **Detached yet invested:** He cares for the world the way a gardener cares for a garden—tending it, shaping it, but understanding its cycles.
 - **Secretive:** Even his closest agents know only fragments of his purpose.
-- **Haunted:** Somewhere beneath the transcendence, there is still grief for a woman who died centuries ago.
+- **Haunted:** There is still grief for a woman who died centuries ago.
 
 ## Role in History
 Balthazar has created numerous artifacts over his long existence, including staves of impossible power, amulets that ward against divine attention, and tomes that contain knowledge no living scholar should possess. His influence shaped the formation of [Islefield](../../Kingdoms/Islefield/Islefield.md) and continues to ripple through the present day.

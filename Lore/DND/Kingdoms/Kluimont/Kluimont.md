@@ -1,4 +1,3 @@
-
 ## General Overview
 
 ### Geography & Climate
@@ -27,3 +26,7 @@
 - **Social Ties with “Monstrous” Races**
     - A relatively higher acceptance of goblins, orcs, and other typically marginalized folk. Many find refuge in the Rimduff Isles or mainland enclaves.
     - Tensions exist within the populace—some Kluimonters fear these “outsider” settlements, but the kingdom’s rulers exploit the mutual benefits of a broader labor force and alliance-building.
+
+## Island and mainland accounts
+
+The [[Character Lore/People and Places/Rimduff and the Wavecutter|Rimduff rescue]] put Captain Kirk's crew in the path of Iona Frostwind's fleet. On the mainland, [[Kingdoms/Kluimont/Town/Sord|Sord]] is the home of [[Sessions/The Gilded Hand|The Gilded Hand]]. Its board lists [[Sessions/The Gilded Hand/Crew register|21 crews]].

@@ -1,6 +1,6 @@
 # General Lore of Dayner
 
-This file is the entry point for Dayner's general world lore. Detailed material is organised in the linked folders so history, geography, politics, faith, demographics, and institutions can be maintained without duplicating entire sections.
+Dayner is a country on the planet Etheryia. Its three kingdoms, the independent communities of Lavalto and the waters between them form the setting of [[Sessions/The Trinity of Balthazar|The Trinity of Balthazar]]. [[General Lore of Dayner/Religion/Gods of Dayner/Gaia|Gaia, the soul of Etheryia]], appears in its histories as Balthazar.
 
 ## History
 

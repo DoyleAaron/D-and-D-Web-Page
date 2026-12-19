@@ -12,7 +12,7 @@
 
 - The party spent **12 hours inside the dungeon** during this stretch.
 - **4 of those hours included a rest**.
-- Because the Ossian Vault has unusual time behavior, the outside-calendar impact should be confirmed carefully against when the party entered and exited.
+- At the rate confirmed in Session 29, twelve days passed outside during those hours. The exact entry and exit dates remain unknown.
 
 ---
 
@@ -33,11 +33,11 @@ The party made strong progress through the central and eastern parts of the vaul
 
 The dungeon included undead and construct threats, including:
 
-- A gargoyle.
+- [[Character Lore/Beasts & Creatures/Vault gargoyles|A gargoyle]].
 - Weeping angels.
 - The Amethyst Golem.
-- Skeletons.
-- Ghouls.
+- [[Character Lore/Beasts & Creatures/Vault skeletons|Skeletons]].
+- [[Character Lore/Beasts & Creatures/Vault ghouls|Ghouls]].
 
 These encounters made the vault feel less like an abandoned ruin and more like a guarded structure still reacting to intruders.
 

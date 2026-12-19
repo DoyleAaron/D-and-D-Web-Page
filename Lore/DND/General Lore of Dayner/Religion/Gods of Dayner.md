@@ -1,21 +1,41 @@
-# Gods and Faiths of Dayner
+# Gods and faiths of Dayner
 
-Dayner has no single universal religion. Temples, household rites, military chapels, sailor traditions, sacred forests, and hidden cults overlap across every realm. Some powers are widely recognised gods; others are regional beings, infernal patrons, or shared traditions whose divine status remains disputed.
+## Divine ranks
 
-## Major Faiths
+Seven powers appear in Etheryia’s divine hierarchy. Bahamut’s rank is fixed at 10. The other numbers are working placements. The Raven Queen has a category and a range, with her exact rank still open.
 
-- [[General Lore of Dayner/Religion/Gods of Dayner/Bahamut|Bahamut, the Platinum Dragon]] - Justice, protection, honour, and metallic dragons.
-- [[General Lore of Dayner/Religion/Gods of Dayner/Tyr|Tyr, the Maimed God]] - Law, courage, justice, and war.
-- [[General Lore of Dayner/Religion/Gods of Dayner/Selune|Selune, the Moonmaiden]] - Moonlight, navigation, travellers, and dreams.
-- [[General Lore of Dayner/Religion/Gods of Dayner/Valkur|Valkur, the Mighty]] - Sailors, ships, courage, and favourable winds.
-- [[General Lore of Dayner/Religion/Gods of Dayner/Shar|Shar, the Mistress of Night]] - Darkness, loss, secrets, and forgetfulness.
-- [[General Lore of Dayner/Religion/Gods of Dayner/Asmodeus|Asmodeus, Lord of the Nine Hells]] - Tyranny, contracts, infernal hierarchy, and power.
+| Power | Rank | Standing | Connection to the story |
+| --- | --- | --- | --- |
+| [[General Lore of Dayner/Religion/Gods of Dayner/Gaia|Gaia / Balthazar]] | **20** | Greater | Soul of Etheryia, maker of the Three and the Eye |
+| [[General Lore of Dayner/Religion/Gods of Dayner/Asmodeus|Asmodeus]] | **18** | Greater | [[Character Lore/Modern Characters/Father Maltrius Kael|Father Maltrius]] and the corruption of Lavalto Lake |
+| [[General Lore of Dayner/Religion/Gods of Dayner/Bahamut|Bahamut]] | **10** | Lesser | [[Character Lore/Player Characters/Varin (Aiden)|Varin]] and the Platinum Hand, Rekka Redtooth and Mother Thessaly Brightwater |
+| [[General Lore of Dayner/Religion/Gods of Dayner/Serenia|Serenia]] | **8** | Lesser | The Veiled Heart gave [[Character Lore/Player Characters/Leontius (Ronan)|Leontius]] his divine sight |
+| [[General Lore of Dayner/Religion/Gods of Dayner/Zephyrion|Zephyrion]] | **7** | Lesser | The Indifferent Tide, [[Character Lore/Modern Characters/Captain Kirk|Captain Kirk]]’s patron |
+| [[General Lore of Dayner/Religion/Gods of Dayner/Avethis|Avethis]] | **6** | Lesser, under review | The Eye witnessed past and future in [[Sessions/The Ossian Vault|Ossian’s vault]] |
+| [[General Lore of Dayner/Religion/Gods of Dayner/The Raven Queen|The Raven Queen]] | **6–10** | Lesser | Exact placement unassigned |
 
-## Ancient and Regional Powers
+**Avethis** can witness anyone’s past and future. That reach prompted a proposal to raise the Eye’s rank to 13, in the intermediate band. The working rating remains 6.
 
-- [[General Lore of Dayner/Religion/Gods of Dayner/Avethis|Avethis, the Undying Gaze]] - Witness, memory, observation, and time seen without judgement.
-- [[General Lore of Dayner/Religion/Gods of Dayner/The Drowned God|The Drowned God]] - Ocean depths, drowning, sacrifice, and dangerous coastal cults.
-- [[General Lore of Dayner/Religion/Gods of Dayner/The Steady Flame|The Steady Flame]] - A shared multi-faith tradition based on endurance and communal worship.
+The divine scale runs from quasi-deities at 0 through demigods at 1–5, lesser deities at 6–10, intermediate deities at 11–15 and greater deities at 16–20. Overdeities occupy ranks 21 and above.
+
+## Other gods and their followers
+
+The following faiths have no recorded numerical rank.
+
+- [[General Lore of Dayner/Religion/Gods of Dayner/Avandra|Avandra]] · Travel and change. Sister Halwynn travels the roads and Sister Vera Colm serves at the Tidemark Shrine in Darwaeton.
+- [[General Lore of Dayner/Religion/Gods of Dayner/Corellon|Corellon]] · Syllen Vaer tends the garden shrine in Yhey.
+- [[General Lore of Dayner/Religion/Gods of Dayner/Ederith|Ederith, Keeper of Paths]] · Vessa Dorn keeps the shrine of paths, crossings and transitions in Resross.
+- [[General Lore of Dayner/Religion/Gods of Dayner/The Harvest Lord|The Harvest Lord]] · Father Aldwin Sarre and Father Selwyn Oathkeeper both trained in this tradition.
+- [[General Lore of Dayner/Religion/Gods of Dayner/Moradin|Moradin]] · The dwarven tradition of [[Character Lore/Modern Characters/Brell Hammerstone|Brell Hammerstone]].
+- [[General Lore of Dayner/Religion/Gods of Dayner/Selune|Selûne, the Moonmaiden]] · Sister Maren Tidecaller and Dorek Ashfall look to the moon for guidance.
+- [[General Lore of Dayner/Religion/Gods of Dayner/Shar|Shar, Mistress of Night]] · Darkness, loss, secrets and forgetfulness.
+- [[General Lore of Dayner/Religion/Gods of Dayner/Tyr|Tyr, the Maimed God]] · Father Edric Ironvow serves the god of justice and war. Captain Harlan Dusk also respects Tyr.
+- [[General Lore of Dayner/Religion/Gods of Dayner/Valkur|Valkur, the Mighty]] · Sailors, ships, courage and favourable winds.
+
+## Cults and shared traditions
+
+- [[General Lore of Dayner/Religion/Gods of Dayner/The Drowned God|The Drowned God]] · A disputed power worshipped in coastal cults.
+- [[General Lore of Dayner/Religion/Gods of Dayner/The Steady Flame|The Steady Flame]] · Brother Aldwin Oathheart follows this shared tradition of endurance and communal worship.
 
 ## Religious Institutions
 
@@ -34,6 +54,10 @@ Kluimont combines formal temples, sailor shrines, arcane study, dubious local go
 ### Lavalto's Infernal and Civic Faiths
 
 Lavalto contains ordinary multi-faith shrines alongside open or semi-open infernal practice among powerful vampire households. Asmodeus is the most politically dangerous organised faith, but Shar, the Drowned God, and local volcanic traditions also appear.
+
+### Shrines in Islefield
+
+At [[Character Lore/People and Places/Resross market|Resross]], Vessa Dorn keeps a small stone shrine to **Ederith, Keeper of Paths**, a minor god of paths, crossings and transitions. Incense and dried herbs scent the shrine. In [[Character Lore/People and Places/Yhey market|Yhey]], Syllen Vaer tends the shrine of **Corellon**. It opens onto a garden, with a bronze bowl for offerings. Syllen serves worshippers of any race.
 
 ## Recent Religious Developments
 

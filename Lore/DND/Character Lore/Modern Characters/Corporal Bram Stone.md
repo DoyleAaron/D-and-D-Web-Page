@@ -67,3 +67,9 @@ Following the completion of the mission, Bram departed with the rest of the esco
 ## Notable Quote
 
 > "I'll check the route ahead. If there's trouble, you'll know before it knows you."
+
+## Campaign One
+
+Bram initially joined the search for the source of the nightmares. Elira offered to take his place after the fight at the priest's house. At the [[Calendar/1225-03-04|March 4 audience]], Queen Maera identified Bram as a traitor connected to hostile covert channels.
+
+The envoy's network used blackmail to obtain names, movements and details of what the party carried. Bram passed them to [[Character Lore/Modern Characters/Lady Envoy Myrelle|Myrelle]]. He believed the Queen was lying. The account leaves the precise leverage over him unclear.

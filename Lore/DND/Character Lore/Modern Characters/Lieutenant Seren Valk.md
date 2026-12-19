@@ -21,7 +21,7 @@ Instead, she thrived. The work was brutal, the prisoners were monsters, and the 
 
 She is not cruel. She takes no pleasure in the prisoners' suffering. But she believes, as [Grimstone](../../Character%20Lore/Modern%20Characters/Warden-Captain%20Halvard%20Grimstone.md) does, that some people belong in cages. Her job is to keep them there. She does it well.
 
-Lately, something has been bothering her. [Prisoner 7](../../Character%20Lore/Modern%20Characters/Prisoner%207.md) — the ancient dwarf from Debourg — has been screaming about doors and darkness. And someone has been digging a tunnel.
+Valk was ordered to watch [[Character Lore/Modern Characters/Prisoner 7|Prisoner 7]] closely while he was held in isolation at Oyard. She also discovered signs of tunnelling at the prison. Whether the tunnel played any part in his escape remains unknown.
 
 ## Personality
 - **Quietly competent** — handles problems before they become crises
@@ -39,11 +39,11 @@ Lately, something has been bothering her. [Prisoner 7](../../Character%20Lore/Mo
 
 ## Relationships
 - **Warden-Captain Halvard Grimstone:** Mentor and commander; she'd die for him
-- **Prisoner 7:** Ordered to watch him closely; disturbed by his recent ravings
+- **Prisoner 7:** Assigned to watch him before he escaped
 - **Father Aldric Mourning:** Respects his kindness even if she doesn't share it
 - **Merchant Ulric Harren:** Finds him too curious; watches him during visits
 - **The guards:** Respected but not loved; she's fair, not friendly
 
 ---
 
-*"The Warden calls this place a solution. It's not. It's a question we've stopped asking: what do we do with people who can't be redeemed but shouldn't be killed? We put them here. We feed them. We work them. We wait for them to die. It's not justice — it's storage. But someone has to guard the storage room, and I'm better at it than most. What bothers me is [Prisoner 7](../../Character%20Lore/Modern%20Characters/Prisoner%207.md). He's been here since before I was born. He never spoke, never moved more than he had to. Now he screams all night about doors opening. What door? What does he know that we don't?"*
+*"The Warden calls this place a solution. It's not. It's a question we've stopped asking: what do we do with people who can't be redeemed but shouldn't be killed? We put them here. We feed them. We work them. We wait for them to die. It's not justice — it's storage. But someone has to guard the storage room, and I'm better at it than most."*

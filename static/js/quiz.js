@@ -14,100 +14,15 @@ const QuizModule = (function() {
   let loreData = null;
   let isLoading = false;
 
-  // Base path for fetching lore files (must match server structure)
-  const LORE_BASE_PATH = 'Lore/DND/';
-
-  // All lore file paths organized by category
-  const LORE_FILES = {
-    modernCharacters: {
-      basePath: 'Character Lore/Modern Characters/',
-      files: [
-        'King Tarvin Braeden IV.md', 'Queen Maera Braeden.md', 'Lord-Marshal Caelric Ironward.md',
-        'Lady Envoy Myrelle.md', 'Bridge-Warden Elara Thornguard.md', 'Captain Mira Blackshore.md',
-        'Warden Hella Stonebrow.md', 'Bramwell Stone.md', 'Cleric Veyner Drosk.md',
-        'Lord Adrian Silwynn.md', 'Captain Darren Glaze.md', 'Captain Gareth Wystan.md',
-        'Captain Hilda Stonebreaker.md', 'Trader Korgin Deepdelve.md', 'Guildmaster Brogar Flamevein.md',
-        'Father Aldric Mourning.md', 'High Chamberlain Aldous Fenn.md', 'Knight-Commander Cedric Hallam.md',
-        'Consul Alistair Bryne.md', 'Marshal Corin Ashfeld.md', 'Commander Brynn Ashworth.md',
-        'Portreeve Garrett Dunholm.md', 'Lord-Governor Callum Westmarch.md', 'Magistrate Vorn Hallas.md',
-        'Fleet-Captain Isolde Merrick.md', 'Fenris Thorne.md', 'Aelindra Mistwalker.md',
-        'Serath Valen.md', 'Kira Stoneheart.md', 'Hestia Vael.md', 'Elder Maeven Shawl.md',
-        'Harbormaster Edric Salthollow.md', 'Father-Commander Aldous Valorian.md', 'High Archon Lysanthe Kilmora.md',
-        'Chris Meudec.md', 'Scrit.md',
-        'Brell Hammerstone.md', 'Brother Aldwin Oathheart.md', 'Captain GreyHorse.md', 'Captain Harlan Dusk.md',
-        'Commander Aleth Varne.md', 'Donaer Thess.md', 'Dorek Ashfall.md', 'Edric Voss.md',
-        'Father Edric Ironvow.md', 'Fiora Dawnpetal.md', 'Grint Copperhand.md',
-        'Mother Thessaly Brightwater.md', 'Rekka Redtooth.md', 'Selen Vareth.md',
-        'Seyla Vane.md', 'Sister Maren Tidecaller.md', 'Tharion Aelindre.md', 'Welan Orvath.md'
-      ]
-    },
-    historicCharacters: {
-      basePath: 'Character Lore/Historic Characters/',
-      files: [
-        'Balthazar The Great Wizard.md',
-        'General Arach Tharne.md', 'General Yon Garathorn.md', 'Grand Inquisitor Pellaro.md',
-        'High Thane Broldir Flameforged.md', 'Imperial Warmaster Dravarian.md',
-        'Legate Sienna Valtoris.md', 'Pirate Queen Aris Steel-Eye.md',
-        'Princess Araleth Oakheath.md', 'Sea Lord Helmar Lynth.md', 'Valdrek Ossian.md'
-      ]
-    },
-    beastsCreatures: {
-      basePath: 'Character Lore/Beasts & Creatures/',
-      files: [
-        'Amethyst Golem.md', 'Bagi the Brass Tempest.md', 'Blue Fire Golem.md',
-        'Elven Tree Golem.md', 'Eye Golem.md', 'Lava Golem.md', 'Sandmaw.md',
-        'The Spehlina.md', 'Vasskren the Undying Sentinel.md', 'Volcanic Screecher.md',
-        'Weeping Angel.md', 'Wrought-Iron House Golem.md'
-      ]
-    },
-    kingdoms: {
-      Braewood: {
-        capital: ['Capital/Braewood City.md'],
-        large: ['Large Cities/Eaveton.md', 'Large Cities/Mortling Stronghold.md', 'Large Cities/Phine.md'],
-        medium: ['Medium City/Barge.md', 'Medium City/Kadena.md', 'Medium City/Sheyton.md', 'Medium City/Strane.md'],
-        towns: ['Town/Ardismouth.md', 'Town/Borugham.md', 'Town/Cleamond.md', 'Town/Gitstin.md', 'Town/Osegas.md', 'Town/Yotherdon.md'],
-        villages: ['Village/Adaham.md', 'Village/Dalo.md', 'Village/Frore.md', 'Village/Ioxyhull.md', 'Village/Rens.md', 'Village/Vorton.md']
-      },
-      Islefield: {
-        capital: ['Capital/Islefield City.md'],
-        large: ['Large Cities/Rye.md'],
-        medium: [
-          'Medium Cities/Agosgas.md', 'Medium Cities/Antstel.md', 'Medium Cities/Cheling.md',
-          'Medium Cities/Esterhull.md', 'Medium Cities/Yhey.md'
-        ],
-        towns: ['Town/Avinin.md', 'Town/Beyross.md', 'Town/Halten.md', 'Town/Resross.md', 'Town/Slido.md'],
-        villages: [
-          'Village/Cok.md', 'Village/Eighwood.md', 'Village/Guatpool.md', 'Village/Okcaster.md',
-          'Village/Praso.md', 'Village/Sable.md', 'Village/Stanron.md', 'Village/Ulsall.md', 'Village/Wrando.md'
-        ]
-      },
-      Kluimont: {
-        capital: ['Capital/Kluimont City.md'],
-        large: ['Large Cities/Eimgend.md'],
-        medium: ['Medium Cities/Qrey.md', 'Medium Cities/Slonmore.md'],
-        towns: ['Town/Sord.md', 'Town/Tarora.md'],
-        villages: [
-          'Village/Ajag.md', 'Village/Ansdale.md', 'Village/Aresphia.md', 'Village/Kilson.md',
-          'Village/Klovine.md', 'Village/Lloy.md', 'Village/Ukrolis.md', 'Village/Yuosburn.md'
-        ]
-      },
-      Lavalto: {
-        large: ['Large Cities/Darwaeton.md'],
-        medium: ['Medium Cities/Flison.md'],
-        towns: ['Town/Agosron.md']
-      }
-    }
-  };
-
   // Historic battles data from Historic Battles.md
   const HISTORIC_BATTLES = [
-    { name: 'Battle of Iron Break', year: '650 C.C.', victor: 'Tharnic Empire', loser: 'Dwarven Rebels', keyFigure: 'General Arach Tharne', path: 'General Lore of Dayner/History/Historic Battles.md' },
-    { name: 'Siege of Treadfast Hold', year: '715 C.C.', victor: 'Dwarven Coalition', loser: 'Tharnic Empire', keyFigure: 'High Thane Broldir Flameforged', path: 'General Lore of Dayner/History/Historic Battles.md' },
-    { name: 'Hammerfall Uprising', year: '720 C.C.', victor: 'Allied Coalition', loser: 'Tharnic Empire', keyFigure: 'Imperial Warmaster Dravarian', path: 'General Lore of Dayner/History/Historic Battles.md' },
-    { name: 'Last Stand at Barash Gorge', year: '728 C.C.', victor: 'Rebels', loser: 'Tharnic Empire', keyFigure: 'Grand Inquisitor Pellaro', path: 'General Lore of Dayner/History/Historic Battles.md' },
-    { name: 'Naval Battle of Sunken Crags', year: '802 C.C.', victor: 'Sea Lord Helmar Lynth', loser: 'Pirate Queen Aris', keyFigure: 'Sea Lord Helmar Lynth', path: 'General Lore of Dayner/History/Historic Battles.md' },
-    { name: 'Battle of Red Wheat', year: '915 C.C.', victor: 'Islefield', loser: 'Braewood', keyFigure: 'Sir Aldarion Evensong', path: 'General Lore of Dayner/History/Historic Battles.md' },
-    { name: 'Skirmish of Dwarven Watch', year: '962 C.C.', victor: 'Clanlord Fandrin Ironflare', loser: 'Mercenaries', keyFigure: 'Clanlord Fandrin Ironflare', path: 'General Lore of Dayner/History/Historic Battles.md' }
+    { name: 'Battle of Iron Break', year: '650 C.C.', victor: 'Tharnic Empire', loser: 'Dwarven Rebels', keyFigure: 'General Arach Tharne', path: 'General Lore of Dayner/History/Historic Battles/War of the Sundered Chains.md' },
+    { name: 'Siege of Treadfast Hold', year: '715 C.C.', victor: 'Dwarven Coalition', loser: 'Tharnic Empire', keyFigure: 'High Thane Broldir Flameforged', path: 'General Lore of Dayner/History/Historic Battles/War of the Sundered Chains.md' },
+    { name: 'Hammerfall Uprising', year: '720 C.C.', victor: 'Allied Coalition', loser: 'Tharnic Empire', keyFigure: 'Imperial Warmaster Dravarian', path: 'General Lore of Dayner/History/Historic Battles/War of the Sundered Chains.md' },
+    { name: 'Last Stand at Barash Gorge', year: '728 C.C.', victor: 'Rebels', loser: 'Tharnic Empire', keyFigure: 'Grand Inquisitor Pellaro', path: 'General Lore of Dayner/History/Historic Battles/War of the Sundered Chains.md' },
+    { name: 'Naval Battle of Sunken Crags', year: '802 C.C.', victor: 'Sea Lord Helmar Lynth', loser: 'Pirate Queen Aris', keyFigure: 'Sea Lord Helmar Lynth', path: 'General Lore of Dayner/History/Historic Battles/Kingdom Formation and Border Wars.md' },
+    { name: 'Battle of Red Wheat', year: '915 C.C.', victor: 'Islefield', loser: 'Braewood', keyFigure: 'Sir Aldarion Evensong', path: 'General Lore of Dayner/History/Historic Battles/Kingdom Formation and Border Wars.md' },
+    { name: 'Skirmish of Dwarven Watch', year: '962 C.C.', victor: 'Clanlord Fandrin Ironflare', loser: 'Mercenaries', keyFigure: 'Clanlord Fandrin Ironflare', path: 'General Lore of Dayner/History/Historic Battles/Kingdom Formation and Border Wars.md' }
   ];
 
   // Historic events from Ancient History.md
@@ -123,7 +38,7 @@ const QuizModule = (function() {
   // Historic characters
   const HISTORIC_CHARACTERS = [
     { name: 'Bagi the Brass Tempest', race: 'Brass Dragon', faction: 'Kluimont (Bound)', role: 'Ancient guardian', era: '~1200 years old', path: 'Character Lore/Beasts & Creatures/Bagi the Brass Tempest.md' },
-    { name: 'Balthazar the Great Wizard', race: 'Human (Transcended)', faction: 'Islefield', role: 'Ancient wizard', era: 'Over 1000 years old', path: 'Character Lore/Historic Characters/Balthazar The Great Wizard.md' },
+    { name: 'Balthazar the Great Wizard', race: 'Soul of Etheryia', faction: 'Islefield', role: 'Gaia, maker of the Eye and the Three', era: 'Before written memory', path: 'Character Lore/Historic Characters/Balthazar The Great Wizard.md' },
     { name: 'General Arach Tharne', race: 'Human', faction: 'Tharnic Empire', role: 'Brutal commander', era: '650 C.C.', path: 'Character Lore/Historic Characters/General Arach Tharne.md' },
     { name: 'General Yon Garathorn', race: 'Human', faction: 'Braewood', role: 'Defensive strategist', era: '1080-1160 C.C.', path: 'Character Lore/Historic Characters/General Yon Garathorn.md' },
     { name: 'High Thane Broldir Flameforged', race: 'Dwarf', faction: 'Dwarven Coalition', role: 'Rebel leader', era: '710-730 C.C.', path: 'Character Lore/Historic Characters/High Thane Broldir Flameforged.md' },
@@ -138,6 +53,12 @@ const QuizModule = (function() {
 
   // Beasts and Creatures
   const BEASTS_CREATURES = [
+    { name: 'Avaranth', type: 'Gold Dragon', role: 'Dragon who spoke to the party after the three trials', path: 'Character Lore/Beasts & Creatures/Avaranth.md' },
+    { name: 'The owlbear', type: 'Owlbear', role: 'Guided the lost travellers back to the path', path: 'Character Lore/Beasts & Creatures/The owlbear.md' },
+    { name: 'Danny', type: 'Mimic', role: 'Carved chair hiding the Thoughtseed Medallion', path: 'Character Lore/Beasts & Creatures/Danny.md' },
+    { name: 'Monoko', type: 'Dog', role: 'Skippy’s companion in Wallside', path: 'Character Lore/Beasts & Creatures/Monoko.md' },
+    { name: 'The Rag Sentinel', type: 'Returning guardian', role: 'Defender of the Wallside house', path: 'Character Lore/Beasts & Creatures/The Rag Sentinel.md' },
+    { name: 'The copper dragon of Iroware', type: 'Copper Dragon', role: 'Dragon seen above the High Circles', path: 'Character Lore/Beasts & Creatures/The copper dragon of Iroware.md' },
     { name: 'Amethyst Golem', type: 'Psionic Construct', role: 'Vault guardian', path: 'Character Lore/Beasts & Creatures/Amethyst Golem.md' },
     { name: 'Bagi the Brass Tempest', type: 'Brass Dragon', role: 'Ancient guardian', path: 'Character Lore/Beasts & Creatures/Bagi the Brass Tempest.md' },
     { name: 'Blue Fire Golem', type: 'Elemental Construct', role: 'Vault guardian', path: 'Character Lore/Beasts & Creatures/Blue Fire Golem.md' },
@@ -145,7 +66,7 @@ const QuizModule = (function() {
     { name: 'Eye Golem', type: 'Arcane Construct', role: 'Watcher and vault guardian', path: 'Character Lore/Beasts & Creatures/Eye Golem.md' },
     { name: 'Lava Golem', type: 'Infernal Construct', role: 'Blackthorn House guardian', path: 'Character Lore/Beasts & Creatures/Lava Golem.md' },
     { name: 'Sandmaw', type: 'Monstrosity', role: 'Desert predator', path: 'Character Lore/Beasts & Creatures/Sandmaw.md' },
-    { name: 'The Spehlina', type: 'Corrupted Elemental', role: 'Ancient lake guardian', path: 'Character Lore/Beasts & Creatures/The Spehlina.md' },
+    { name: 'The Spehlina', type: 'Corrupted Elemental', role: 'Last guardian of Lavalto Lake, slain in 1225', path: 'Character Lore/Beasts & Creatures/The Spehlina.md' },
     { name: 'Vasskren the Undying Sentinel', type: 'Undead Guardian', role: 'Final vault sentinel', path: 'Character Lore/Beasts & Creatures/Vasskren the Undying Sentinel.md' },
     { name: 'Volcanic Screecher', type: 'Monstrosity', role: 'Volcanic predator', path: 'Character Lore/Beasts & Creatures/Volcanic Screecher.md' },
     { name: 'Weeping Angel', type: 'Necromantic Construct', role: 'Corridor guardian', path: 'Character Lore/Beasts & Creatures/Weeping Angel.md' },
@@ -172,41 +93,18 @@ const QuizModule = (function() {
       events: HISTORIC_EVENTS
     };
 
-    // Load modern characters
-    for (const file of LORE_FILES.modernCharacters.files) {
-      try {
-        const response = await fetch(LORE_BASE_PATH + LORE_FILES.modernCharacters.basePath + encodeURIComponent(file));
-        if (response.ok) {
-          const content = await response.text();
-          const charData = parseCharacterFile(content, file);
-          if (charData) {
-            charData.path = LORE_FILES.modernCharacters.basePath + file;
-            charData.era = 'Modern';
-            loreData.characters.push(charData);
-          }
-        }
-      } catch (e) { /* Skip */ }
-    }
-
-    // Load settlements
-    for (const [kingdom, categories] of Object.entries(LORE_FILES.kingdoms)) {
-      const basePath = `Kingdoms/${kingdom}/`;
-      for (const [category, files] of Object.entries(categories)) {
-        for (const file of files) {
-          try {
-            const response = await fetch(LORE_BASE_PATH + basePath + file.replace(/ /g, '%20'));
-            if (response.ok) {
-              const name = file.split('/').pop().replace('.md', '');
-              const settlementData = { 
-                name, 
-                kingdom, 
-                type: getCategoryLabel(category),
-                path: basePath + file
-              };
-              loreData.settlements.push(settlementData);
-            }
-          } catch (e) { /* Skip */ }
-        }
+    const types = {
+      Capital: 'Capital', 'Large Cities': 'Large City', 'Medium Cities': 'Medium City',
+      'Medium City': 'Medium City', Town: 'Town', Village: 'Village'
+    };
+    for (const { path, profile, place } of await window.getQuizSources()) {
+      const parts = path.split('/');
+      const filename = parts.at(-1);
+      if (profile) {
+        const character = parseCharacterFile(profile, filename);
+        if (character) loreData.characters.push({ ...character, path, era: 'Modern' });
+      } else if (place && types[parts[2]]) {
+        loreData.settlements.push({ name: filename.replace('.md', ''), kingdom: parts[1], type: types[parts[2]], path });
       }
     }
 
@@ -215,7 +113,7 @@ const QuizModule = (function() {
       { name: 'Braewood', ruler: 'King Tarvin Braeden IV', specialty: 'largest army', race: 'Human majority', capital: 'Braewood City', path: 'Kingdoms/Braewood/Braewood.md' },
       { name: 'Islefield', ruler: 'Queen Atheliana Aeristel', specialty: 'trade and diplomacy', race: 'Elven-led', capital: 'Islefield City', path: 'Kingdoms/Islefield/Islefield.md' },
       { name: 'Kluimont', ruler: 'High Archon Lysanthe Kilmora', specialty: 'arcane magic', race: 'Secretive', capital: 'Kluimont City', path: 'Kingdoms/Kluimont/Kluimont.md' },
-      { name: 'Lavalto', ruler: 'Lord Adrian Silwynn', specialty: 'vampire-ruled', race: 'Undead/Vampire', capital: 'Darwaeton', path: 'Kingdoms/Lavalto/Lavalto.md' }
+      { name: 'Lavalto', ruler: 'Lord Adrian Silwynn', specialty: 'volcanic resources and vampire families', race: 'Undead/Vampire', capital: 'Darwaeton', path: 'Kingdoms/Lavalto/Lavalto.md' }
     ];
 
     isLoading = false;
@@ -232,16 +130,11 @@ const QuizModule = (function() {
     const ageMatch = content.match(/\*\*Age\*\*\s*\|\s*([^\n|]+)/i);
     
     if (titleMatch) data.title = titleMatch[1].trim();
-    if (raceMatch) data.race = raceMatch[1].trim();
+    if (raceMatch && !/assumed|unknown/i.test(raceMatch[1])) data.race = raceMatch[1].split(' (')[0].trim();
     if (locationMatch) data.location = locationMatch[1].trim().split(',')[0].trim();
     if (ageMatch) data.age = ageMatch[1].trim();
     
     return (data.title || data.race || data.location) ? data : null;
-  }
-
-  function getCategoryLabel(category) {
-    const labels = { capital: 'Capital', large: 'Large City', medium: 'Medium City', towns: 'Town', villages: 'Village' };
-    return labels[category] || category;
   }
 
   function createQuizPanel() {
@@ -333,6 +226,7 @@ const QuizModule = (function() {
     
     document.getElementById('quiz-loading').style.display = 'none';
     currentQuestions = generateQuestions(totalQuestions);
+    totalQuestions = currentQuestions.length;
     currentQuestionIndex = 0;
     score = 0;
     quizActive = true;
@@ -344,6 +238,7 @@ const QuizModule = (function() {
   function generateQuestions(count) {
     const questions = [];
     const generators = [
+      generateCampaignQuestion,
       generateCharacterRaceQuestion,
       generateCharacterTitleQuestion,
       generateKingdomRulerQuestion,
@@ -361,12 +256,17 @@ const QuizModule = (function() {
       generateCreatureRoleQuestion
     ];
     
+    const used = new Set();
     for (let i = 0; i < count; i++) {
       let attempts = 0;
       let question = null;
       while (!question && attempts < 20) {
         const generator = generators[Math.floor(Math.random() * generators.length)];
-        question = generator();
+        const candidate = generator();
+        if (candidate && !used.has(candidate.question) && new Set(candidate.options).size === 4) {
+          question = candidate;
+          used.add(candidate.question);
+        }
         attempts++;
       }
       if (question) questions.push(question);
@@ -376,10 +276,11 @@ const QuizModule = (function() {
 
   // Modern character questions
   function generateCharacterRaceQuestion() {
-    const chars = loreData.characters.filter(c => c.race);
+    const chars = loreData.characters.filter(c => c.race && c.race !== 'Unknown');
     if (chars.length < 4) return null;
     const char = randomItem(chars);
-    const races = ['Human', 'Elf', 'Half-Elf', 'Dwarf', 'Halfling', 'Tiefling', 'Vampire'];
+    const races = [...new Set(chars.map(c => c.race))];
+    if (races.length < 4) return null;
     const wrongAnswers = races.filter(r => r !== char.race).sort(() => Math.random() - 0.5).slice(0, 3);
     return { question: `What race is ${char.name}?`, correct: char.race, options: shuffleArray([char.race, ...wrongAnswers]), category: 'Characters', sourcePath: char.path, sourceName: char.name };
   }
@@ -388,7 +289,8 @@ const QuizModule = (function() {
     const chars = loreData.characters.filter(c => c.title);
     if (chars.length < 4) return null;
     const char = randomItem(chars);
-    const wrongAnswers = chars.filter(c => c.name !== char.name).map(c => c.title).filter(Boolean).sort(() => Math.random() - 0.5).slice(0, 3);
+    const titles = [...new Set(chars.map(c => c.title))];
+    const wrongAnswers = shuffleArray(titles.filter(title => title !== char.title)).slice(0, 3);
     if (wrongAnswers.length < 3) return null;
     return { question: `What is ${char.name}'s title?`, correct: char.title, options: shuffleArray([char.title, ...wrongAnswers]), category: 'Characters', sourcePath: char.path, sourceName: char.name };
   }
@@ -397,7 +299,7 @@ const QuizModule = (function() {
   function generateKingdomRulerQuestion() {
     const kingdom = randomItem(loreData.kingdoms);
     const wrongAnswers = loreData.kingdoms.filter(k => k.name !== kingdom.name).map(k => k.ruler);
-    return { question: `Who rules ${kingdom.name}?`, correct: kingdom.ruler, options: shuffleArray([kingdom.ruler, ...wrongAnswers]), category: 'Kingdoms', sourcePath: kingdom.path, sourceName: kingdom.name };
+    return { question: kingdom.name === 'Lavalto' ? 'Who is the vampiric patriarch of Darwaeton?' : `Who rules ${kingdom.name}?`, correct: kingdom.ruler, options: shuffleArray([kingdom.ruler, ...wrongAnswers]), category: 'Kingdoms', sourcePath: kingdom.path, sourceName: kingdom.name };
   }
 
   function generateKingdomSpecialtyQuestion() {
@@ -409,7 +311,7 @@ const QuizModule = (function() {
   function generateKingdomCapitalQuestion() {
     const kingdom = randomItem(loreData.kingdoms);
     const wrongAnswers = loreData.kingdoms.filter(k => k.name !== kingdom.name).map(k => k.capital);
-    return { question: `What is the capital of ${kingdom.name}?`, correct: kingdom.capital, options: shuffleArray([kingdom.capital, ...wrongAnswers]), category: 'Kingdoms', sourcePath: kingdom.path, sourceName: kingdom.name };
+    return { question: kingdom.name === 'Lavalto' ? 'What is the largest city on Lavalto?' : `What is the capital of ${kingdom.name}?`, correct: kingdom.capital, options: shuffleArray([kingdom.capital, ...wrongAnswers]), category: 'Kingdoms', sourcePath: kingdom.path, sourceName: kingdom.name };
   }
 
   // Settlement questions
@@ -417,8 +319,9 @@ const QuizModule = (function() {
     if (loreData.settlements.length < 4) return null;
     const settlement = randomItem(loreData.settlements);
     const kingdoms = loreData.kingdoms.map(k => k.name);
+    const subject = settlement.name === 'Eimgend' ? 'the ' + settlement.type.toLowerCase() + ' of Eimgend' : settlement.name;
     const wrongAnswers = kingdoms.filter(k => k !== settlement.kingdom);
-    return { question: `Which kingdom is ${settlement.name} in?`, correct: settlement.kingdom, options: shuffleArray([settlement.kingdom, ...wrongAnswers]), category: 'Settlements', sourcePath: settlement.path, sourceName: settlement.name };
+    return { question: `Which kingdom is ${subject} in?`, correct: settlement.kingdom, options: shuffleArray([settlement.kingdom, ...wrongAnswers]), category: 'Settlements', sourcePath: settlement.path, sourceName: settlement.name };
   }
 
   function generateSettlementTypeQuestion() {
@@ -426,7 +329,7 @@ const QuizModule = (function() {
     const settlement = randomItem(loreData.settlements);
     const types = ['Capital', 'Large City', 'Medium City', 'Town', 'Village'];
     const wrongAnswers = types.filter(t => t !== settlement.type).slice(0, 3);
-    return { question: `What type of settlement is ${settlement.name}?`, correct: settlement.type, options: shuffleArray([settlement.type, ...wrongAnswers]), category: 'Settlements', sourcePath: settlement.path, sourceName: settlement.name };
+    return { question: `What type of settlement is ${settlement.name} in ${settlement.kingdom}?`, correct: settlement.type, options: shuffleArray([settlement.type, ...wrongAnswers]), category: 'Settlements', sourcePath: settlement.path, sourceName: settlement.name };
   }
 
   // Battle questions
@@ -462,7 +365,7 @@ const QuizModule = (function() {
 
   // Historic character questions
   function generateHistoricCharacterFactionQuestion() {
-    const char = randomItem(loreData.historicCharacters);
+    const char = randomItem(loreData.historicCharacters.filter(c => !c.name.startsWith('Balthazar')));
     const allFactions = [...new Set(loreData.historicCharacters.map(c => c.faction))];
     const wrongAnswers = allFactions.filter(f => f !== char.faction).slice(0, 3);
     if (wrongAnswers.length < 3) wrongAnswers.push('Braewood', 'Islefield', 'Neutral');
@@ -478,7 +381,9 @@ const QuizModule = (function() {
   }
 
   function generateCreatureTypeQuestion() {
-    const creature = randomItem(loreData.beastsCreatures);
+    const candidates = loreData.beastsCreatures.filter(c => !c.name.toLowerCase().includes(c.type.toLowerCase()));
+    if (!candidates.length) return null;
+    const creature = randomItem(candidates);
     const allTypes = [...new Set(loreData.beastsCreatures.map(c => c.type))];
     const wrongAnswers = shuffleArray(allTypes.filter(type => type !== creature.type)).slice(0, 3);
     if (wrongAnswers.length < 3) return null;
@@ -491,6 +396,28 @@ const QuizModule = (function() {
     const wrongAnswers = shuffleArray(allRoles.filter(role => role !== creature.role)).slice(0, 3);
     if (wrongAnswers.length < 3) return null;
     return { question: `What role is ${creature.name} known for?`, correct: creature.role, options: shuffleArray([creature.role, ...wrongAnswers]), category: 'Beasts & Creatures', sourcePath: creature.path, sourceName: creature.name };
+  }
+
+  function generateCampaignQuestion() {
+    const [question, correct, b, c, d, sourcePath] = randomItem([
+      ["Who was climbing the mountain under Father Maltrius’s orders when Varin and Morjor died?","Amdir","Kirk","Leontius","Tarth","Sessions/The Ossian Vault.md"],
+      ["What is Bahamut’s divine rank in Dayner?","10","6","7","18","General Lore of Dayner/Religion/Gods of Dayner/Bahamut.md"],
+      ["Which god does Brell Hammerstone name in the dwarven tradition?","Moradin","Tyr","Bahamut","Zephyrion","General Lore of Dayner/Religion/Gods of Dayner/Moradin.md"],
+      ["Which name does Ossian connect to Balthazar in his final entry?","Gaia","Avethis","Asmodeus","Zephyrion","General Lore of Dayner/Religion/Gods of Dayner/Gaia.md"],
+      ["Which deity made the Eye as a companion?","Gaia","Bahamut","Serenia","Zephyrion","General Lore of Dayner/Religion/Gods of Dayner/Gaia.md"],
+      ["Who is the Undying Gaze?","Avethis","Asmodeus","Gaia","Bahamut","General Lore of Dayner/Religion/Gods of Dayner/Avethis.md"],
+      ["Whose blindfold grants Leontius divine sight?","Serenia","Shar","Selune","Avethis","General Lore of Dayner/Religion/Gods of Dayner/Serenia.md"],
+      ["Who holds Captain Kirk’s pact?","Zephyrion","Valkur","The Drowned God","Selune","General Lore of Dayner/Religion/Gods of Dayner/Zephyrion.md"],
+      ["Whose blessing transformed Varin’s remaining arm?","Bahamut","Serenia","Asmodeus","Tyr","General Lore of Dayner/Religion/Gods of Dayner/Bahamut.md"],
+      ["Who purified Lavalto Lake after the final Spehlina died?","Varin","Amdir","Morjor","Captain Kirk","Sessions/Notes/Session 25 Notes.md"],
+      ["Who paid the Spehlina bounty at Darwaeton?","Aldec Tyne","Tharion Aelindre","Liora","Adrian","Calendar/1225-03-14.md"],
+      ["Who gave the party potions after the ring job?","Copper Choir","Candle Dogs","Marsh Rats","Lantern Jacks","Sessions/The Gilded Hand/Session 3.md"],
+      ["Who introduced the recruits to the Gilded Hand headquarters?","Dario Vescari","Beren Holt","Nell Quill","Mara Venn","Sessions/The Gilded Hand/Session 1.md"],
+      ["Who helped Alan pull Crispin from the rubble?","Kio","Alder","Torvun","Darnel","Sessions/Embers of Tharnic/Session 1.md"],
+      ["What did the party receive after Avaranth’s trials?","Horn of the Unbroken Chorus","Pask’s Cinder Rod","Alan’s stick","A greater potion of healing","Sessions/Embers of Tharnic/Session 4.md"]
+    ]);
+    const sourceName = sourcePath.split('/').pop().replace(/\.md$/, '');
+    return { question, correct, options: shuffleArray([correct, b, c, d]), category: 'Campaigns and faiths', sourcePath, sourceName };
   }
 
   function showQuestion() {
@@ -580,7 +507,7 @@ const QuizModule = (function() {
 
   function randomItem(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
   function shuffleArray(arr) { const s = [...arr]; for (let i = s.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [s[i], s[j]] = [s[j], s[i]]; } return s; }
-  function escapeHtml(t) { const d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+  function escapeHtml(t) { const d = document.createElement('div'); d.textContent = t; return d.innerHTML.replace(/"/g, '&quot;'); }
 
   return { init, show, hide };
 })();

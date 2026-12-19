@@ -90,15 +90,19 @@ A Braewood diplomatic mission reached Darwaeton. The party encountered the [[Gen
 
 ### Rimduff Rescue
 
-The party travelled into the Rimduff Isles to rescue Captain Kirk's daughter from Captain Iona. The confrontation exposed the continuing reach of pirate fleets and personal vendettas within Kluimont's island waters.
+The party sailed with [[Character Lore/Modern Characters/Captain Kirk|Captain Kirk]] to recover his daughter [[Character Lore/Modern Characters/Marina Kirk|Marina]]. Captain Iona's five-ship ambush in the Sapphire Strait exposed a vendetta over the death of Admiral Varn Frostwind. On [[Calendar/1225-02-28|February 28]] the survivors counted their losses aboard the Wavecutter.
+
+### The courier and the crown
+
+On [[Calendar/1225-03-03|March 3]], the party defeated the hunters pursuing Fen Aldwick. The next day Queen Maera named Bram Stone as a traitor and committed 10,000 gp to finding a Chosen of Balthazar.
 
 ### Blackthorn House
 
-After returning toward Darwaeton, the party attacked [[Kingdoms/Lavalto/Large Cities/Blackthorn House|Blackthorn House]], defeated the Valdris brood and its constructs, and rescued [[Character Lore/Modern Characters/Liora|Liora]]. The conflict confirmed that Father Maltrius Kael's influence reached close to Darwaeton's civic leadership.
+After returning toward Darwaeton, the party attacked [[Kingdoms/Lavalto/Large Cities/Blackthorn House|Blackthorn House]], escaped the first ambush, returned through the rear, destroyed the basement golem, and rescued [[Character Lore/Modern Characters/Liora|Liora]]. The conflict confirmed that Father Maltrius Kael's influence reached close to Darwaeton's civic leadership.
 
 ### The Spehlina Crisis
 
-The corrupted [[Character Lore/Beasts & Creatures/The Spehlina|Spehlina]] threatened traffic, settlements, and the planned summit. The party and recruited allies defeated the creature and purified the lake, preventing the worst effects of its corruption. The mission's 10,000-gold reward was paid in Darwaeton.
+During [[Calendar/1225-03-07_to_03-13|March 7–13, 1225]], the party and their allies killed [[Character Lore/Beasts & Creatures/The Spehlina|the final Spehlina of Lavalto Lake]]. The death blast killed allies and nearly claimed Morjor and Amdir. Varin cleansed the lake with his draconic arm. Aldec Tyne paid the 10,000 gp bounty on [[Calendar/1225-03-14|March 14]].
 
 ### The Ossian Vault
 
@@ -110,16 +114,19 @@ Inside the Ossian Vault, time passed at roughly one day outside for every hour w
 
 [[General Lore of Dayner/History/Recovered Books and Tomes/Ossian's Research Codex|Ossian's Research Codex]] revealed that Gaia made Avethis and the three powers associated with the Threefold Way. Its central conclusion is that **Gaia is Balthazar**. The codex also points toward a sealed lower archive beneath Islefield.
 
-## Present Position
+Gaia is the soul of Etheryia, the planet of which Dayner is a part. See [[General Lore of Dayner/Religion/Gods of Dayner/Gaia|Gaia]] and [[Sessions/The Ossian Vault|The Ossian Vault]].
 
-As of the latest public record:
+### The killings outside the Ossian Vault
+
+The elves who accompanied the party into the vault killed [[Character Lore/Player Characters/Varin (Aiden)|Varin]] and [[Character Lore/Player Characters/Morjor the Enlightened (Jack)|Morjor]] immediately after they emerged. The elves judged that the two knew too much and wanted to keep the vault’s discoveries to themselves. [[Character Lore/Player Characters/Amdir Aeristel (Aaron)|Amdir]] was climbing the mountain under orders from [[Character Lore/Modern Characters/Father Maltrius Kael|Father Maltrius]]. The deaths ended [[Sessions/The Trinity of Balthazar|Campaign One]].
+
+## At the close of the campaign
 
 - The Spehlina crisis is over, but its corruption and intended use remain politically important.
-- The queens' summit is still approaching.
-- The party possesses new knowledge about Balthazar, Avethis, and the Threefold artefacts.
+- The locator was due on [[Calendar/1225-03-31|March 31]] and the queens' summit was scheduled for [[Calendar/1225-04-23|April 23]].
 - Kluimont continues to guard its dragon and arcane secrets.
 - Lavalto remains divided among civic, pureblood, and infernal interests.
-- Islefield's hidden records have become the next major source of historical and political pressure.
+- Ossian’s last clue pointed to the sealed lower archive beneath Islefield.
 
 ---
 

@@ -2,6 +2,7 @@
 
 | | |
 |---|---|
+| **Divine rank** | Unassigned |
 | **Domains** | Justice, law, war, courage |
 | **Alignment** | Lawful Good |
 | **Symbol** | Balanced scales resting on a warhammer |
@@ -24,6 +25,10 @@ Father Halden was a priest who fell to corruption and was later slain during the
 - **Bahamut:** Close ally; Tyr emphasises judgement and law while Bahamut emphasises protection and honour.
 - **Asmodeus:** Enemy, particularly where law is twisted into tyranny or infernal contract.
 - **The Steady Flame:** Tyr's priests may share isolated multi-faith temples where no dedicated chapel exists.
+
+## Followers in Dayner
+
+[[Character Lore/Modern Characters/Father Edric Ironvow|Father Edric Ironvow]] serves Tyr as a war cleric. [[Character Lore/Modern Characters/Captain Harlan Dusk|Captain Harlan Dusk]] respects Tyr in the tradition of Braewood’s military.
 
 ## Related Lore
 

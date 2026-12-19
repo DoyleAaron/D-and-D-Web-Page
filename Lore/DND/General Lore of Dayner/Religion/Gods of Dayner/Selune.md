@@ -2,6 +2,7 @@
 
 | | |
 |---|---|
+| **Divine rank** | Unassigned |
 | **Domains** | Moon, stars, navigation, wanderers, dreams |
 | **Alignment** | Chaotic Good |
 | **Symbol** | A pair of eyes surrounded by seven silver stars |
@@ -20,6 +21,10 @@ Selune's worship overlaps comfortably with Valkur in tolerant ports: she guides 
 Selune and Shar are treated as divine opposites in many traditions. Their conflict represents light against concealment, memory against chosen forgetting, and guidance against despair.
 
 Not every Selunite hunts Shar's followers, but organised attempts to spread supernatural darkness or erase memory draw direct opposition.
+
+## Followers in Dayner
+
+[[Character Lore/Modern Characters/Sister Maren Tidecaller|Sister Maren Tidecaller]], the Ironwake’s chaplain, reads the moon and stars as Selûne’s guidance. [[Character Lore/Modern Characters/Dorek Ashfall|Dorek Ashfall]] follows the Moonmaiden informally and navigates by the moon.
 
 ## Related Lore
 

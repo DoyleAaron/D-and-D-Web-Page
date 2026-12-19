@@ -50,3 +50,5 @@ Ossian was dangerous, but his obsession also made him one of the campaign's most
 ## Notable Quote
 
 > "The Eye has already seen you. It sees everything. Welcome to the record."
+
+[[Sessions/The Ossian Vault|The vault expedition and the three questions]] · [[Sessions/Notes/Session 30 Notes|Session 30]]

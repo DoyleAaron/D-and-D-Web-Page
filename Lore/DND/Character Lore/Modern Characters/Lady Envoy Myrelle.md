@@ -29,12 +29,14 @@ She is also a traitor.
 
 ## Role in the Kingdom
 Officially: Recovers magical artifacts and handles sensitive diplomatic missions.
-Actually: Steals relics, manipulates evidence, and serves an unknown conspiracy.
+Behind the assignment, Myrelle worked for the vampires of Lavalto. Their cleric offered to turn her in exchange for help gathering the Trinity. The promise of immortality drew her in. She encouraged Amdir to believe she intended to infiltrate Kluimont. Bram supplied details about the party under pressure.
+
+The correspondence uses the spelling Mirelle. Some early accounts use Marelle. See [[General Lore of Dayner/History/Recovered Books and Tomes/Mirelle's Correspondence|Mirelle's Correspondence]].
 
 ## Relationships
 - **The Crown:** They trust her completely. This is a mistake.
 - **Clerk Ellisar Wrenford:** Her puppet in the Vault-Ledger Office. He adjusts paperwork to hide her thefts.
-- **Her Hidden Order:** Her true loyalty lies here. What they want, she provides.
+- **Lavalto’s purebloods** sought the relics through her contacts.
 - **Kluimont:** Blamed for her crimes. She finds this amusing.
 
 ## Notable Quote

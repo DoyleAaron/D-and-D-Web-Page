@@ -95,3 +95,11 @@ The Darwaeton Council, chaired publicly by Mayor Adrian. Lord Adrian Silwynn and
 - Darwaeton's public council is genuine, but vampires and their dependants control enough seats, debts, and private guards to determine any decision that matters.
 - Lord Adrian Silwynn is the city's long-term power broker. Whether Mayor Adrian is a separate subordinate, a public identity, or part of a deliberate naming confusion can remain flexible until needed.
 - Blood taxes, enthralled agents, hidden catacombs, and infernal rites sustain the old families' control.
+
+## Campaign One in Darwaeton
+
+The council received the Braewood escort. Liora's invitation led to an investigation of shared nightmares, the fight with Father Halden and a blood pact. The party later rescued Liora from Blackthorn House. The harbour supplied ships and volunteers for [[Character Lore/People and Places/The lake expedition|the last Spehlina hunt]]. On [[Calendar/1225-03-14|March 14, 1225]], Aldec Tyne paid the bounty and the Islefield delegation made its approach.
+
+[[Character Lore/People and Places/Shops and keepers|Shops, inns and shrine keepers in Darwaeton]]
+
+[[Character Lore/People and Places/Darwaeton market|Darwaeton shops, prices and services]] · [[Character Lore/People and Places/Shops and keepers|Shopkeepers along the route]]

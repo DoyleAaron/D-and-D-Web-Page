@@ -52,6 +52,8 @@ King Tarvin Braeden IV
 ### **History:**
 
 - Founded by the Braeden warlord line as a river fortress before expanding into the kingdom’s heart.
+
+- Built upon the ruins of the earlier city at this same river site.
     
 - Survived civil wars, rebellions, and countless border conflicts, becoming a symbol of unwavering power.
     

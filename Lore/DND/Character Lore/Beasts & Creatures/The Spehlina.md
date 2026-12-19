@@ -1,65 +1,44 @@
-# The Spehlina
+# The final Spehlina of Lavalto Lake
 
 ![The Spehlina](/static/images/Spehlina.png)
 
-## Overview
+| The Gentle Shadow | Record |
+| --- | --- |
+| Nature | Ancient aquatic guardian, later a corrupted elemental |
+| Habitat | Lavalto Lake, where it protected the water for over 800 years |
+| Death | [[Calendar/1225-03-07_to_03-13|March 7–13, 1225]] · [[Sessions/Notes/Session 25 Notes|Session 25]] |
+| Aftermath | Varin purified the lake. [[Character Lore/Modern Characters/Aldec Tyne|Aldec Tyne]] paid the bounty on [[Calendar/1225-03-14|March 14]]. |
 
-| | |
-|---|---|
-| **Type** | Gargantuan Aberration (Corrupted Elemental) |
-| **Habitat** | Lavalto Lake |
-| **Disposition** | Hostile (formerly peaceful) |
-| **Threat Level** | Extreme |
+## A living filter
 
----
+The Spehlina (*speh-LEE-nah*) looked like a cross between a jellyfish and a manta ray. In its natural state it was up to forty feet across and fifteen feet tall. Soft light shone through translucent blue-white flesh. Its eyes resembled moonstones. The long tendrils beneath it sifted toxins, pollutants and harmful magic from the water.
 
-## Appearance
+Fishing families left flowers at the waterline. Children knew the creature as the Gentle Shadow that kept the water clean and the fish plentiful.
 
-In its corrupted state, the Spehlina is a nightmare given form—a massive creature nearly sixty feet across and twenty-five feet tall. Its flesh, once translucent blue-white, has turned murky crimson-black, shot through with pulsing veins of sickly orange-red light like volcanic fissures. Where it once had gentle moonstone eyes, now dozens of bloodshot orbs weep dark ichor. Its tendrils, once soft filters that sifted the water clean, have become barbed and necrotic, leaving trails of corruption in the water wherever it passes.
+## How the lake sickened
 
-Those who have survived encounters describe the water around it turning oily and dark, and a feeling of oppressive dread that presses down on the mind.
+About fifty years before the battle, [[Character Lore/Modern Characters/Father Maltrius Kael|Father Maltrius Kael]] established himself in the volcanic range. Infernal energy from his worship of [[General Lore of Dayner/Religion/Gods of Dayner/Asmodeus|Asmodeus]] seeped through the vents into the springs feeding the lake. The guardian kept filtering.
 
-## History
+- **About forty years before the battle** the first signs of corruption appeared in the water.
+- **About thirty years before** the Spehlina began behaving erratically. It had absorbed more corruption than it could contain.
+- **About fifteen years before** it began attacking ships. It struck mainly at dusk and at night. Survivors remembered it hesitating before a killing blow. It never ate the bodies.
 
-### The Guardian of Lavalto Lake
-
-For over eight hundred years, a Spehlina dwelled in the deep waters of Lavalto Lake. The species is rare—ancient aquatic guardians found only in volcanic lake ecosystems. They serve as living water purifiers, their massive forms drifting through the depths as they absorb toxins, pollutants, and harmful magical residue.
-
-The fishermen of the lake's shores considered the Spehlina sacred. Villages left offerings of flowers at the waterline. Children were told stories of the "Gentle Shadow" that kept the waters clean and the fish plentiful. No one feared it. It was a blessing.
-
-### The Corruption
-
-Approximately thirty to forty years ago, something changed. The Spehlina began behaving erratically. Fishermen reported glimpses of a creature that looked *wrong*—darker, larger, angrier. Then the attacks began.
-
-What corrupted the guardian remains unknown to most. Some blame volcanic activity. Others whisper of dark magic seeping from somewhere in the Lavalto mountain range. Whatever the cause, the Spehlina now attacks anything that enters its waters—ships, swimmers, even creatures that come to the shore to drink.
-
-The creature's anguished wails can be heard on still nights, echoing across the lake. Those who study such things say it sounds less like rage and more like *pain*.
-
-## Behavior
-
-The corrupted Spehlina is territorial and aggressive, but its attacks follow patterns that suggest something other than mere predation:
-
-- It attacks primarily at **dusk and night**, when visibility is poor
-- It targets **ships and boats** first, suggesting it associates vessels with threat
-- Survivors report it **hesitates** before killing—as if fighting itself
-- It does not eat its victims; bodies are left floating or dragged to shore
-
-Some scholars theorize the creature is not evil—merely suffering, driven mad by whatever corruption festers inside it.
-
-## The Bounty
-
-The **Wayfarers' Accord** has listed the Spehlina as an A-tier threat with a bounty of **10,000 gold pieces**—5,000 from Darwaeton and 5,000 from the Crown of Braewood. Trade across Lavalto Lake has been devastated, and both powers want the creature eliminated.
-
-Many have tried. Adventuring parties, monster hunters, even a small naval expedition. None have succeeded. The creature's lair lies somewhere in the lake's depths, and fighting it in its own element has proven fatal.
-
-## Rumors and Speculation
-
-- Some say the Spehlina can **phase through solid objects**, explaining how it catches ships by surprise
-- Old texts from Islefield describe Spehlinas as **sacred to nature spirits**, and that killing one brings terrible consequences
-- Fishermen claim that on certain nights, the creature surfaces and **screams at the mountains**—as if calling to something, or cursing it
-- A druid passing through Darwaeton reportedly wept upon sensing the creature, saying "It's not a monster. It's a prisoner."
-
-## Notable Quote
+The guardian grew to sixty feet across and twenty-five feet tall. Orange-red light pulsed through crimson-black flesh. Dozens of bloodshot eyes wept ichor. Barbs replaced its soft filters, leaving oily streaks in the water. Its wails carried across the lake on still nights.
 
 > "We put six harpoons in it. Six. The thing just looked at us with those bleeding eyes, and I swear—I *swear*—it looked sad before it tore our ship apart."
+>
 > — Hennik Boatwright, sole survivor of *The Maiden's Fortune*
+
+Fishermen said it screamed towards the mountains. Rumours that it could pass through solid objects circulated alongside older Islefield accounts that called Spehlinas sacred to nature spirits. A passing druid called this one a prisoner.
+
+## The last hunt
+
+Darwaeton and the Braewood crown put up 5,000 gp apiece through [[General Lore of Dayner/Organizations/The Wayfarers Accord|the Wayfarers’ Accord]]. Morjor saw a vision of the creature being used against the queens' summit. At the port, the party sought crews, ships and divine support. [[Character Lore/Modern Characters/Captain Kirk|Captain Kirk]] wanted to save the creature that had once saved him.
+
+In [[Sessions/Notes/Session 25 Notes|Session 25]] the party and their allies killed the final Spehlina of Lavalto Lake. Its death released decades of stored corruption in a single blast. Allies died. Morjor and Amdir both faced death saving throws and survived. Varin used the corrupted gem on another person, then cleansed the lake with his draconic arm.
+
+## Return to Darwaeton
+
+The blast had been felt at the docks. The survivors returned to a shaken harbour and claimed the **10,000 gp** reward in [[Sessions/Notes/Session 26 Notes|Session 26]]. The [[Calendar/1225-03-14|March 14 entry]] records the payment and the subsequent approach by Islefield. The battle itself is recorded within the preceding week.
+
+[[General Lore of Dayner/Religion/Gods of Dayner/Bahamut|Bahamut]] · [[Character Lore/People and Places/The lake expedition|The lake expedition]] · [[General Lore of Dayner/History/Recent History|Recent history]]

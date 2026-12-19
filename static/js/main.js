@@ -11,29 +11,39 @@
   // ========================================
   const LORE_BASE_PATH = 'Lore/DND/';
   
-  const CALENDAR_EVENTS = {
-    '1225-02-09': 'Calendar/1225-02-09.md',
-    '1225-02-10': 'Calendar/1225-02-10.md',
-    '1225-02-11': 'Calendar/1225-02-11.md',
-    '1225-02-12': 'Calendar/1225-02-12.md',
-    '1225-02-13': 'Calendar/1225-02-13.md',
-    '1225-02-14': 'Calendar/1225-02-14.md',
-    '1225-02-15': 'Calendar/1225-02-15.md',
-    '1225-02-16': 'Calendar/1225-02-16.md',
-    '1225-02-17': 'Calendar/1225-02-17.md',
-    '1225-02-18': 'Calendar/1225-02-18.md',
-    '1225-02-19': 'Calendar/1225-02-19.md',
-    '1225-02-20': 'Calendar/1225-02-20.md',
-    '1225-02-21': 'Calendar/1225-02-21.md',
-    '1225-03-07': 'Calendar/1225-03-07_to_03-13.md',
-    '1225-03-08': 'Calendar/1225-03-07_to_03-13.md',
-    '1225-03-09': 'Calendar/1225-03-07_to_03-13.md',
-    '1225-03-10': 'Calendar/1225-03-07_to_03-13.md',
-    '1225-03-11': 'Calendar/1225-03-07_to_03-13.md',
-    '1225-03-12': 'Calendar/1225-03-07_to_03-13.md',
-    '1225-03-13': 'Calendar/1225-03-07_to_03-13.md',
-    '1225-03-14': 'Calendar/1225-03-14.md'
-  };
+  // A range opens its shared account unless a day has a more specific entry.
+  const calendarEntries = [
+    ['02-09', 'The Mogged Pigeon'],
+    ['02-10', 'Veyner’s pendant'],
+    ['02-11', 'Cleamond'],
+    ['02-12', 'Braewood City'],
+    ['02-13', 'The road to Barge'],
+    ['02-14', 'The four fountains'],
+    ['02-15', 'The book’s first secret'],
+    ['02-16', 'The royal audience'],
+    ['02-17', 'The escort assembles'],
+    ['02-18', 'Mortling and the voyage'],
+    ['02-19', 'The forgotten diplomat'],
+    ['02-20', 'Dinner with Liora'],
+    ['02-21', 'The haunted house'],
+    ['02-22', 'The haunted district'],
+    ['02-23', 'Father Halden’s domain'],
+    ['02-24', 'The pact and the statue job'],
+    ['02-25', 'Rimduff to Braewood', '03-06'],
+    ['02-28', 'Losses aboard the Wavecutter'],
+    ['03-02', 'Adaham and the bloodstone'],
+    ['03-03', 'The hunted courier'],
+    ['03-04', 'Crown orders and broken water'],
+    ['03-07', 'Death of the final Spehlina', '03-13'],
+    ['03-14', 'Bounty paid and Islefield’s offer'],
+    ['03-31', 'Locator scroll due', null, true],
+    ['04-23', 'Queens’ summit', null, true]
+  ].map(([start, title, end, scheduled]) => ({
+    start: '1225-' + start, end: '1225-' + (end || start), title, scheduled,
+    path: 'Calendar/1225-' + start + (end ? '_to_' + end : '') + '.md'
+  }));
+  const pages = new Map();
+  let activeRequest = 0;
 
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June',
                   'July', 'August', 'September', 'October', 'November', 'December'];
@@ -58,11 +68,11 @@
   function escapeHtml(text) {
     const div = document.createElement('div');
     div.textContent = text;
-    return div.innerHTML;
+    return div.innerHTML.replace(/"/g, '&quot;');
   }
 
   function stripDmOnlySections(markdown) {
-    const lines = markdown.split('\n');
+    const lines = markdown.split(/\r?\n/);
     const output = [];
     let skipSection = false;
     let skipLevel = 0;
@@ -313,52 +323,107 @@
   // ========================================
   // CONTENT LOADING
   // ========================================
-  async function loadContent(filePath) {
-    showLoading();
-    hideSearchResults();
+  function wikiLinks(text) {
+    // Convert before Markdown parses tables, where the alias separator is a cell boundary.
+    return text.replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, (_, target, label) => {
+      const file = target + '.md';
+      return pages.has(file) ? `[${label}](?file=${encodeURIComponent(file)})` : label;
+    });
+  }
 
-    try {
-      const response = await fetch(LORE_BASE_PATH + filePath);
-      
-      if (!response.ok) {
-        throw new Error('File not found: ' + filePath);
-      }
-      
-      const rawMdText = await response.text();
-      const mdText = stripDmOnlySections(rawMdText);
-      
-      // DEBUG: Check if markdown contains image
-      const hasImageMd = mdText.includes('![');
-      console.log('DEBUG: Markdown has image syntax:', hasImageMd);
-      if (hasImageMd) {
-        const imgMatch = mdText.match(/!\[([^\]]*)\]\(([^)]+)\)/);
-        console.log('DEBUG: Image match:', imgMatch);
-      }
-      
-      const html = marked.parse(mdText);
-      
-      // DEBUG: Check if HTML contains img tag
-      const hasImgTag = html.includes('<img');
-      console.log('DEBUG: HTML has img tag:', hasImgTag);
-      if (hasImgTag) {
-        const imgTagMatch = html.match(/<img[^>]+>/);
-        console.log('DEBUG: Img tag:', imgTagMatch);
-      }
-      
-      const title = extractTitle(filePath);
-      
-      renderContent(html, title, filePath);
-      updateBreadcrumb(filePath);
-      
-      // Track recently visited
-      addToRecentlyVisited(filePath, title);
-      
-    } catch (error) {
-      console.error('Error loading content:', error);
-      showError('Content not found', 'The requested lore entry could not be loaded: ' + filePath);
+  async function fetchNote(file) {
+    const response = await fetch(LORE_BASE_PATH + file.split('/').map(encodeURIComponent).join('/'));
+    if (!response.ok || response.headers.get('content-type')?.includes('text/html')) {
+      throw new Error('Missing lore entry: ' + file);
     }
+    return stripDmOnlySections(await response.text());
+  }
 
-    hideLoading();
+  function recordView(query) {
+    const next = new URL(location.pathname + query, location.origin);
+    if (new URLSearchParams(location.search).toString() !== next.searchParams.toString()) {
+      history.pushState(null, '', next);
+    }
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+  }
+
+  // Keep links and saved pages from the original directory usable.
+  function currentPath(path) {
+    return path.replace(/^Character Lore\/Campaign One\//, 'Character Lore/People and Places/');
+  }
+
+  async function loadContent(filePath) {
+    filePath = currentPath(filePath);
+    const request = ++activeRequest;
+    hideSearchResults();
+    if (!pages.has(filePath)) {
+      hideLoading();
+      showError('Page unavailable', 'This entry is outside the public lore index.');
+      return;
+    }
+    showLoading();
+    try {
+      const text = await fetchNote(filePath);
+      if (request !== activeRequest) return;
+      const article = document.createElement('div');
+      article.innerHTML = marked.parse(wikiLinks(text));
+      const heading = article.querySelector('h1');
+      const title = heading?.textContent.trim().replace(/^📘\s*/, '') || extractTitle(filePath);
+      heading?.remove();
+      article.querySelectorAll('table').forEach(table => {
+        const wrap = document.createElement('div');
+        wrap.className = 'table-scroll';
+        if (filePath.endsWith('/Gods of Dayner.md')) wrap.classList.add('divine-ranks');
+        if (filePath.endsWith('/Crew register.md')) wrap.classList.add('crew-register');
+        table.replaceWith(wrap);
+        wrap.append(table);
+      });
+      renderContent(article.innerHTML, title, filePath);
+      document.querySelectorAll('.nav-item.active').forEach(i => i.classList.remove('active'));
+      pages.get(filePath).element?.classList.add('active');
+      updateBreadcrumb(filePath);
+      addToRecentlyVisited(filePath, title);
+      recordView('?file=' + encodeURIComponent(filePath));
+    } catch (error) {
+      if (request === activeRequest) {
+        console.error('Error loading content:', error);
+        showError('Content not found', 'The requested lore entry could not be loaded: ' + filePath);
+      }
+    } finally {
+      if (request === activeRequest) hideLoading();
+    }
+  }
+
+  function readingLinks(file) {
+    const el = pages.get(file).element;
+    const campaign = el?.dataset.campaign;
+    if (file.startsWith('Calendar/')) {
+      const entry = calendarEntries.find(e => e.path === file);
+      const visible = calendarState.year + '-' + String(calendarState.month + 1).padStart(2, '0');
+      const selected = visible + '-' + String(calendarState.day || 0).padStart(2, '0');
+      if (visible < entry.start.slice(0, 7) || visible > entry.end.slice(0, 7)) {
+        calendarState = { year: 1225, month: Number(entry.start.slice(5, 7)) - 1, day: null };
+      }
+      if (entry.start === entry.end) calendarState.day = Number(entry.start.slice(-2));
+      else if (selected < entry.start || selected > entry.end) calendarState.day = null;
+      return '<nav class="reading-links"><a href="?calendar" data-calendar>← Campaign calendar</a></nav>';
+    }
+    if (el?.dataset.map) {
+      const marker = el.dataset.map;
+      return '<nav class="reading-links"><a href="map.html?settlement=' + encodeURIComponent(marker) + '">View on the world map →</a></nav>';
+    }
+    if (el?.dataset.creature) return '<nav class="reading-links"><a href="?bestiary">← Beasts &amp; Creatures</a></nav>';
+    if (!campaign) return '';
+    const n = Number(el.dataset.session);
+    const link = (node, label) => node
+      ? `<a href="?file=${encodeURIComponent(node.dataset.file)}">${label}</a>` : '';
+    const sibling = number => sidebar.querySelector(`[data-campaign="${campaign}"][data-session="${number}"]`);
+    const hub = sidebar.querySelector(`[data-chronicle="${campaign}"]`);
+    return `<nav class="reading-links" aria-label="Session navigation">
+      ${link(sibling(n - 1), '← Session ' + (n - 1))}
+      ${link(hub, hub.textContent.trim())}
+      ${link(sibling(n + 1), 'Session ' + (n + 1) + ' →')}
+    </nav>`;
   }
 
   function renderContent(html, title, filePath) {
@@ -378,6 +443,7 @@
             <i class="${bookmarkIcon} fa-star"></i>
           </button>
         </div>
+        ${readingLinks(filePath)}
         <div class="lore-content">${linkedHtml}</div>
       </div>
     `;
@@ -394,105 +460,62 @@
     setupContentLinks(filePath);
   }
 
-  // Build a dictionary of linkable terms from the search index
-  function getLinkableTerms() {
-    const terms = {};
-    
-    // Use the search index which has all file paths
-    searchIndex.forEach(item => {
-      if (item.type === 'file' && item.path) {
-        // Extract the filename without extension as a term
-        const filename = item.path.split('/').pop().replace('.md', '');
-        // Skip very short names or generic files
-        if (filename.length > 2 && !['DND', 'README', 'index'].includes(filename)) {
-          terms[filename.toLowerCase()] = {
-            name: filename,
-            path: item.path,
-            title: item.title
-          };
-        }
+  // Use one longest-first pattern, and link only the first mention of each page.
+  let termPattern;
+  const terms = new Map();
+  function buildLinkableTerms() {
+    for (const [file, page] of pages) {
+      if (file.startsWith('Calendar/') || page.element?.dataset.session) continue;
+      const name = file.split('/').pop().replace(/\.md$/, '').replace(/\s*\([^)]*\)$/, '');
+      if (name.length > 2 && !['Alan', 'Torvun', 'Alder', 'Rook', 'Eimgend', 'Overview', 'Population', 'Race', 'Wealth Distribution'].includes(name)) {
+        terms.set(name.toLowerCase(), file);
       }
-    });
-    
-    return terms;
+    }
+    for (const [alias, name] of Object.entries({
+      'Amdir': 'amdir aeristel', 'Morjor': 'morjor the enlightened', 'Tearitus': 'tearitus dropius pather',
+      'Tearius': 'tearitus dropius pather', 'Captain Iona': 'captain iona frostwind', 'Marina': 'marina kirk',
+      'Balthazar': 'balthazar the great wizard', 'Spehlina': 'the spehlina', 'Vasskren': 'vasskren the undying sentinel',
+      'Thadius Ozen': 'prisoner 7', 'Selûne': 'selune', 'Maltrius': 'father maltrius kael', 'Etheryia': 'gaia', 'Bram Stone': 'corporal bram stone'
+    })) {
+      if (terms.has(name)) terms.set(alias.toLowerCase(), terms.get(name));
+    }
+    termPattern = new RegExp('\\b(?:' + [...terms.keys()].sort((a,b) => b.length - a.length)
+      .map(escapeRegExp).join('|') + ')\\b', 'gi');
   }
 
-  // Auto-link known terms in HTML content
   function autoLinkTerms(html, currentFilePath) {
-    const terms = getLinkableTerms();
-    const termKeys = Object.keys(terms).sort((a, b) => b.length - a.length); // Longer terms first
-    
-    if (termKeys.length === 0) return html;
-    
-    // Don't process if we're still loading the index
-    const currentFileName = currentFilePath.split('/').pop().replace('.md', '').toLowerCase();
-    
-    // Create a temporary element to work with
     const temp = document.createElement('div');
     temp.innerHTML = html;
-    
-    // Process text nodes only (not inside links, headings, or code)
-    const walker = document.createTreeWalker(temp, NodeFilter.SHOW_TEXT, {
-      acceptNode: function(node) {
-        const parent = node.parentNode;
-        const parentTag = parent.tagName?.toLowerCase();
-        // Skip if inside a link, heading, code, or script
-        if (['a', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'code', 'pre', 'script', 'style'].includes(parentTag)) {
-          return NodeFilter.FILTER_REJECT;
-        }
-        // Skip if already inside an auto-link
-        if (parent.classList?.contains('auto-link')) {
-          return NodeFilter.FILTER_REJECT;
-        }
-        return NodeFilter.FILTER_ACCEPT;
-      }
-    });
-    
-    const textNodes = [];
+    const seen = new Set([currentFilePath]);
+    const walker = document.createTreeWalker(temp, NodeFilter.SHOW_TEXT);
+    const nodes = [];
     while (walker.nextNode()) {
-      textNodes.push(walker.currentNode);
+      if (!walker.currentNode.parentElement.closest('a,h1,h2,h3,h4,h5,h6,code,pre,script,style,summary')) {
+        nodes.push(walker.currentNode);
+      }
     }
-    
-    // Process each text node
-    textNodes.forEach(textNode => {
-      const originalText = textNode.nodeValue;
-
-      // Collect all matches from the ORIGINAL text first to avoid corrupting
-      // HTML attribute values on subsequent replacements
-      const allMatches = [];
-      for (const termKey of termKeys) {
-        const term = terms[termKey];
-        if (termKey === currentFileName) continue;
-        const regex = new RegExp(`\\b(${escapeRegExp(term.name)})\\b`, 'gi');
-        let match;
-        while ((match = regex.exec(originalText)) !== null) {
-          allMatches.push({ start: match.index, end: match.index + match[0].length, matchedText: match[0], term });
-        }
+    for (const node of nodes) {
+      const text = node.nodeValue;
+      let start = 0;
+      const fragment = document.createDocumentFragment();
+      for (const match of text.matchAll(termPattern)) {
+        const path = terms.get(match[0].toLowerCase());
+        if (!path || seen.has(path)) continue;
+        seen.add(path);
+        fragment.append(text.slice(start, match.index));
+        const link = document.createElement('a');
+        link.className = 'auto-link';
+        link.href = '?file=' + encodeURIComponent(path);
+        link.textContent = match[0];
+        link.title = pages.get(path).title;
+        fragment.append(link);
+        start = match.index + match[0].length;
       }
-
-      if (allMatches.length === 0) return;
-
-      // Sort by position; prefer longer matches on ties
-      allMatches.sort((a, b) => a.start !== b.start ? a.start - b.start : (b.end - b.start) - (a.end - a.start));
-
-      // Build result in a single pass, skipping overlapping matches
-      let result = '';
-      let lastEnd = 0;
-      for (const m of allMatches) {
-        if (m.start < lastEnd) continue; // skip overlapping
-        const escapedPath = m.term.path.replace(/"/g, '&quot;');
-        const escapedTitle = (m.term.title || m.term.name).replace(/"/g, '&quot;');
-        result += escapeHtml(originalText.slice(lastEnd, m.start));
-        result += `<a href="#" class="auto-link" data-path="${escapedPath}" title="${escapedTitle}">${escapeHtml(m.matchedText)}</a>`;
-        lastEnd = m.end;
+      if (start) {
+        fragment.append(text.slice(start));
+        node.replaceWith(fragment);
       }
-      result += escapeHtml(originalText.slice(lastEnd));
-
-      const span = document.createElement('span');
-      span.innerHTML = result;
-      textNode.parentNode.replaceChild(span, textNode);
-    });
-    
+    }
     return temp.innerHTML;
   }
 
@@ -502,35 +525,24 @@
 
   // Handle clicks on markdown links within content
   function setupContentLinks(currentFilePath) {
-    const contentLinks = contentArea.querySelectorAll('.lore-content a');
-    
-    contentLinks.forEach(link => {
+    for (const link of contentArea.querySelectorAll('a[href]')) {
       const href = link.getAttribute('href');
-      const dataPath = link.dataset.path;
-      
-      // Handle auto-linked terms
-      if (link.classList.contains('auto-link') && dataPath) {
-        link.addEventListener('click', function(e) {
-          e.preventDefault();
-          loadContent(dataPath);
-        });
-        return;
+      let path;
+      if (href.startsWith('?file=')) path = new URLSearchParams(href).get('file');
+      else if (href.endsWith('.md')) path = resolveRelativePath(currentFilePath, href);
+      if (!path && !link.hasAttribute('data-calendar') && href !== '?bestiary') continue;
+      if (path) {
+        link.href = '?file=' + encodeURIComponent(path);
+        if (!link.classList.contains('auto-link')) link.classList.add('internal-link');
       }
-      
-      // Only handle internal .md links
-      if (href && href.endsWith('.md')) {
-        link.addEventListener('click', function(e) {
-          e.preventDefault();
-          
-          // Convert relative path to path relative to LORE_BASE_PATH
-          const resolvedPath = resolveRelativePath(currentFilePath, href);
-          loadContent(resolvedPath);
-        });
-        
-        // Add visual styling for internal links
-        link.classList.add('internal-link');
-      }
-    });
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        if (path) loadContent(path);
+        else if (href === '?bestiary') showBestiary();
+        else showCalendarView();
+      });
+    }
   }
 
   // Resolve a relative path from the current file's location
@@ -561,6 +573,9 @@
 
   function getIconForPath(path) {
     const p = path.toLowerCase();
+    if (pages.get(path)?.element?.dataset.creature) return 'fa-paw';
+    if (p.includes('religion')) return 'fa-sun';
+    if (p.includes('sessions')) return 'fa-book-open';
     if (p.includes('character')) return 'fa-user';
     if (p.includes('kingdom') || p.includes('braewood') || p.includes('islefield') || p.includes('kluimont') || p.includes('lavalto')) return 'fa-chess-rook';
     if (p.includes('calendar')) return 'fa-calendar-day';
@@ -572,166 +587,91 @@
     return 'fa-scroll';
   }
 
-  // Pool of interesting lore files for random selection
-  const FEATURED_LORE_POOL = [
-    // Characters
-    { file: "Character Lore/Modern Characters/Queen Maera Braeden.md", icon: "fa-crown", title: "Queen Maera Braeden", desc: "Ruler of Braewood" },
-    { file: "Character Lore/Modern Characters/King Tarvin Braeden IV.md", icon: "fa-crown", title: "King Tarvin Braeden IV", desc: "The King of Braewood" },
-    { file: "Character Lore/Modern Characters/King Roden II.md", icon: "fa-crown", title: "King Roden II", desc: "A powerful monarch" },
-    { file: "Character Lore/Modern Characters/Queen Atheliana Aeristel.md", icon: "fa-crown", title: "Queen Atheliana", desc: "A noble queen" },
-    { file: "Character Lore/Modern Characters/Lord Adrian Silwynn.md", icon: "fa-user-tie", title: "Lord Adrian Silwynn", desc: "A lord of influence" },
-    { file: "Character Lore/Modern Characters/High Archon Lysanthe Kilmora.md", icon: "fa-hat-wizard", title: "High Archon Lysanthe", desc: "Master of arcane arts" },
-    { file: "Character Lore/Modern Characters/Commander Seral.md", icon: "fa-shield-alt", title: "Commander Seral", desc: "Military leader" },
-    { file: "Character Lore/Modern Characters/Scrit.md", icon: "fa-user-secret", title: "Scrit", desc: "A mysterious figure" },
-    { file: "Character Lore/Modern Characters/Envoy Pasan.md", icon: "fa-scroll", title: "Envoy Pasan", desc: "Diplomat and messenger" },
-    { file: "Character Lore/Modern Characters/Liora.md", icon: "fa-star", title: "Liora", desc: "A notable character" },
-    { file: "Character Lore/Historic Characters/Balthazar The Great Wizard.md", icon: "fa-hat-wizard", title: "Balthazar the Great", desc: "Legendary wizard" },
-    { file: "Character Lore/Historic Characters/Pirate Queen Aris Steel-Eye.md", icon: "fa-skull-crossbones", title: "Pirate Queen Aris", desc: "Terror of the seas" },
-    { file: "Character Lore/Beasts & Creatures/Bagi the Brass Tempest.md", icon: "fa-dragon", title: "Bagi the Brass Tempest", desc: "A fearsome creature" },
-    { file: "Character Lore/Beasts & Creatures/The Spehlina.md", icon: "fa-ghost", title: "The Spehlina", desc: "Mysterious being" },
-    // Player Characters
-    { file: "Character Lore/Player Characters/Leontius (Ronan).md", icon: "fa-dice-d20", title: "Leontius", desc: "Player character" },
-    { file: "Character Lore/Player Characters/Amdir Aeristel (Aaron).md", icon: "fa-dice-d20", title: "Amdir Aeristel", desc: "Player character" },
-    { file: "Character Lore/Player Characters/Blorf of Clan Beren(Kirk).md", icon: "fa-dice-d20", title: "Blorf of Clan Beren", desc: "Player character" },
-    { file: "Character Lore/Player Characters/Morjor the Enlightened (Jack).md", icon: "fa-dice-d20", title: "Morjor the Enlightened", desc: "Player character" },
-    { file: "Character Lore/Player Characters/Varin (Aiden).md", icon: "fa-dice-d20", title: "Varin", desc: "Player character" },
-    // Kingdoms & Locations
-    { file: "Kingdoms/Braewood/Braewood.md", icon: "fa-chess-rook", title: "Braewood Kingdom", desc: "A mighty realm" },
-    { file: "Kingdoms/Islefield/Islefield.md", icon: "fa-chess-rook", title: "Islefield Kingdom", desc: "Island nation" },
-    { file: "Kingdoms/Kluimont/Kluimont.md", icon: "fa-chess-rook", title: "Kluimont Kingdom", desc: "Mountain realm" },
-    { file: "Kingdoms/Lavalto/Lavalto.md", icon: "fa-chess-rook", title: "Lavalto Kingdom", desc: "Southern kingdom" },
-    { file: "Kingdoms/Braewood/Capital/Braewood City.md", icon: "fa-city", title: "Braewood City", desc: "Capital of Braewood" },
-    { file: "Kingdoms/Braewood/Large Cities/Eaveton.md", icon: "fa-city", title: "Eaveton", desc: "A major city" },
-    { file: "Kingdoms/Braewood/Large Cities/Phine.md", icon: "fa-city", title: "Phine", desc: "Coastal city" },
-    { file: "Kingdoms/Braewood/POI/The Grand Span.md", icon: "fa-archway", title: "The Grand Span", desc: "Legendary bridge" },
-    { file: "Kingdoms/Braewood/POI/Meriver Mountains.md", icon: "fa-mountain", title: "Meriver Mountains", desc: "Towering peaks" },
-    { file: "Kingdoms/Braewood/Medium City/Sheyton/The Mogged Pigeon.md", icon: "fa-beer", title: "The Mogged Pigeon", desc: "Famous tavern" },
-    // Lore & History
-    { file: "General Lore of Dayner/Demographics/Population.md", icon: "fa-users", title: "Population", desc: "Peoples of Dayner" },
-    { file: "General Lore of Dayner/History/Ancient History.md", icon: "fa-book", title: "Ancient History", desc: "Tales of old" },
-    { file: "General Lore of Dayner/History/Historic Battles.md", icon: "fa-crossed-swords", title: "Historic Battles", desc: "Wars of the past" },
-    { file: "General Lore of Dayner/History/Recent History.md", icon: "fa-clock", title: "Recent History", desc: "Modern events" },
-    { file: "General Lore of Dayner/Religion/Gods of Dayner.md", icon: "fa-sun", title: "Gods of Dayner", desc: "Divine pantheon" },
-    { file: "General Lore of Dayner/Organizations/The Wayfarers Accord.md", icon: "fa-handshake", title: "The Wayfarers Accord", desc: "Adventurer's guild" },
-    { file: "General Lore of Dayner/Organizations/The Arcane Synod.md", icon: "fa-magic", title: "The Arcane Synod", desc: "Mage organization" },
-    { file: "General Lore of Dayner/Organizations/The Red Scarves.md", icon: "fa-mask", title: "The Red Scarves", desc: "Mysterious group" },
-    { file: "General Lore of Dayner/Politics/Power & Disputes.md", icon: "fa-balance-scale", title: "Power & Disputes", desc: "Political intrigue" },
-    { file: "General Lore of Dayner/Geography & Climate/Overview.md", icon: "fa-globe", title: "Geography Overview", desc: "Land and climate" }
-  ];
-
-  function getRandomFeaturedLore(count = 4) {
-    const shuffled = [...FEATURED_LORE_POOL].sort(() => Math.random() - 0.5);
-    return shuffled.slice(0, count);
+  function showBestiary() {
+    activeRequest++;
+    hideLoading();
+    hideSearchResults();
+    recordView('?bestiary');
+    document.querySelectorAll('.nav-item.active').forEach(item => item.classList.remove('active'));
+    const groups = new Map();
+    for (const page of pages.values()) {
+      const group = page.element?.dataset.creature;
+      if (!group) continue;
+      if (!groups.has(group)) groups.set(group, []);
+      groups.get(group).push(page);
+    }
+    const sections = Array.from(groups, ([group, entries]) => `
+      <section>
+        <h2>${escapeHtml(group)}</h2>
+        ${entries.map(page => `<a href="?file=${encodeURIComponent(page.path)}">${escapeHtml(page.title)}</a>`).join('')}
+      </section>`);
+    contentArea.innerHTML = `<article class="content-card">
+      <header class="content-header"><h1><i class="fas fa-paw"></i> Beasts &amp; Creatures</h1></header>
+      <div class="bestiary">${sections.join('')}</div>
+    </article>`;
+    setupContentLinks();
+    updateBreadcrumb('Beasts & Creatures');
   }
 
   function showHome() {
+    activeRequest++;
+    hideLoading();
+    recordView('');
     hideSearchResults();
     document.querySelectorAll('.nav-item.active').forEach(i => i.classList.remove('active'));
 
-    // Get 4 random featured lore items
-    const randomLore = getRandomFeaturedLore(4);
-
-    // Build the feature cards HTML
-    const featureCardsHtml = randomLore.map(item => `
-      <div class="feature-card" data-action="load-file" data-file="${item.file}">
-        <div class="icon"><i class="fas ${item.icon}"></i></div>
-        <h3>${item.title}</h3>
-        <p>${item.desc}</p>
-      </div>
-    `).join('');
+    const discoveries = Array.from(pages.values()).filter(page => page.element && !page.element.dataset.session);
+    const featureCardsHtml = [];
+    while (featureCardsHtml.length < 4 && discoveries.length) {
+      const index = Math.floor(Math.random() * discoveries.length);
+      const [page] = discoveries.splice(index, 1);
+      const category = page.element.parentElement.previousElementSibling.querySelector('.menu-text')?.textContent;
+      featureCardsHtml.push(`
+        <a class="feature-card" href="?file=${encodeURIComponent(page.path)}">
+          <div class="icon"><i class="fas ${getIconForPath(page.path)}"></i></div>
+          <h3>${escapeHtml(page.title)}</h3>
+          <p>${escapeHtml(category || '')}</p>
+        </a>`);
+    }
 
     contentArea.innerHTML = `
-      <div class="map-container">
-        <img src="map.jpg" alt="Map of Dayner" class="map-image" onerror="this.style.display='none'">
-        <div class="map-overlay">
-          <h3><i class="fas fa-globe"></i> The World of Dayner</h3>
-          <p>A realm of ancient kingdoms, epic battles, and untold adventures.</p>
+      <section class="atlas-cover">
+        <img src="map.jpg" alt="" class="atlas-map">
+        <div>
+          <span class="chapter-label">Etheryia &nbsp; / &nbsp; Campaign archive</span>
+          <h1>Dayner</h1>
+          <a href="map.html"><i class="fas fa-map"></i> Explore the map</a>
         </div>
-      </div>
-
+      </section>
+      <nav class="chronicles" aria-label="Campaigns">
+        ${Array.from(sidebar.querySelectorAll('[data-chronicle]'), hub => `
+          <a class="chronicle" href="?file=${encodeURIComponent(hub.dataset.file)}">
+            <span class="chapter-label">Campaign ${hub.dataset.chronicle}</span>
+            <strong>${escapeHtml(hub.textContent.trim())}</strong>
+          </a>`).join('')}
+      </nav>
+      <nav class="atlas-links" aria-label="Browse Dayner">
+        <a href="?bestiary"><i class="fas fa-paw"></i> Beasts &amp; Creatures</a>
+        <a href="?file=General%20Lore%20of%20Dayner%2FReligion%2FGods%20of%20Dayner.md"><i class="fas fa-sun"></i> Gods and divine ranks</a>
+        <a href="?calendar" data-calendar><i class="fas fa-calendar-alt"></i> Campaign calendar</a>
+        <a href="hq.html"><i class="fas fa-coins"></i> Gilded Hand HQ</a>
+      </nav>
       <div class="content-card">
-        <h1><i class="fas fa-dragon"></i> Welcome to Dayner</h1>
-        <p>Welcome to the comprehensive lore compendium of Dayner. Navigate through the categories using the sidebar on the left.</p>
-        
-        <h2><i class="fas fa-compass"></i> Discover Lore <small style="font-size: 0.6em; opacity: 0.7;">(refreshes on page load)</small></h2>
+        <h2><i class="fas fa-compass"></i> Discover lore</h2>
         <div class="info-grid">
-          ${featureCardsHtml}
+          ${featureCardsHtml.join('')}
         </div>
 
         <div style="text-align: center; margin-top: 1.5rem;">
-          <a class="btn btn-primary" href="hq.html">
-            <i class="fas fa-coins" aria-hidden="true"></i> Gilded Hand HQ
-          </a>
           <button class="btn btn-secondary" onclick="showHome()">
             <i class="fas fa-sync-alt"></i> Show Different Lore
-          </button>
-          <button class="btn btn-primary" onclick="showCalendarView()">
-            <i class="fas fa-calendar-alt"></i> Campaign Calendar
           </button>
         </div>
       </div>
     `;
 
-    // Bind feature card clicks
-    bindFeatureCards();
-    
+    setupContentLinks();
     updateBreadcrumb(null);
-  }
-  
-  function bindFeatureCards() {
-    document.querySelectorAll('.feature-card[data-action]').forEach(card => {
-      card.addEventListener('click', function() {
-        const action = this.dataset.action;
-        
-        // Add click animation
-        this.classList.add('clicked');
-        setTimeout(() => this.classList.remove('clicked'), 300);
-        
-        if (action === 'calendar') {
-          showCalendarView();
-        } else if (action === 'expand-menu') {
-          const menuName = this.dataset.menu;
-          scrollToSidebarMenu(menuName);
-        } else if (action === 'load-file') {
-          const file = this.dataset.file;
-          loadContent(file);
-        }
-      });
-    });
-  }
-  
-  function scrollToSidebarMenu(menuName) {
-    // Find the matching sidebar menu and scroll to it with highlight
-    const sidebar = document.getElementById('sidebar');
-    const menuItems = sidebar.querySelectorAll('.nav-item.has-submenu');
-    
-    menuItems.forEach(item => {
-      const textEl = item.querySelector('.menu-text');
-      if (!textEl) return;
-      
-      const text = textEl.textContent.trim();
-      if (text === menuName) {
-        // Find the next sibling submenu and expand it
-        let submenu = item.nextElementSibling;
-        while (submenu && !submenu.classList.contains('submenu')) {
-          submenu = submenu.nextElementSibling;
-        }
-        
-        if (submenu && !item.classList.contains('open')) {
-          item.classList.add('open');
-          submenu.classList.add('open');
-        }
-        
-        // Scroll sidebar to show this menu
-        setTimeout(() => {
-          item.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }, 100);
-        
-        // Add highlight animation
-        item.classList.add('highlight-pulse');
-        setTimeout(() => item.classList.remove('highlight-pulse'), 1500);
-      }
-    });
   }
 
   function updateBreadcrumb(filePath) {
@@ -745,6 +685,9 @@
 
     if (filePath) {
       const parts = filePath.replace(/\.md$/, '').split(/[\/\\]/);
+      if (pages.get(filePath)?.element?.dataset.creature) {
+        parts.splice(0, parts.length - 1, 'Character Lore', 'Beasts & Creatures');
+      }
       parts.forEach((part, index) => {
         const isLast = index === parts.length - 1;
         const displayName = part.replace(/_/g, ' ');
@@ -765,7 +708,7 @@
   // ========================================
   function getBookmarks() {
     try {
-      return JSON.parse(localStorage.getItem('bookmarks') || '[]');
+      return JSON.parse(localStorage.getItem('bookmarks') || '[]').map(b => ({ ...b, path: currentPath(b.path) }));
     } catch {
       return [];
     }
@@ -859,7 +802,7 @@
 
   function getRecentlyVisited() {
     try {
-      return JSON.parse(localStorage.getItem('recentlyVisited') || '[]');
+      return JSON.parse(localStorage.getItem('recentlyVisited') || '[]').map(r => ({ ...r, path: currentPath(r.path) }));
     } catch {
       return [];
     }
@@ -989,17 +932,12 @@
   // SEARCH (Full-text)
   // ========================================
   let searchIndex = [];
-  let searchIndexBuilt = false;
-  let searchIndexBuilding = false;
+  let indexReady;
 
   function initSearch() {
     if (!searchInput) return;
 
-    // Build basic index from DOM first (fast)
-    buildBasicSearchIndex();
-    
-    // Build full-text index in background
-    buildFullTextSearchIndex();
+    indexReady = buildFullTextSearchIndex();
 
     // Search on input
     searchInput.addEventListener('input', debounce(function() {
@@ -1020,39 +958,37 @@
   }
 
   function buildBasicSearchIndex() {
-    const navItems = document.querySelectorAll('.nav-item[data-file]');
-    navItems.forEach(item => {
-      const file = item.dataset.file;
-      const title = item.querySelector('.menu-text')?.textContent || item.textContent.trim();
-      searchIndex.push({ 
-        title, 
-        path: file, 
-        content: '', 
-        type: 'file',
-        settlement: null 
-      });
-    });
+    for (const element of sidebar.querySelectorAll('.nav-item[data-file]')) {
+      const path = element.dataset.file;
+      const title = element.querySelector('.menu-text').textContent.trim();
+      pages.set(path, { path, title, element, aliases: element.dataset.names || '', type: 'file', content: '' });
+    }
+    for (const entry of calendarEntries) {
+      const title = calendarLabel(entry) + ' · ' + entry.title;
+      pages.set(entry.path, { path: entry.path, title, type: 'file', content: '' });
+    }
+    searchIndex.push(...pages.values());
+    buildLinkableTerms();
   }
 
   async function buildFullTextSearchIndex() {
-    if (searchIndexBuilding || searchIndexBuilt) return;
-    searchIndexBuilding = true;
-    
-    // Fetch content for each indexed file
-    for (let i = 0; i < searchIndex.length; i++) {
-      const item = searchIndex[i];
-      try {
-        const response = await fetch(LORE_BASE_PATH + item.path);
-        if (response.ok) {
-          const text = await response.text();
-          // Store plain text content (strip markdown syntax for better search)
-          searchIndex[i].content = stripMarkdown(text).toLowerCase();
+    const queue = pages.values();
+    async function worker() {
+      for (const page of queue) {
+        try {
+          const text = await fetchNote(page.path);
+          if (page.path.startsWith('Character Lore/Modern Characters/')) page.profile = text;
+          page.content = stripMarkdown(wikiLinks(text)).toLowerCase();
+        } catch (error) {
+          console.warn('Search could not index', page.path, error);
         }
-      } catch (e) {
-        // Silently continue on fetch errors
       }
     }
-    
+    await Promise.all(Array.from({ length: 6 }, worker));
+    if (searchInput.value.trim().length >= 2 && document.activeElement === searchInput) {
+      performSearch(searchInput.value.trim());
+    }
+
     // Also index map settlements for "search navigates to map" feature
     if (window.MapModule && typeof MapModule.getAllSettlements === 'function') {
       const settlements = MapModule.getAllSettlements();
@@ -1067,13 +1003,12 @@
       });
     }
     
-    searchIndexBuilt = true;
-    searchIndexBuilding = false;
     console.log('Full-text search index built with', searchIndex.length, 'items');
   }
 
   function stripMarkdown(text) {
     return text
+      .replace(/<\/?(?:details|summary)\b[^>]*>/g, '')
       .replace(/#+\s*/g, '') // Headers
       .replace(/\*\*|__/g, '') // Bold
       .replace(/\*|_/g, '') // Italic
@@ -1099,9 +1034,15 @@
         let score = 0;
         const titleLower = item.title.toLowerCase();
         const pathLower = item.path.toLowerCase();
+        if (item.aliases) {
+          const names = item.aliases.toLowerCase().split('|');
+          if (names.includes(queryLower)) score += 70;
+          else if (names.some(name => name.split(' ').includes(queryLower))) score += 40;
+        }
         
         // Title exact match (highest priority)
-        if (titleLower === queryLower) score += 100;
+        const namesInTitle = titleLower.split(' · ').map(name => name.replace(/\s+\([^)]*\)$/, ''));
+        if (titleLower === queryLower || namesInTitle.includes(queryLower)) score += 100;
         // Title contains query
         else if (titleLower.includes(queryLower)) score += 50;
         // Title contains query words
@@ -1171,7 +1112,12 @@
             // Navigate to map and focus on settlement
             navigateToMapSettlement(settlementName);
           } else if (path) {
-            loadContent(path);
+            loadContent(path).then(() => {
+              const matches = [...contentArea.querySelectorAll('details.market')]
+                .filter(row => row.textContent.toLowerCase().includes(query.toLowerCase()));
+              for (const row of matches) row.open = true;
+              if (matches.length === 1) matches[0].scrollIntoView({ block: 'start' });
+            });
           }
           
           hideSearchResults();
@@ -1200,7 +1146,7 @@
 
   function highlightQuery(text, query) {
     const regex = new RegExp(`(${escapeRegExp(query)})`, 'gi');
-    return escapeHtml(text).replace(regex, '<mark>$1</mark>');
+    return text.split(regex).map((part, i) => i % 2 ? '<mark>' + escapeHtml(part) + '</mark>' : escapeHtml(part)).join('');
   }
 
   function navigateToMapSettlement(settlementName) {
@@ -1215,148 +1161,89 @@
   // ========================================
   // CALENDAR
   // ========================================
-  let calendarState = { year: 1225, month: 1, day: 14 };
+  let calendarState = { year: 1225, month: 2, day: 14 };
 
-  function renderCalendar(containerId, year, month, selectedDay) {
-    const container = document.getElementById(containerId);
-    if (!container) return;
-
-    calendarState = { year, month, day: selectedDay };
-
-    const firstOfMonth = new Date(year, month, 1);
-    const startDow = firstOfMonth.getDay();
-    const daysInMonth = new Date(year, month + 1, 0).getDate();
-    const prevMonthDays = new Date(year, month, 0).getDate();
-
-    let html = `
-      <div class="calendar-nav">
-        <button class="calendar-nav-btn" onclick="calendarPrev('${containerId}')"><i class="fas fa-chevron-left"></i></button>
-        <span class="calendar-month-year">${MONTHS[month]} ${year}</span>
-        <button class="calendar-nav-btn" onclick="calendarNext('${containerId}')"><i class="fas fa-chevron-right"></i></button>
-      </div>
-      <div class="calendar">
-    `;
-
-    // Day headers
-    DAYS.forEach(d => { html += `<div class="cal-dow">${d}</div>`; });
-
-    // Previous month days
-    for (let i = 0; i < startDow; i++) {
-      const day = prevMonthDays - startDow + 1 + i;
-      html += `<div class="cal-day other-month">${day}</div>`;
-    }
-
-    // Current month days
-    for (let day = 1; day <= daysInMonth; day++) {
-      const dateKey = `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
-      const hasEvent = CALENDAR_EVENTS[dateKey];
-      const isSelected = day === selectedDay;
-      
-      let classes = 'cal-day';
-      if (isSelected) classes += ' selected';
-      if (hasEvent) classes += ' clickable has-event';
-      
-      html += `<div class="${classes}" data-date="${dateKey}">${day}</div>`;
-    }
-
-    // Fill remaining
-    const totalCells = startDow + daysInMonth;
-    const remaining = (7 - (totalCells % 7)) % 7;
-    for (let i = 1; i <= remaining; i++) {
-      html += `<div class="cal-day other-month">${i}</div>`;
-    }
-
-    html += '</div>';
-    container.innerHTML = html;
-
-    // Bind clicks on event days
-    container.querySelectorAll('.cal-day.clickable').forEach(dayEl => {
-      dayEl.addEventListener('click', function() {
-        // Add click animation
-        this.classList.add('clicked');
-        
-        const dateKey = this.dataset.date;
-        if (CALENDAR_EVENTS[dateKey]) {
-          // Small delay for animation
-          setTimeout(() => {
-            loadCalendarContent(CALENDAR_EVENTS[dateKey]);
-          }, 150);
-        }
-      });
-    });
+  function calendarLabel(entry) {
+    const [, month, day] = entry.start.split('-').map(Number);
+    const [, lastMonth, lastDay] = entry.end.split('-').map(Number);
+    const range = entry.end === entry.start ? '' :
+      '–' + (lastMonth === month ? '' : MONTHS[lastMonth - 1] + ' ') + lastDay;
+    return MONTHS[month - 1] + ' ' + day + range + ', 1225';
   }
 
-  // Load calendar content with back navigation
-  async function loadCalendarContent(filePath) {
-    showLoading();
-    hideSearchResults();
-
-    try {
-      const response = await fetch(LORE_BASE_PATH + filePath);
-      
-      if (!response.ok) {
-        throw new Error('File not found: ' + filePath);
+  function renderCalendar() {
+    const { year, month, day } = calendarState;
+    const container = document.getElementById('main-calendar');
+    const prefix = year + '-' + String(month + 1).padStart(2, '0');
+    const entries = calendarEntries.filter(e => e.start.slice(0, 7) <= prefix && e.end.slice(0, 7) >= prefix);
+    // The party log fixes Tuesday, March 7, 1225 as a weekday anchor.
+    const first = Date.UTC(year, month, 1);
+    const offset = (first - Date.UTC(1225, 2, 7)) / 86400000;
+    const weekday = ((offset + 2) % 7 + 7) % 7;
+    const days = new Date(Date.UTC(year, month + 1, 0)).getUTCDate();
+    let cells = DAYS.map(d => `<div class="cal-dow">${d}</div>`).join('');
+    cells += '<div></div>'.repeat(weekday);
+    for (let n = 1; n <= days; n++) {
+      const key = prefix + '-' + String(n).padStart(2, '0');
+      const entry = entries.find(e => e.start === key && e.end === key) ||
+        entries.find(e => e.start <= key && key <= e.end);
+      if (!entry) {
+        cells += `<div class="cal-day">${n}</div>`;
+        continue;
       }
-      
-      const mdText = await response.text();
-      const html = marked.parse(mdText);
-      const title = extractTitle(filePath);
-      
-      // Render with back to calendar button
-      contentArea.innerHTML = `
-        <div class="content-card">
-          <div class="content-nav">
-            <button class="btn btn-secondary" onclick="showCalendarView()">
-              <i class="fas fa-arrow-left"></i> Back to Calendar
-            </button>
-          </div>
-          <h1><i class="fas fa-calendar-day"></i> ${escapeHtml(title)}</h1>
-          <div class="lore-content">${html}</div>
+      const label = calendarLabel(entry) + ' · ' + entry.title;
+      cells += `<button type="button" class="cal-day clickable has-event${day === n ? ' selected' : ''}${entry.scheduled ? ' scheduled' : ''}"
+        data-date="${key}" data-note="${entry.path}" aria-label="${label}" title="${label}">${n}</button>`;
+    }
+    container.innerHTML = `
+      <div>
+        <div class="calendar-nav">
+          <button type="button" class="calendar-nav-btn" data-step="-1" aria-label="Previous month">‹</button>
+          <span class="calendar-month-year" aria-live="polite">${MONTHS[month]} ${year}</span>
+          <button type="button" class="calendar-nav-btn" data-step="1" aria-label="Next month">›</button>
         </div>
-      `;
-      
-      updateBreadcrumb(filePath);
-      
-    } catch (error) {
-      console.error('Error loading content:', error);
-      showError('Content not found', 'The requested calendar entry could not be loaded: ' + filePath);
+        <div class="calendar">${cells}</div>
+        <p class="calendar-hint">Shared ranges open the same account. Dashed dates are scheduled.</p>
+      </div>
+      <div class="event-list">
+        ${entries.map(e => `<button type="button" data-note="${e.path}">
+          <span>${calendarLabel(e)}${e.scheduled ? ' · Scheduled' : ''}</span>${e.title}
+        </button>`).join('') || '<p>No entries this month.</p>'}
+      </div>`;
+    for (const button of container.querySelectorAll('[data-step]')) {
+      button.onclick = () => {
+        const next = new Date(Date.UTC(year, month + Number(button.dataset.step), 1));
+        calendarState = {year: next.getUTCFullYear(), month: next.getUTCMonth(), day: null};
+        renderCalendar();
+        container.querySelector(`[data-step="${button.dataset.step}"]`).focus();
+      };
     }
-
-    hideLoading();
+    for (const button of container.querySelectorAll('[data-note]')) {
+      button.onclick = () => {
+        calendarState.day = button.dataset.date ? Number(button.dataset.date.slice(-2)) : null;
+        loadContent(button.dataset.note);
+      };
+    }
   }
-
-  // Global calendar navigation functions
-  window.calendarPrev = function(containerId) {
-    calendarState.month--;
-    if (calendarState.month < 0) {
-      calendarState.month = 11;
-      calendarState.year--;
-    }
-    renderCalendar(containerId, calendarState.year, calendarState.month, 1);
-  };
-
-  window.calendarNext = function(containerId) {
-    calendarState.month++;
-    if (calendarState.month > 11) {
-      calendarState.month = 0;
-      calendarState.year++;
-    }
-    renderCalendar(containerId, calendarState.year, calendarState.month, 1);
-  };
 
   window.showCalendarView = function() {
+    activeRequest++;
+    hideLoading();
     hideSearchResults();
+    recordView('?calendar');
     document.querySelectorAll('.nav-item.active').forEach(i => i.classList.remove('active'));
-
+    document.getElementById('calendar-nav').classList.add('active');
     contentArea.innerHTML = `
       <div class="calendar-card">
-        <h2><i class="fas fa-calendar-alt"></i> Campaign Calendar</h2>
+        <span class="chapter-label">Campaign I · The Trinity of Balthazar</span>
+        <h2>Campaign Calendar</h2>
         <div id="main-calendar"></div>
-        <p class="calendar-hint"><i class="fas fa-info-circle"></i> Click a highlighted date to view that day's session log.</p>
-      </div>
-    `;
-
-    renderCalendar('main-calendar', 1225, 1, 21);
+        <nav class="reading-links">
+          <a href="?file=Sessions%2FThe%20Ossian%20Vault.md">The Ossian Vault and the end of Campaign One →</a>
+        </nav>
+      </div>`;
+    renderCalendar();
+    setupContentLinks();
     updateBreadcrumb('Calendar');
   };
 
@@ -1364,6 +1251,15 @@
   // GLOBAL EXPORTS
   // ========================================
   window.showHome = showHome;
+  // Reuse public notes already fetched for search so the quiz follows the same index.
+  window.getQuizSources = async () => {
+    await indexReady;
+    return Array.from(pages.values(), ({ path, profile, element }) => ({ path, profile, place: element?.dataset.map }));
+  };
+  // Journal templates share the archive dates. Existing player entries are never rewritten.
+  window.getJournalHeadings = () => calendarEntries.filter(entry => !entry.scheduled)
+    .map(entry => '## ' + calendarLabel(entry) + ' · ' + entry.title + '\n\n*What happened during this part of the journey?*\n')
+    .join('\n---\n\n');
   window.loadContent = loadContent;
 
   // ========================================
@@ -1577,21 +1473,26 @@
     initElements();
     initTheme();
     initNavigation();
+    buildBasicSearchIndex();
     initSearch();
     initRecentlyVisited();
     initRandomLore();
     renderBookmarksList();
     
-    // Check for file parameter in URL (from map navigation)
-    const urlParams = new URLSearchParams(window.location.search);
-    const fileParam = urlParams.get('file');
-    if (fileParam) {
-      loadContent(fileParam);
-      // Clean up URL without reload
-      window.history.replaceState({}, '', window.location.pathname);
-    } else {
-      showHome();
+    function openLocation() {
+      const params = new URLSearchParams(location.search);
+      if (params.has('file')) {
+        const original = params.get('file');
+        const file = currentPath(original);
+        if (file !== original) history.replaceState(null, '', '?file=' + encodeURIComponent(file));
+        loadContent(file);
+      }
+      else if (params.has('bestiary')) showBestiary();
+      else if (params.has('calendar')) showCalendarView();
+      else showHome();
     }
+    window.addEventListener('popstate', openLocation);
+    openLocation();
 
     console.log('✨ Dayner Lore Website ready!');
   }

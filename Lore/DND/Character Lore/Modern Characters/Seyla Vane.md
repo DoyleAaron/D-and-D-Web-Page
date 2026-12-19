@@ -23,3 +23,5 @@ She was willing to take the contract for substantial payment and salvage rights,
 ## Notable Quote
 
 > "Luck's my goddess."
+
+[[Character Lore/People and Places/The lake expedition|Ships and allies]] · [[Sessions/Notes/Session 24 Notes|Session 24]] · [[Character Lore/Beasts & Creatures/The Spehlina|Fate of the last guardian]]

@@ -142,3 +142,7 @@ The [[Character Lore/Beasts & Creatures/The Spehlina|Spehlina]] was listed as an
 
 > "The Accord doesn't care if you're human, elf, orc, or something stranger. It cares if you can get the job done, honor your contracts, and not die embarrassingly. Meet those standards, and you'll find work anywhere in the world."
 > — Guildmaster Tobren Ashford, Wavecrest Hall (Darwaeton)
+
+## The March settlement
+
+[[Character Lore/Modern Characters/Aldec Tyne|Aldec Tyne]] paid the joint Spehlina bounty in Darwaeton on [[Calendar/1225-03-14|March 14, 1225]]. See [[Character Lore/People and Places/Wayfarers and their clients|Wayfarers and their clients]] and [[Character Lore/People and Places/The lake expedition|The lake expedition]].

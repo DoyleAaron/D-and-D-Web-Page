@@ -12,7 +12,7 @@ The range is also called the **Ironwarf Heights** in military records, mining do
 
 The **Iroware Heights** form one of the harshest environments in Islefield. The range is not Dayner's tallest, but it covers an immense area of ridges, dry basins, broken plateaus, mineral slopes, and wind-carved passes. Its aridity contrasts sharply with Islefield's humid coasts and lush southern forests.
 
-A copper dragon inhabits the region. Sightings are common near Yhey, Resross, and Guatpool, though reports disagree on its age, lair, and attitude toward the surrounding settlements.
+A [[Character Lore/Beasts & Creatures/The copper dragon of Iroware|copper dragon]] inhabits the region. Sightings are common near Yhey, Resross, and Guatpool, though reports disagree on its age, lair, and attitude toward the surrounding settlements.
 
 ## Geography & Climate
 
@@ -55,6 +55,10 @@ One abandoned mining complex was later occupied and transformed by **[Valdrek Os
 - Heat, cold, thirst, unstable ruins, flash floods, predators, and dragon encounters threaten it.
 - Old Tharnic maps are valuable but unreliable after centuries of collapse and erosion.
 - Guides from Resross or Guatpool significantly improve survival.
+
+## The Ossian Vault
+
+[[Sessions/The Ossian Vault|The expedition]] ended just outside the vault when the elves who had gone in with the party killed [[Character Lore/Player Characters/Varin (Aiden)|Varin]] and [[Character Lore/Player Characters/Morjor the Enlightened (Jack)|Morjor]]. At the time, [[Character Lore/Player Characters/Amdir Aeristel (Aaron)|Amdir]] was climbing the mountain under Father Maltrius’s orders.
 
 ## DM Notes
 

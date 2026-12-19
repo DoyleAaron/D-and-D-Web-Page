@@ -2,6 +2,7 @@
 
 | | |
 |---|---|
+| **Divine rank** | Unassigned |
 | **Domains** | Darkness, loss, night, secrets, forgetfulness |
 | **Alignment** | Neutral Evil |
 | **Symbol** | A black disk encircled by violet |

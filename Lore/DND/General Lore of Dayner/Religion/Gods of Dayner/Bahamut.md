@@ -2,6 +2,7 @@
 
 | | |
 |---|---|
+| **Divine rank** | 10 · Lesser deity |
 | **Domains** | Justice, protection, honour, metallic dragons |
 | **Alignment** | Lawful Good |
 | **Symbol** | A platinum dragon's head in profile |
@@ -25,6 +26,10 @@ His followers often cooperate with Tyr's churches but place greater emphasis on 
 - **Asmodeus:** Direct enemy through opposition to tyranny, corruption, and infernal contracts.
 - **Metallic dragons:** Revered as exemplars or servants without being treated as interchangeable with Bahamut himself.
 - **Avethis:** Neither enemy nor natural ally; witness without judgement conflicts with Bahamut's demand to act against injustice.
+
+## Followers in Dayner
+
+[[Character Lore/Modern Characters/Rekka Redtooth|Rekka Redtooth]] took up Bahamut’s faith after [[Character Lore/Player Characters/Varin (Aiden)|Varin]] saved her. [[Character Lore/Modern Characters/Mother Thessaly Brightwater|Mother Thessaly Brightwater]] serves the Platinum Dragon as a Tempest cleric.
 
 ## Related Lore
 

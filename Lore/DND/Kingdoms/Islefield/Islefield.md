@@ -1,4 +1,3 @@
-
 ## General Overview
 
 ### Geography & Climate
@@ -25,3 +24,7 @@
 - **Human/Elven Relations**
     - Outside the heavily elven south, the rest of Islefield is more **human-centric**, though elves remain a respected, if sometimes distant, nobility.
     - Most humans in Islefield regard the elves with a mixture of awe and practicality—elves bring stability and prosperity, so day-to-day relations are generally **amicable**.
+
+## A commission from the Second Council
+
+Tharion Aelindre approached the party on behalf of Councillor Vel. The hunt for the Cloak of the Watcher's Veil brought them to [[Sessions/The Ossian Vault|The Ossian Vault]]. Beyond the sealed door the party learned the identity of [[General Lore of Dayner/Religion/Gods of Dayner/Gaia|Gaia]] and found a reference to a lower archive beneath the old administrative quarter of Islefield.

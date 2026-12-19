@@ -28,7 +28,7 @@ Braewood and Islefield are preparing for a high-level summit after the attempted
 
 ### The Balthazar Artefacts
 
-The [[General Lore of Dayner/History/Recovered Books and Tomes/Chart of the Threefold Way|Chart of the Threefold Way]], a ring, and a crown are now understood to be connected creations. Knowledge recovered from the Ossian Vault has made control of records and relics more important than ever.
+The [[General Lore of Dayner/History/Recovered Books and Tomes/Chart of the Threefold Way|Chart of the Threefold Way]] guides seekers towards the ring, the crown and the amulet made by [[General Lore of Dayner/Religion/Gods of Dayner/Gaia|Gaia]]. Knowledge recovered from the Ossian Vault has made control of records and relics more important than ever.
 
 ### Kluimont's Dragon Secret
 

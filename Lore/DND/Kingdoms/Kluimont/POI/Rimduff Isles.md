@@ -58,3 +58,7 @@ Pirates do not always obey these rules, but even they understand the consequence
 ## Reputation
 
 Foreign sailors call the Rimduff Isles beautiful, profitable, and exhausting. A crew can find a safe meal, a stolen cargo, a naval inspection, and a reef capable of sinking them all within the same day's travel.
+
+## A rescue in the islands
+
+[[Character Lore/People and Places/Rimduff and the Wavecutter|Marina’s rescue and Iona’s fleet]] · [[Sessions/Notes/Session 16 Notes|Session 16]] · [[Sessions/Notes/Session 17 Notes|Session 17]]

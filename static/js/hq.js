@@ -152,7 +152,7 @@
 
   $('board-note').textContent = D.boardNote;
   $('board-source').textContent = D.sourceNotice;
-  $('standings').innerHTML = D.standings.map(row => `<tr${row.team === 'Fantastic 4' ? ' class="current"' : ''}><td>${row.rank}</td><th scope="row">${escape(row.team)}</th><td>${fmt(row.depositedCp)}</td></tr>`).join('');
+  $('standings').innerHTML = D.standings.map(row => `<tr${row.team === 'Fantastic 4' ? ' class="current"' : ''}><td>${row.rank}</td><th scope="row"><a href="index.html?file=${encodeURIComponent('Sessions/The Gilded Hand/Crews/' + row.team + '.md')}">${escape(row.team)}</a></th><td>${fmt(row.depositedCp)}</td></tr>`).join('');
   $('rank-info').innerHTML = D.ranks.map(row => `<p><strong>Ranks ${row.ranks} · ${row.share}% crew share:</strong> ${escape(row.access)}</p>`).join('');
   $('mission-tiers').innerHTML = D.missions.map(tier => `<article class="info-card"><span class="rank-tag">${rank(tier.rank)}${tier.rank === 2 ? ' + invitation' : ''}</span><h3>${escape(tier.name)}</h3><p>${escape(tier.description)}</p></article>`).join('');
   $('room-tiers').innerHTML = D.quarters.map(room => `<article class="info-card"><span class="rank-tag">${rank(room.rank)}</span><h3>${escape(room.name)}</h3><p><strong>${escape(room.size)}</strong></p><p>${escape(room.description)}</p><p><strong>Per character:</strong> ${escape(room.personal)}</p><p><strong>Shared team capacity:</strong> ${escape(room.shared)}</p></article>`).join('');

@@ -90,3 +90,11 @@ The Crossroad Magistracy, a civic office balancing Kluimont law, merchant intere
 - **Slonmore:** Shares the heavily travelled western corridor from Phine.
 - **Ansdale and Klovine:** Border routes that bring Islefield and Braewood traffic into the crossroads.
 - **Ajag:** River and lake goods enter Sord's road network through Ajag traders.
+
+## Rook & Ledger
+
+The front for [[Sessions/The Gilded Hand|the Gilded Hand]] houses a counting window, a mission desk, a scout desk, gambling tables, quarters and a trader. Dario Vescari brought Fantastic 4 here after the warehouse selection.
+
+[[Sessions/The Gilded Hand/House staff|House staff]] · [[Sessions/The Gilded Hand/Crew register|The 21 crews]] · [[Sessions/The Gilded Hand/People of Sord|People of Sord]]
+
+[[Sessions/The Gilded Hand/Sord town plan|Town plan, streets and guard posts]] · [[Sessions/The Gilded Hand/The Crooked Flask|Lower Ward alchemist]]

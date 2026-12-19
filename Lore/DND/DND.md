@@ -1,7 +1,7 @@
 ## 1. Overview & Measurements of the Country Dayner
 
 - **Geographical Shape & Size:**
-    - The Dayner continent stretches roughly **1,040 miles** from the far north (where Kluimont’s island sits.) down to the southern coasts of Islefield. From east to west (Braewood’s heartland to the ocean beyond Kluimont), it spans about **900 miles*.
+    - Dayner, a country on the planet Etheryia, stretches roughly **1,040 miles** from the far north (where Kluimont’s island sits.) down to the southern coasts of Islefield. From east to west (Braewood’s heartland to the ocean beyond Kluimont), it spans about **900 miles**.
 - **Geographic Highlights:**
     - **Braewood**: Eastern mainland region, politically powerful and home to the capital city of the entire continent.
     - **Islefield**: Southern stretches with a coastal flair, typically milder climate and robust trade routes.

@@ -36,7 +36,7 @@
     
 - The house feels different — darker, more oppressive.
     
-- Inside, they encounter a **Wight Acolyte**:
+- Inside, they encounter a [[Character Lore/Beasts & Creatures/Wights|Wight Acolyte]]:
     
     - A twisted servant of the darkness within.
         

@@ -1,4 +1,3 @@
-
 ## General Overview
 ### Geography & Key Settlements
 
@@ -19,3 +18,7 @@
 - **Regional Influence**
     - Darwaeton profits by trading unique volcanic minerals and rare magical herbs. Passing trade ships often stop for supplies; in exchange, the vampiric lords keep the waters relatively safe from piracy.
     - Adventurers occasionally arrive, lured by legends of hidden catacombs or the possibility of confronting the island’s rumored monsters. Few return to confirm or deny these tales.
+
+## The lake and the port in 1225
+
+Mayor Adrian chairs the Darwaeton Council in public. Lord Adrian Silwynn and the old families retain considerable influence. The party investigated the nightmares in Darwaeton, rescued Liora from Blackthorn House and faced the corrupted guardian of [[Kingdoms/Lavalto/POI/Lavalto Lake|Lavalto Lake]]. The last Spehlina died during [[Calendar/1225-03-07_to_03-13|March 7–13]]. Varin cleansed the lake after the blast. Maltrius's influence continues beyond the water.

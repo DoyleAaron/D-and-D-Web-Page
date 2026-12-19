@@ -128,7 +128,7 @@ Oyard continues its grim purpose. The Crown sends its embarrassments here. Guard
 
 - **Warden-Captain Halvard Grimstone:** Severe dwarf administrator, believes absolutely in order and punishment
 - **Lieutenant Seren Valk:** Human, second-in-command, rumored to be the only person [Grimstone](../../../Character%20Lore/Modern%20Characters/Warden-Captain%20Halvard%20Grimstone.md) trusts
-- **Prisoner 7:** An elderly dwarf from [Debourg Grotto](../../../Kingdoms/Braewood/POI/Debourg%20Grotto.md), real name unknown, kept in isolation, sometimes screams in the night
+- **[[Character Lore/Modern Characters/Prisoner 7|Prisoner 7]]** · An extremely dangerous dwarf known for the atrocities that earned him his name. He was held in isolation after being found near [[Kingdoms/Braewood/POI/Debourg Grotto|Debourg Grotto]]. He later escaped and is highly wanted.
 - **Father Aldric Mourning:** The prison chaplain, a kind man destroyed by years of trying to save the unsaveable
 - **Merchant Ulric Harren:** Runs the supply wagon from [Braewood](../../../Kingdoms/Braewood/Braewood.md) City, the only regular visitor, knows more than he should
 
@@ -148,12 +148,12 @@ Oyard is an embarrassment the Crown needs. It holds the people too dangerous to 
 
 ### **Current Events & Hooks:**
 
-- **Prisoner 7's Ravings:** The Debourg survivor has been screaming about "the door opening" for three nights straight. [Grimstone](../../../Character%20Lore/Modern%20Characters/Warden-Captain%20Halvard%20Grimstone.md) has doubled his guard. No one knows what it means.
+- **Prisoner 7’s escape** · The former isolation-block prisoner later joined the [[Sessions/The Gilded Hand/Crews/Velvet Knives|Velvet Knives]] as Thadius Ozen, disguised as a half-elf. The exact escape date and method remain unknown.
 - **The Noble's Visitors:** A noble prisoner recently received authorized visitors for the first time in years. The meeting was private. Guards report hearing laughter.
 - **Escape Tunnel:** Lieutenant Valk discovered evidence of tunneling. The dig site leads toward... the cliff face? The quarry? The search continues.
 - **New Arrivals:** A convoy is bringing a high-profile prisoner — identity classified. [Grimstone](../../../Character%20Lore/Modern%20Characters/Warden-Captain%20Halvard%20Grimstone.md) has been told to prepare maximum security accommodations.
 
 ---
 
-*"You want to know what kind of people end up here? The kind everyone else wants to forget. Tharnics who still think the Empire will rise. Dwarves who carved up human families because they thought the land was stolen. Lords who sold children to the Kluimontians. And one old dwarf who saw something in [Debourg Grotto](../../../Kingdoms/Braewood/POI/Debourg%20Grotto.md) that broke his mind. Don't ask me what. I've worked here twenty years and I've never asked. Some things you don't want to know."*
+*"You want to know what kind of people end up here? The kind everyone else wants to forget. Tharnics who still think the Empire will rise. Dwarves who carved up human families because they thought the land was stolen. Lords who sold children to the Kluimontians."*
 — [Lieutenant Seren Valk](../../../Character%20Lore/Modern%20Characters/Lieutenant%20Seren%20Valk.md)

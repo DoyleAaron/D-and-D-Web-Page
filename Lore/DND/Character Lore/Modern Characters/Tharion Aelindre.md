@@ -28,3 +28,7 @@ He is a capable Way of Shadow monk and a careful political operator. His composu
 ## Notable Quote
 
 > "I see your exile has not changed your instinct for spectacle."
+
+## Campaign One
+
+Tharion represented Councillor Vel. The party reached [[Sessions/The Ossian Vault|the vault]] after his approach and opened the Eye Chamber in [[Sessions/Notes/Session 30 Notes|Session 30]]. The cloak was in Ossian's chamber. A handover to the council has yet to be recorded.

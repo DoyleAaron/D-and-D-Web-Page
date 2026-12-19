@@ -2,12 +2,13 @@
 
 | | |
 |---|---|
+| **Divine rank** | 18 · Greater deity (working rank) |
 | **Domains** | Tyranny, contracts, hierarchy, infernal power |
 | **Alignment** | Lawful Evil |
 | **Symbol** | A red pentagram or ruby-tipped sceptre |
 | **Worship Centres** | Lavalto's infernal circles, hidden cults elsewhere |
 
-Asmodeus is an archdevil rather than a conventional god, but his power rivals divine beings and he accepts worship. His doctrine treats hierarchy as natural, contracts as weapons, and power as proof of the right to rule.
+Asmodeus is both an archdevil and, under Dayner's divine hierarchy, a greater deity. He accepts worship through an infernal order of priests, servants and binding contracts. His doctrine treats hierarchy as natural, contracts as weapons, and power as proof of the right to rule.
 
 ## Worship on Lavalto
 

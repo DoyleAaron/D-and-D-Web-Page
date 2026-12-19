@@ -8,8 +8,7 @@
 **Class:**  
 Rogue
 
-**Level:**  
-1
+**Starting level:** 1
 
 **Origin/Home:**  
 Darwaeton, Lavalto Isle
@@ -43,4 +42,10 @@ Everything changed when he broke into a noble estate and stumbled into a vampiri
 
 Despite his fear, Tearitus climbed the guild’s ladder by selling secrets and playing both sides of the city’s politics. He now lives in relative comfort, but comfort has dulled his thrills. He seeks something greater—infamy, a name that endures.  
 
-Unusual among rogues, Tearitus also keeps a **bicycle**, a curious contraption he brings everywhere. It’s maintained by a dedicated fixer named **Benjamin Netanyahu**, whose skills keep it rolling smoothly through Lavalto’s uneven streets. While some mock it as eccentric, the bicycle has become a symbol of Tearitus’s independence—his way of moving faster than both his enemies and his past.
+Unusual among rogues, Tearitus also kept a **bicycle**, a curious contraption he brought everywhere. It was maintained by a dedicated fixer named **Benjamin Netanyahu**, who kept it rolling through Lavalto’s uneven streets. Some mocked it, but for Tearitus the bicycle was a symbol of independence.
+
+## Campaign One
+
+The early recaps also call him Tearius. He hid a stopwatch during the warehouse raid. Amdir knocked him out to stop him setting the building alight. After the Red Scarf mission, the death of his friend set him against Panyr. [[Character Lore/Modern Characters/Adolf Smitler|Adolf Smitler]] became his new bicycle repairman. At the Quad Fountain, Tearitus gave up the bicycle to help win the Chart.
+
+[[Character Lore/People and Places/Sheyton and the northern road|Sheyton and the northern road]] · [[Sessions/Notes/Session 2 Notes|Session 2]] · [[Sessions/Notes/Session 5 Notes|Session 5]]

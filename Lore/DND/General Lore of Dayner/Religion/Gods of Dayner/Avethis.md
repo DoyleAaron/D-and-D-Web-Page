@@ -2,12 +2,15 @@
 
 | | |
 |---|---|
+| **Divine rank** | 6 · Lesser deity (working rank). A revised rating of 13, intermediate deity, is under consideration. |
 | **Domains** | Witness, observation, memory, time |
 | **Attitude** | Neutral and non-intervening |
 | **Symbol** | An open eye with an hourglass pupil |
 | **Known Centre** | The Eye Chamber beneath the Ossian Vault |
 
 Avethis watches without judging. Past and future are not moral categories to the Eye; they are moments available to witness. Avethis does not promise protection, punishment, or guidance. It offers knowledge and leaves the consequences to the observer.
+
+**Scope of sight:** Avethis can see anyone's past and future. The one-use glimpse offered to visitors is a limited gift, not the full extent of the Eye's own perception. This does not by itself establish simultaneous awareness of everything or the ability to change what it sees.
 
 ## Origin
 
