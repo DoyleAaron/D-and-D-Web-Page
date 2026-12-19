@@ -29,4 +29,4 @@
 
 ## Island and mainland accounts
 
-The [[Character Lore/Campaign One/Rimduff and the Wavecutter|Rimduff rescue]] put Captain Kirk's crew in the path of Iona Frostwind's fleet. On the mainland, [[Kingdoms/Kluimont/Town/Sord|Sord]] is the home of [[Sessions/The Gilded Hand|The Gilded Hand]]. Its board lists [[Sessions/The Gilded Hand/Crew register|21 crews]].
+The [[Character Lore/People and Places/Rimduff and the Wavecutter|Rimduff rescue]] put Captain Kirk's crew in the path of Iona Frostwind's fleet. On the mainland, [[Kingdoms/Kluimont/Town/Sord|Sord]] is the home of [[Sessions/The Gilded Hand|The Gilded Hand]]. Its board lists [[Sessions/The Gilded Hand/Crew register|21 crews]].

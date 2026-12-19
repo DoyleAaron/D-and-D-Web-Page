@@ -19,7 +19,7 @@
 | Eaveton | Large City | ~95,000 | Lord-Regent Hallovar Greythorne | Marshal Corin Ashfeld, Guildmistress Petra Thornwood, High Chamberlain Aldous Fenn, Father-Provost Marius Greave | ✅ Done |
 | Adaham | Village | ~1,100 | Harbor-Warden Colm Ravencroft | Fleet-Captain Isolde Merrick, Old Guildmaster Tomas Ashwell, Innkeeper Bess Waverly | ✅ Done |
 | Ardismouth | Town | ~4,200 | Portreeve Garrett Dunholm | Guildmaster Brogar Flamevein, Captain Mira Blackshore, Elder Mordin Greymantle, Father Osric Tidewalker | ✅ Done |
-| Oyard | Village | ~900 (+400 prisoners) | Warden-Captain Halvard Grimstone | Lieutenant Seren Valk, Prisoner 7, Father Aldric Mourning, Merchant Ulric Harren | ✅ Done |
+| Oyard | Village | ~900 (+400 prisoners) | Warden-Captain Halvard Grimstone | Lieutenant Seren Valk, Prisoner 7 (escaped), Father Aldric Mourning, Merchant Ulric Harren | ✅ Done |
 | Mortling Stronghold | Large City | ~80,000 | Lord-Marshal Caelric Ironward | Commandant Yara Steele, Master Engineer Borin Hammerfall, Quartermaster-General Tobias Marsh, Father-Commander Aldous Valorian, Captain Renna Voss | ✅ Done |
 | Cleamond | Town | ~12,000 | Warden-Mayor Lysa Thorne | Captain Marcus Dunley, Guildmaster Orvyn Cartwright, Sister Evalyn Ashmore, Ferryman Jorl Vatton | ✅ Done |
 | Sheyton | Medium City | ~22,000 | Lord-Mayor Vellan Harcrow | Watch-Captain Brennan Gale, Guildmaster Arlen Wain, Mother Selyse, Father Clement Varro | ✅ Done |
@@ -139,7 +139,7 @@
 |------|------|-----|------|----------------|
 | Halvard Grimstone | Dwarf | 90s | Warden-Captain | ✅ Created |
 | Seren Valk | Human | 40s | Lieutenant | ✅ Created |
-| Prisoner 7 | Dwarf | 300s+ | Debourg survivor, mad | ✅ Created |
+| Prisoner 7 | Dwarf | 300s+ | Wanted after escaping Oyard. Joined the Velvet Knives as Thadius Ozen in a half-elf disguise. | ✅ Created |
 | Aldric Mourning | Human | 60s | Prison Chaplain | ✅ Created |
 | Ulric Harren | Human | 40s | Supply merchant (Crown spy) | ✅ Created |
 

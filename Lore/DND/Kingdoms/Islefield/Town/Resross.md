@@ -95,6 +95,6 @@ The free population is predominantly human and elf, with smaller dwarf, half-elf
 
 [[Sessions/The Ossian Vault|The vault expedition and the three questions]] · [[Sessions/Notes/Session 30 Notes|Session 30]]
 
-[[Character Lore/Campaign One/Shops and keepers|Shops, inns and shrine keepers in Resross]]
+[[Character Lore/People and Places/Shops and keepers|Shops, inns and shrine keepers in Resross]]
 
-[[Character Lore/Campaign One/Resross market|Resross shops, prices and services]] · [[Character Lore/Campaign One/Shops and keepers|Shopkeepers along the route]]
+[[Character Lore/People and Places/Resross market|Resross shops, prices and services]] · [[Character Lore/People and Places/Shops and keepers|Shopkeepers along the route]]

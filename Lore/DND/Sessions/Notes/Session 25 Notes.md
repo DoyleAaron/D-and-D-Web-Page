@@ -4,7 +4,7 @@
 
 ## On the lake
 
-The party sailed out with [[Character Lore/Campaign One/The lake expedition|the crews they had recruited]] to confront [[Character Lore/Beasts & Creatures/The Spehlina|the last Spehlina of Lavalto Lake]]. Maltrius’s influence and the spread of infernal corruption had twisted the guardian. The hired crews helped the party bring down the guardian.
+The party sailed out with [[Character Lore/People and Places/The lake expedition|the crews they had recruited]] to confront [[Character Lore/Beasts & Creatures/The Spehlina|the last Spehlina of Lavalto Lake]]. Maltrius’s influence and the spread of infernal corruption had twisted the guardian. The hired crews helped the party bring down the guardian.
 
 ## The blast
 

@@ -115,3 +115,35 @@ test('Land and sea routes still calculate independently at each pace', () => {
     assert.ok(slow > normal && normal > fast && fast > 0, mode);
   }
 });
+
+test('Character lore groups people by role and indexes the bestiary', () => {
+  const people = index.slice(index.indexOf('>Character Lore<'), index.indexOf('>General Lore of Dayner<'));
+  assert.ok(people.includes('>Player Characters<'));
+  assert.doesNotMatch(people, /Recent Campaign Figures|>Campaign (One|Two|Three)<|Character Lore\/Campaign /);
+  const creatures = new Set([...index.matchAll(/data-file="([^"]+)"[^>]*data-creature=/g)].map(m => m[1]));
+  for (const file of sidebar.filter(file => file.startsWith('Character Lore/Beasts & Creatures/'))) {
+    assert.ok(creatures.has(file), file);
+  }
+  for (const creature of ['Avaranth', 'Vasskren the Undying Sentinel']) {
+    assert.ok(creatures.has('Character Lore/Beasts & Creatures/' + creature + '.md'));
+  }
+});
+
+test('The divine directory links each faith to its rank or status', () => {
+  const root = 'General Lore of Dayner/Religion/Gods of Dayner';
+  const directory = note(root + '.md');
+  for (const file of pages.filter(file => file.startsWith(root + '/'))) {
+    assert.ok(directory.includes('[[' + file.slice(0, -3) + '|'), file);
+    assert.match(note(file), /Divine rank/, file);
+  }
+  assert.match(note(root + '/Zephyrion.md'), /Captain Kirk/);
+  assert.match(note(root + '/The Raven Queen.md'), /6–10/);
+});
+
+test('Prisoner 7 and the Velvet Knives link back to each other', () => {
+  const crew = 'Sessions/The Gilded Hand/Crews/Velvet Knives';
+  const prisoner = 'Character Lore/Modern Characters/Prisoner 7';
+  assert.ok(note(crew + '.md').includes('[[' + prisoner + '|'));
+  assert.ok(note(prisoner + '.md').includes('[[' + crew + '|'));
+  assert.match(note('Sessions/The Gilded Hand/Crew register.md'), /Velvet Knives.*Thadius Ozen \(Prisoner 7\)/);
+});

@@ -5,7 +5,7 @@ The board at Rook & Ledger in Sord lists 21 crews. Each has four registered plac
 | Rank | Crew | Deposited | Names on file |
 | ---: | --- | ---: | --- |
 | 1 | [[Sessions/The Gilded Hand/Crews/Black Lanterns|Black Lanterns]] | 18,000 gp | Savoy Raider / Savoy Lantern, Vaela Nightglass, Korrin Graves, Edris Veil |
-| 2 | [[Sessions/The Gilded Hand/Crews/Velvet Knives|Velvet Knives]] | 13,000 gp | Wexler, Umbra, Serein Voss, Hallow Reed |
+| 2 | [[Sessions/The Gilded Hand/Crews/Velvet Knives|Velvet Knives]] | 13,000 gp | Wexler, Umbra, Serein Voss, [[Character Lore/Modern Characters/Prisoner 7|Thadius Ozen (Prisoner 7)]] |
 | 3 | [[Sessions/The Gilded Hand/Crews/Ash Runners|Ash Runners]] | 10,000 gp | Master Khar Soot, Vessa Coal, Tal Emberheel, Nhal Blackpalm |
 | 4 | [[Sessions/The Gilded Hand/Crews/Gilt Foxes|Gilt Foxes]] | 8,500 gp | Renard Voss, Ivara Goldglass, Quill Fenwick, Rook Ember |
 | 5 | [[Sessions/The Gilded Hand/Crews/Iron Moths|Iron Moths]] | 7,000 gp | Vaelis Vane, Moth Tanner, Sira Ashwing, Vennik Still |
@@ -26,6 +26,6 @@ The board at Rook & Ledger in Sord lists 21 crews. Each has four registered plac
 | 20 | [[Sessions/The Gilded Hand/Crews/Marsh Rats|Marsh Rats]] | 72 gp | Noll Ricket, Vetch, Bile Mott, Brakka Silt |
 | 21 | [[Sessions/The Gilded Hand/Crews/Sixth Key|Sixth Key]] | 70 gp | Ada Pin, Orris Tick, Len Reed, Dessa Vane |
 
-Thadius Ozen is associated with Velvet Knives. His place among the four listed members remains open. See [[Sessions/The Gilded Hand/Crews/Fantastic 4|Fantastic 4]] for the different names in the register and the played sessions.
+The earlier [[Sessions/The Gilded Hand/Crews/Velvet Knives|Velvet Knives]] roster lists Hallow Reed in place of Thadius Ozen. See [[Sessions/The Gilded Hand/Crews/Fantastic 4|Fantastic 4]] for the different names in the register and the played sessions.
 
 [[Sessions/The Gilded Hand/House staff|House staff]] · [Headquarters and live board](hq.html)

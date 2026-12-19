@@ -151,10 +151,10 @@ The garrison is a face-saving measure. The Crown couldn't admit the port project
 *"They call them ghost docks. But I remember when they were new — when we thought this place would become the next Mortling. Didn't work out that way. Now we've got elite sailors and empty buildings. The Crown calls it strategic. I call it sad. But the sailors... they're good people. And someone has to watch the river split."*
 — [Old Guildmaster Tomas Ashwell](../../../Character%20Lore/Modern%20Characters/Old%20Guildmaster%20Tomas%20Ashwell.md)
 
-[[Character Lore/Campaign One/Shops and keepers|Shops, inns and shrine keepers in Adaham]]
+[[Character Lore/People and Places/Shops and keepers|Shops, inns and shrine keepers in Adaham]]
 
 ## The return from Rimduff
 
 Retired naval captain Kirk lives in Adaham. The party regrouped here after the rescue of Marina. Amdir rode Friday, Morjor rode Tree and Varin lost No Name in the fight over Fen Aldwick. See [[Calendar/1225-03-02|March 2]] and [[Calendar/1225-03-03|March 3, 1225]].
 
-[[Character Lore/Campaign One/Adaham market|Adaham shops, prices and services]] · [[Character Lore/Campaign One/Shops and keepers|Shopkeepers along the route]]
+[[Character Lore/People and Places/Adaham market|Adaham shops, prices and services]] · [[Character Lore/People and Places/Shops and keepers|Shopkeepers along the route]]

@@ -98,8 +98,8 @@ The Darwaeton Council, chaired publicly by Mayor Adrian. Lord Adrian Silwynn and
 
 ## Campaign One in Darwaeton
 
-The council received the Braewood escort. Liora's invitation led to an investigation of shared nightmares, the fight with Father Halden and a blood pact. The party later rescued Liora from Blackthorn House. The harbour supplied ships and volunteers for [[Character Lore/Campaign One/The lake expedition|the last Spehlina hunt]]. On [[Calendar/1225-03-14|March 14, 1225]], Aldec Tyne paid the bounty and the Islefield delegation made its approach.
+The council received the Braewood escort. Liora's invitation led to an investigation of shared nightmares, the fight with Father Halden and a blood pact. The party later rescued Liora from Blackthorn House. The harbour supplied ships and volunteers for [[Character Lore/People and Places/The lake expedition|the last Spehlina hunt]]. On [[Calendar/1225-03-14|March 14, 1225]], Aldec Tyne paid the bounty and the Islefield delegation made its approach.
 
-[[Character Lore/Campaign One/Shops and keepers|Shops, inns and shrine keepers in Darwaeton]]
+[[Character Lore/People and Places/Shops and keepers|Shops, inns and shrine keepers in Darwaeton]]
 
-[[Character Lore/Campaign One/Darwaeton market|Darwaeton shops, prices and services]] · [[Character Lore/Campaign One/Shops and keepers|Shopkeepers along the route]]
+[[Character Lore/People and Places/Darwaeton market|Darwaeton shops, prices and services]] · [[Character Lore/People and Places/Shops and keepers|Shopkeepers along the route]]

@@ -70,7 +70,7 @@ The Crown discussed intervention. The debates lasted decades. By the time anyone
 
 ### The Isolation (890-892 C.C.)
 
-In 890, a tunnel collapse (natural? deliberate?) sealed the main entrance to Debourg Grotto. Contact with the outside world ceased entirely. For two years, nothing emerged.
+In 890, a tunnel collapse (natural? deliberate?) sealed the main entrance to Debourg Grotto. The mine remained sealed for two years. Prisoner 7 was found near the entrance in 891 C.C.
 
 Inside — based on later fragmentary evidence — the dwarves faced starvation. Their food stores depleted. Their prisoners became their food. They ate human flesh to survive. And in their desperation, in their madness, in the dark beneath the earth... they prayed.
 
@@ -158,7 +158,7 @@ Approximately 500 meters from the main entrance, a sinkhole opened in 915 C.C. I
 
 - **The Increasing Activity:** Something has stirred the Debourg creatures. Their scouts have been seen further from the Grotto than ever. What changed?
 - **The Ritual Chamber:** If someone could reach the deepest level, they might learn what god or power the dwarves contacted. That knowledge could be valuable — or catastrophic.
-- **Prisoner 7:** An elderly dwarf in [Oyard](../../../Kingdoms/Braewood/Village/Oyard.md) Prison was extracted from Debourg before the collapse. He saw the early signs of what was happening. He has never spoken of it — but his recent ravings suggest he knows more than he's told.
+- **[[Character Lore/Modern Characters/Prisoner 7|Prisoner 7]]** · The dwarf was found near the grotto in 891 C.C., between the collapse and the reopening. He was held at [[Kingdoms/Braewood/Village/Oyard|Oyard Prison]], where he spoke of the Hollow Father and a chamber deep in the mine. He later escaped from Oyard.
 - **The Survivor's Questions:** The woman kept for questioning was asked repeatedly about "the bloodline" and "the children of the empire." What are the creatures looking for?
 
 ---

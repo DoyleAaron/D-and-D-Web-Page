@@ -37,7 +37,7 @@ He believes absolutely in what he does. The prisoners in [Oyard](../../Kingdoms/
 
 ## Relationships
 - **Lieutenant Seren Valk:** His second-in-command; the only person he trusts
-- **Prisoner 7:** The Debourg survivor he watches more carefully than any other
+- **Prisoner 7:** The dangerous dwarf he watched closely before Prisoner 7 escaped from Oyard
 - **Father Aldric Mourning:** Tolerates the chaplain; sees religion as a useful control
 - **Merchant Ulric Harren:** Necessary contact with outside world
 

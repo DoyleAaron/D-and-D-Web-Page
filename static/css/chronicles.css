@@ -136,3 +136,64 @@
   border-radius: var(--radius-md);
 }
 .lore-content p:has(> img[src$="sord-town-plan.svg"]) { max-width: 100%; }
+
+.nav-caption {
+  margin: .65rem .8rem .25rem;
+  color: var(--color-gold);
+  font: 600 .7rem/1.5 var(--font-secondary);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.bestiary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1.5rem;
+}
+.bestiary section {
+  border-top: 1px solid var(--border-light);
+  padding-top: 1rem;
+}
+.bestiary h2 {
+  font-size: 1.15rem;
+  margin: 0 0 .4rem;
+}
+.bestiary a.internal-link {
+  display: block;
+  padding-block: .5rem;
+  color: var(--text-primary);
+  border: none;
+}
+.bestiary a:hover, .bestiary a:focus-visible { color: var(--color-gold); }
+.info-grid .feature-card.internal-link {
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+/* Put the long description beneath each row on narrow screens. */
+@media (max-width: 640px) {
+  .divine-ranks { --columns: 1.25fr .6fr 1fr; }
+  .crew-register { --columns: 3.5rem 1fr 7rem; }
+  :is(.divine-ranks, .crew-register) :is(table, thead, tbody) { display: block; }
+  :is(.divine-ranks, .crew-register) tr {
+    display: grid;
+    grid-template-columns: var(--columns);
+  }
+  :is(.divine-ranks, .crew-register) tr > :is(td, th) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  :is(.divine-ranks, .crew-register) th:last-child {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    padding: 0;
+  }
+  :is(.divine-ranks, .crew-register) td:not(:last-child) { border-bottom: none; }
+  :is(.divine-ranks, .crew-register) td:last-child {
+    grid-column: 1 / -1;
+    color: var(--text-secondary);
+    padding-top: 0;
+    padding-bottom: .85rem;
+  }
+}

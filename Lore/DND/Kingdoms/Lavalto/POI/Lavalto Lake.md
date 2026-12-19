@@ -12,4 +12,4 @@ The vents carried infernal corruption from Father Maltrius Kael's volcanic domai
 - [[Calendar/1225-03-07_to_03-13|March 7–13]] · The party and its allies killed the final Spehlina during [[Sessions/Notes/Session 25 Notes|Session 25]]. The water was corrupted by the death blast. Varin purified it with his draconic arm.
 - [[Calendar/1225-03-14|March 14]] · Surviving crews returned to Darwaeton and the joint bounty was paid.
 
-[[Character Lore/Campaign One/The lake expedition|The lake expedition]] · [[Kingdoms/Lavalto/Large Cities/Darwaeton|Darwaeton]] · [[Kingdoms/Lavalto/POI/Lavalto Volcano|Lavalto Volcano]]
+[[Character Lore/People and Places/The lake expedition|The lake expedition]] · [[Kingdoms/Lavalto/Large Cities/Darwaeton|Darwaeton]] · [[Kingdoms/Lavalto/POI/Lavalto Volcano|Lavalto Volcano]]

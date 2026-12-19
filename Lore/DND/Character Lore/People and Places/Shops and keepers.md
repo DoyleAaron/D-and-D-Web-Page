@@ -4,7 +4,7 @@ Shopkeepers, shrine attendants and contacts along the route from the Braewood co
 
 ## Adaham
 
-[[Kingdoms/Braewood/Village/Adaham|Adaham town guide]] · [[Character Lore/Campaign One/Adaham market|Stock, services and prices]]
+[[Kingdoms/Braewood/Village/Adaham|Adaham town guide]] · [[Character Lore/People and Places/Adaham market|Stock, services and prices]]
 
 ### Tideglass Jewelers
 
@@ -52,7 +52,7 @@ Currency exchange, letters of credit, cargo IOUs.
 
 ## Darwaeton
 
-[[Kingdoms/Lavalto/Large Cities/Darwaeton|Darwaeton town guide]] · [[Character Lore/Campaign One/Darwaeton market|Stock, services and prices]]
+[[Kingdoms/Lavalto/Large Cities/Darwaeton|Darwaeton town guide]] · [[Character Lore/People and Places/Darwaeton market|Stock, services and prices]]
 
 ### Ironvane Arms & Armor
 
@@ -118,7 +118,7 @@ Open stable yard behind the Salt Lantern. Boarding, buying, selling.
 
 ## Yhey
 
-[[Kingdoms/Islefield/Medium Cities/Yhey|Yhey town guide]] · [[Character Lore/Campaign One/Yhey market|Stock, services and prices]]
+[[Kingdoms/Islefield/Medium Cities/Yhey|Yhey town guide]] · [[Character Lore/People and Places/Yhey market|Stock, services and prices]]
 
 ### Aelindra's Craft — Weapons & Armour
 
@@ -164,7 +164,7 @@ The shrine is small, open on one side to the garden, and immaculate. Offerings a
 
 ## Resross
 
-[[Kingdoms/Islefield/Town/Resross|Resross town guide]] · [[Character Lore/Campaign One/Resross market|Stock, services and prices]]
+[[Kingdoms/Islefield/Town/Resross|Resross town guide]] · [[Character Lore/People and Places/Resross market|Stock, services and prices]]
 
 ### The Iron Tap — Tavern & Inn
 

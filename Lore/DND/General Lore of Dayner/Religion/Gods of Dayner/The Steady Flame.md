@@ -2,6 +2,7 @@
 
 | | |
 |---|---|
+| **Divine rank** | Not applicable · Shared tradition |
 | **Type** | Multi-faith tradition rather than a single deity |
 | **Domains** | Endurance, community, shelter, persistence |
 | **Symbol** | A flame that does not bend or go out |
@@ -29,6 +30,10 @@ Steady Flame clergy may be dedicated to one god while accepting duties to the sh
 ## Relationships
 
 The Steady Flame can include shrines to Bahamut, Tyr, Selune, Valkur, and many local gods. Predatory or sacrificial cults are generally excluded because shared worship depends on trust and mutual safety.
+
+## Followers in Dayner
+
+[[Character Lore/Modern Characters/Brother Aldwin Oathheart|Brother Aldwin Oathheart]] follows the Steady Flame as a Light cleric at Darwaeton’s multi-faith shrine.
 
 ## Related Lore
 

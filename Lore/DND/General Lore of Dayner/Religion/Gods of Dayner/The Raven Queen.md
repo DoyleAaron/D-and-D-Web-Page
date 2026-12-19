@@ -1,5 +1,7 @@
 # The Raven Queen
 
-The Raven Queen is one of the seven powers in the divine hierarchy of Etheryia. The hierarchy places her in the lesser-deity category alongside [[General Lore of Dayner/Religion/Gods of Dayner/Bahamut|Bahamut]]. This category covers ranks 6 through 10. Her exact rank and her strength relative to Bahamut remain open.
+**Divine rank** · 6–10 · Lesser deity · Exact rank unassigned
 
-[[General Lore of Dayner/Religion/Gods of Dayner|Gods and faiths of Dayner]]
+The Raven Queen is one of the seven powers in Etheryia’s divine hierarchy. She shares the lesser-deity category with [[General Lore of Dayner/Religion/Gods of Dayner/Bahamut|Bahamut]], [[General Lore of Dayner/Religion/Gods of Dayner/Serenia|Serenia]] and [[General Lore of Dayner/Religion/Gods of Dayner/Zephyrion|Zephyrion]]. Her precise standing within that group remains open.
+
+[[General Lore of Dayner/Religion/Gods of Dayner|Divine ranks and faiths of Dayner]]

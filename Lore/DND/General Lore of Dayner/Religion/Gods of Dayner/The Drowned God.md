@@ -2,6 +2,7 @@
 
 | | |
 |---|---|
+| **Divine rank** | Unassigned · Divine status disputed |
 | **Domains** | Ocean depths, drowning, sacrifice, ancient seas |
 | **Alignment** | Commonly treated as Chaotic Evil |
 | **Symbol** | A barnacle-covered altar or tentacles rising from deep water |

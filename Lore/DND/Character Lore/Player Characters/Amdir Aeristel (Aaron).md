@@ -71,3 +71,7 @@ Liora gave him a grimoire and the Queen a Cloak of Displacement. Amdir survived 
 Amdir helped [[Character Lore/Modern Characters/Lady Envoy Myrelle|Myrelle]] in hopes of gaining entry and standing in Kluimont. In Darwaeton he learned that Bram also worked for her, the Queen suspected the clerk of treason and the envoy wanted the Trinity pieces delivered to Lavalto's purebloods.
 
 [[General Lore of Dayner/History/Recovered Books and Tomes/Mirelle's Correspondence|Mirelle's Correspondence]]
+
+## The mountain
+
+At the end of [[Sessions/The Trinity of Balthazar|Campaign One]], Amdir was climbing the mountain on [[Character Lore/Modern Characters/Father Maltrius Kael|Father Maltrius’s]] orders. While he was climbing, the elves who had entered [[Sessions/The Ossian Vault|the Ossian Vault]] with the party killed [[Character Lore/Player Characters/Varin (Aiden)|Varin]] and [[Character Lore/Player Characters/Morjor the Enlightened (Jack)|Morjor]] just outside it.

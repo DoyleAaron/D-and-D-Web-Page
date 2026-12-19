@@ -48,4 +48,4 @@ Unusual among rogues, Tearitus also kept a **bicycle**, a curious contraption he
 
 The early recaps also call him Tearius. He hid a stopwatch during the warehouse raid. Amdir knocked him out to stop him setting the building alight. After the Red Scarf mission, the death of his friend set him against Panyr. [[Character Lore/Modern Characters/Adolf Smitler|Adolf Smitler]] became his new bicycle repairman. At the Quad Fountain, Tearitus gave up the bicycle to help win the Chart.
 
-[[Character Lore/Campaign One/Sheyton and the northern road|Sheyton and the northern road]] · [[Sessions/Notes/Session 2 Notes|Session 2]] · [[Sessions/Notes/Session 5 Notes|Session 5]]
+[[Character Lore/People and Places/Sheyton and the northern road|Sheyton and the northern road]] · [[Sessions/Notes/Session 2 Notes|Session 2]] · [[Sessions/Notes/Session 5 Notes|Session 5]]

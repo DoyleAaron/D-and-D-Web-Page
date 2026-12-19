@@ -91,6 +91,6 @@ A divided Warden's Hall with Islefield and Kluimont wings. Islefield's noble and
 - **Sable:** Nearby sacred territory whose restrictions reinforce Yhey's elven hierarchy.
 - **Iroware Heights:** Source of ore, dragon sightings, danger, and old Tharnic ruins.
 
-[[Character Lore/Campaign One/Shops and keepers|Shops, inns and shrine keepers in Yhey]]
+[[Character Lore/People and Places/Shops and keepers|Shops, inns and shrine keepers in Yhey]]
 
-[[Character Lore/Campaign One/Yhey market|Yhey shops, prices and services]] · [[Character Lore/Campaign One/Shops and keepers|Shopkeepers along the route]]
+[[Character Lore/People and Places/Yhey market|Yhey shops, prices and services]] · [[Character Lore/People and Places/Shops and keepers|Shopkeepers along the route]]

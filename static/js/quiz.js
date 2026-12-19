@@ -53,6 +53,12 @@ const QuizModule = (function() {
 
   // Beasts and Creatures
   const BEASTS_CREATURES = [
+    { name: 'Avaranth', type: 'Gold Dragon', role: 'Dragon who spoke to the party after the three trials', path: 'Character Lore/Beasts & Creatures/Avaranth.md' },
+    { name: 'The owlbear', type: 'Owlbear', role: 'Guided the lost travellers back to the path', path: 'Character Lore/Beasts & Creatures/The owlbear.md' },
+    { name: 'Danny', type: 'Mimic', role: 'Carved chair hiding the Thoughtseed Medallion', path: 'Character Lore/Beasts & Creatures/Danny.md' },
+    { name: 'Monoko', type: 'Dog', role: 'Skippy’s companion in Wallside', path: 'Character Lore/Beasts & Creatures/Monoko.md' },
+    { name: 'The Rag Sentinel', type: 'Returning guardian', role: 'Defender of the Wallside house', path: 'Character Lore/Beasts & Creatures/The Rag Sentinel.md' },
+    { name: 'The copper dragon of Iroware', type: 'Copper Dragon', role: 'Dragon seen above the High Circles', path: 'Character Lore/Beasts & Creatures/The copper dragon of Iroware.md' },
     { name: 'Amethyst Golem', type: 'Psionic Construct', role: 'Vault guardian', path: 'Character Lore/Beasts & Creatures/Amethyst Golem.md' },
     { name: 'Bagi the Brass Tempest', type: 'Brass Dragon', role: 'Ancient guardian', path: 'Character Lore/Beasts & Creatures/Bagi the Brass Tempest.md' },
     { name: 'Blue Fire Golem', type: 'Elemental Construct', role: 'Vault guardian', path: 'Character Lore/Beasts & Creatures/Blue Fire Golem.md' },
@@ -375,7 +381,9 @@ const QuizModule = (function() {
   }
 
   function generateCreatureTypeQuestion() {
-    const creature = randomItem(loreData.beastsCreatures);
+    const candidates = loreData.beastsCreatures.filter(c => !c.name.toLowerCase().includes(c.type.toLowerCase()));
+    if (!candidates.length) return null;
+    const creature = randomItem(candidates);
     const allTypes = [...new Set(loreData.beastsCreatures.map(c => c.type))];
     const wrongAnswers = shuffleArray(allTypes.filter(type => type !== creature.type)).slice(0, 3);
     if (wrongAnswers.length < 3) return null;
@@ -392,6 +400,9 @@ const QuizModule = (function() {
 
   function generateCampaignQuestion() {
     const [question, correct, b, c, d, sourcePath] = randomItem([
+      ["Who was climbing the mountain under Father Maltrius’s orders when Varin and Morjor died?","Amdir","Kirk","Leontius","Tarth","Sessions/The Ossian Vault.md"],
+      ["What is Bahamut’s divine rank in Dayner?","10","6","7","18","General Lore of Dayner/Religion/Gods of Dayner/Bahamut.md"],
+      ["Which god does Brell Hammerstone name in the dwarven tradition?","Moradin","Tyr","Bahamut","Zephyrion","General Lore of Dayner/Religion/Gods of Dayner/Moradin.md"],
       ["Which name does Ossian connect to Balthazar in his final entry?","Gaia","Avethis","Asmodeus","Zephyrion","General Lore of Dayner/Religion/Gods of Dayner/Gaia.md"],
       ["Which deity made the Eye as a companion?","Gaia","Bahamut","Serenia","Zephyrion","General Lore of Dayner/Religion/Gods of Dayner/Gaia.md"],
       ["Who is the Undying Gaze?","Avethis","Asmodeus","Gaia","Bahamut","General Lore of Dayner/Religion/Gods of Dayner/Avethis.md"],

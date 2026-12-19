@@ -10,7 +10,7 @@ The party saved a traveller from seven Tharnic bandits. They killed the commande
 
 ## Alder stays behind
 
-Alder was talking to an owlbear, trying to get past, when Vorruk and Ilvara arrived with 100 Tharnic soldiers. Alan, Kio and Torvun hid. Ilvara wanted to recruit Alder. He tried to persuade her to leave, but she caught him in a lie.
+Alder was talking to [[Character Lore/Beasts & Creatures/The owlbear|an owlbear]], trying to get past, when [[Character Lore/Modern Characters/Ilvara and Vorruk|Vorruk and Ilvara]] arrived with 100 Tharnic soldiers. Alan, Kio and Torvun hid. Ilvara wanted to recruit Alder. He tried to persuade her to leave, but she caught him in a lie.
 
 Alder told the owlbears to escape, cast *Entangle* and ran. Ilvara brought him down in one hit. After being restrained and revived he used Wild Shape and tried to dig away. Ilvara's serum stopped the escape. The soldiers took him alive.
 

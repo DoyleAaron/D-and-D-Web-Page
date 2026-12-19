@@ -14,7 +14,7 @@ Commander Aleth Varne accompanied the envoy. The guards were **Selen Vareth**, a
 | [[Sessions/Notes/Session 29 Notes|Session 29]] · Eye Golem and Ossian | About 3½ hours | About 3½ days |
 | Through Ossian's defeat | About 15½ hours | About 15½ days |
 
-Every hour inside cost a day outside. The time of entry and the duration of the final battle are unknown. That leaves the return date open, with the [[Calendar/1225-03-31|locator due March 31]] and the [[Calendar/1225-04-23|summit set for April 23]].
+Every hour inside cost a day outside. The time of entry and the duration of the final battle are unknown. The exit date remains uncertain. Two dates were on the calendar, the [[Calendar/1225-03-31|locator due March 31]] and the [[Calendar/1225-04-23|summit set for April 23]].
 
 ## From the Grand Hall to the hidden workroom
 
@@ -26,6 +26,12 @@ The last active sentinel golem projected a cone of witness-light. Its chamber he
 
 ## Beyond Vasskren
 
-In [[Sessions/Notes/Session 30 Notes|Session 30]] the party defeated Vasskren and unlocked Room 17. The door could be opened with five cores or a fallback key. [[General Lore of Dayner/History/Recovered Books and Tomes/Ossian's Research Codex|Ossian's Research Codex]] named [[General Lore of Dayner/Religion/Gods of Dayner/Gaia|Gaia as Balthazar]] and identified the Eye as [[General Lore of Dayner/Religion/Gods of Dayner/Avethis|Avethis]]. The archive beneath Islefield was the final lead.
+In [[Sessions/Notes/Session 30 Notes|Session 30]] the party defeated [[Character Lore/Beasts & Creatures/Vasskren the Undying Sentinel|Vasskren]] and unlocked Room 17. The door could be opened with five cores or a fallback key. [[General Lore of Dayner/History/Recovered Books and Tomes/Ossian's Research Codex|Ossian's Research Codex]] named [[General Lore of Dayner/Religion/Gods of Dayner/Gaia|Gaia as Balthazar]] and identified the Eye as [[General Lore of Dayner/Religion/Gods of Dayner/Avethis|Avethis]]. The archive beneath Islefield was the final lead.
 
-The Eye offers each visitor one chance to witness a moment in the past or future. The party asked how the great queen lost her ring, when the Balthazar items were last used and what made Prisoner 7 become Prisoner 7. The record ends with the questions.
+The Eye offers each visitor one chance to witness a moment in the past or future. The party asked how the great queen lost her ring, when the Balthazar items were last used and what made [[Character Lore/Modern Characters/Prisoner 7|Prisoner 7]] become Prisoner 7.
+
+## The deaths of Varin and Morjor
+
+As soon as they left the vault, the elves who had entered with the party killed [[Character Lore/Player Characters/Varin (Aiden)|Varin]] and [[Character Lore/Player Characters/Morjor the Enlightened (Jack)|Morjor]]. The elves believed the two knew too much and wanted to keep the information they had uncovered to themselves.
+
+[[Character Lore/Player Characters/Amdir Aeristel (Aaron)|Amdir]] was climbing the mountain on [[Character Lore/Modern Characters/Father Maltrius Kael|Father Maltrius’s]] orders when the killings took place. This was the end of [[Sessions/The Trinity of Balthazar|The Trinity of Balthazar]].

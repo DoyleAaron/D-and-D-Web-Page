@@ -7,7 +7,7 @@
 | **Race** | Half-Elf |
 | **Role** | Life cleric and ship chaplain |
 | **Affiliation** | Ironwake crew |
-| **Faith** | Selune |
+| **Faith** | [[General Lore of Dayner/Religion/Gods of Dayner/Selune|Selune]] |
 
 ---
 
@@ -21,4 +21,4 @@ Maren accompanied Captain Harlan Dusk as part of the Ironwake crew. Her healing,
 
 She strongly favored saving the corrupted guardian rather than killing it and regarded the Spehlina's suffering as a spiritual wrong rather than a simple monster hunt.
 
-[[Character Lore/Campaign One/The lake expedition|Ships and allies]] · [[Sessions/Notes/Session 24 Notes|Session 24]] · [[Character Lore/Beasts & Creatures/The Spehlina|Fate of the last guardian]]
+[[Character Lore/People and Places/The lake expedition|Ships and allies]] · [[Sessions/Notes/Session 24 Notes|Session 24]] · [[Character Lore/Beasts & Creatures/The Spehlina|Fate of the last guardian]]

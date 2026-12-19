@@ -18,7 +18,7 @@
     
 - Instead of testing the door, they step on the trapped tiles:
     
-    - Triggers a swarm of **bats** including a **larger boss bat**.
+    - Triggers a [[Character Lore/Beasts & Creatures/The bats of Plalisle|swarm of bats]] including a **larger boss bat**.
         
     - Killing the boss bat automatically **opens the door**.
         

@@ -1,5 +1,7 @@
 # Serenia, the Veiled Heart
 
+**Divine rank** · 8 · Lesser deity (working rank)
+
 Serenia is the goddess of forgiveness. Her emblem is an open hand draped in cloth. Her story in Dayner is preserved in the account of [[Character Lore/Player Characters/Leontius (Ronan)|Leontius of Osegas]], who wears the emblem over his eyes and carries it on his shield.
 
 ## The executioner
@@ -11,7 +13,5 @@ Serenia offered him mercy. He accepted a sacred blindfold and devoted his streng
 ## Service
 
 Leontius describes healing as penance. He blesses the weary, tends the wounded and tries to bring people back from the edge of death. His own account names the Life Domain.
-
-Serenia's working placement is rank 8 among the lesser deities.
 
 [[General Lore of Dayner/Religion/Gods of Dayner|Gods and faiths of Dayner]]

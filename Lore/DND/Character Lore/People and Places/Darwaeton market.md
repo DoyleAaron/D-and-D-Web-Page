@@ -4,7 +4,7 @@ Permanent shops and a rotating market square serve the harbour and the caravans 
 
 These are the market’s listed prices and possible stock. Availability varies. Open a listing for the people, goods and services inside.
 
-[[Kingdoms/Lavalto/Large Cities/Darwaeton|Darwaeton town guide]] · [[Character Lore/Campaign One/Shops and keepers|Shops and keepers]]
+[[Kingdoms/Lavalto/Large Cities/Darwaeton|Darwaeton town guide]] · [[Character Lore/People and Places/Shops and keepers|Shops and keepers]]
 
 <details class="market">
 <summary>Ironvane Arms &amp; Armor</summary>

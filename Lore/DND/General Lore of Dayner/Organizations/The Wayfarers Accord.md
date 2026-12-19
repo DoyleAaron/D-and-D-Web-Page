@@ -145,4 +145,4 @@ The [[Character Lore/Beasts & Creatures/The Spehlina|Spehlina]] was listed as an
 
 ## The March settlement
 
-[[Character Lore/Modern Characters/Aldec Tyne|Aldec Tyne]] paid the joint Spehlina bounty in Darwaeton on [[Calendar/1225-03-14|March 14, 1225]]. See [[Character Lore/Campaign One/Wayfarers and their clients|Wayfarers and their clients]] and [[Character Lore/Campaign One/The lake expedition|The lake expedition]].
+[[Character Lore/Modern Characters/Aldec Tyne|Aldec Tyne]] paid the joint Spehlina bounty in Darwaeton on [[Calendar/1225-03-14|March 14, 1225]]. See [[Character Lore/People and Places/Wayfarers and their clients|Wayfarers and their clients]] and [[Character Lore/People and Places/The lake expedition|The lake expedition]].

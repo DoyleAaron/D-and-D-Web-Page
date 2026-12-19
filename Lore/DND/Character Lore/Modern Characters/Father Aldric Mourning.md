@@ -35,14 +35,14 @@ He has performed hundreds of last rites. He has heard confessions that gave him 
 - Provides last rites for dying prisoners
 - Offers counsel to guards who need it
 - Maintains the small chapel
-- Occasionally allowed to visit [Prisoner 7](../../Character%20Lore/Modern%20Characters/Prisoner%207.md)
+- Was occasionally allowed to visit [[Character Lore/Modern Characters/Prisoner 7|Prisoner 7]] before the escape
 
 ## Relationships
 - **Warden-Captain Halvard Grimstone:** [Grimstone](../../Character%20Lore/Modern%20Characters/Warden-Captain%20Halvard%20Grimstone.md) tolerates him; Aldric sees the warden as a soul in need
 - **Lieutenant Seren Valk:** She respects his kindness; he worries about the weight she carries
-- **Prisoner 7:** Visits him regularly; the only person who tries to comfort the ancient dwarf
+- **Prisoner 7:** Tried to comfort him during visits to the isolation block
 - **The other prisoners:** Most mock him; a few, near death, reach for his hand
 
 ---
 
-*"I came here to save souls. I was young enough to think that was possible. Thirty years later, I've heard confessions that would curdle your blood. Men who describe murder like housework. Women who sold their children and feel nothing. Dwarves who ate their neighbors and called it justice. Can they be saved? I don't know. I pray for them anyway. What else can I do? [Prisoner 7](../../Character%20Lore/Modern%20Characters/Prisoner%207.md) is the worst and the best — worst because of what he carries, best because he's the only one who seems to suffer for it. He screams now, every night. I sit outside his cell and pray. I don't know if anyone is listening. But I have to try."*
+*"I came here to save souls. I was young enough to think that was possible. Thirty years later, I've heard confessions that would curdle your blood. Men who describe murder like housework. Women who sold their children and feel nothing. Dwarves who ate their neighbors and called it justice. Can they be saved? I don't know. I pray for them anyway. What else can I do?"*

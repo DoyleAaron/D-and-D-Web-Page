@@ -10,4 +10,4 @@ When Captain Iona took Marina, Kirk sought help at the Darwaeton chapter of the 
 
 A younger Kirk had himself been saved by the Spehlina. He hoped to spare the guardian. His pact with [[General Lore of Dayner/Religion/Gods of Dayner/Zephyrion|Zephyrion]] gave him Tidebreaker and greater strength at sea. He was back with the party in the March 14 account.
 
-[[Sessions/Notes/Session 15 Notes|Session 15]] · [[Sessions/Notes/Session 18 Notes|Session 18]] · [[Character Lore/Campaign One/Rimduff and the Wavecutter|Rimduff and the Wavecutter]] · [[Character Lore/Campaign One/The lake expedition|The lake expedition]]
+[[Sessions/Notes/Session 15 Notes|Session 15]] · [[Sessions/Notes/Session 18 Notes|Session 18]] · [[Character Lore/People and Places/Rimduff and the Wavecutter|Rimduff and the Wavecutter]] · [[Character Lore/People and Places/The lake expedition|The lake expedition]]

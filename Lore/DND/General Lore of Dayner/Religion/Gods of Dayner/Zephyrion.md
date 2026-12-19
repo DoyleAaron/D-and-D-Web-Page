@@ -1,6 +1,8 @@
 # Zephyrion, the Indifferent Tide
 
-A neutral water deity, Zephyrion is the patron of [[Character Lore/Modern Characters/Captain Kirk|Captain Kirk]]. The pact reaches furthest at sea. Zephyrion's working placement is rank 7 among the lesser deities.
+**Divine rank** · 7 · Lesser deity (working rank)
+
+A neutral water deity, Zephyrion is the patron of [[Character Lore/Modern Characters/Captain Kirk|Captain Kirk]]. The pact reaches furthest at sea.
 
 ## The price of the pact
 
@@ -16,4 +18,4 @@ Complete surrender to Zephyrion would turn Kirk into **Hestaria**, an avatar sha
 
 Kirk had a personal reason to try to save [[Character Lore/Beasts & Creatures/The Spehlina|the guardian of Lavalto Lake]]. It had saved him in his youth. The account of [[Sessions/Notes/Session 25 Notes|Session 25]] records the creature's death and Varin's purification of the water.
 
-[[General Lore of Dayner/Religion/Gods of Dayner|Gods and faiths of Dayner]] · [[Character Lore/Campaign One/Rimduff and the Wavecutter|Rimduff and the Wavecutter]]
+[[General Lore of Dayner/Religion/Gods of Dayner|Gods and faiths of Dayner]] · [[Character Lore/People and Places/Rimduff and the Wavecutter|Rimduff and the Wavecutter]]

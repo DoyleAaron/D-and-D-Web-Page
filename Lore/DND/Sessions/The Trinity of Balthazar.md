@@ -1,12 +1,12 @@
 # Campaign One · The Trinity of Balthazar
 
-The party began in Sheyton on [[Calendar/1225-02-09|February 9, 1225]]. Thirty sessions later, the door to the Eye Chamber stood open. The last entry leaves three questions for Avethis and a lead beneath Islefield.
+The party began in Sheyton on [[Calendar/1225-02-09|February 9, 1225]]. Their journey ended outside the Ossian Vault, where their elven companions killed [[Character Lore/Player Characters/Varin (Aiden)|Varin]] and [[Character Lore/Player Characters/Morjor the Enlightened (Jack)|Morjor]].
 
 ## People and records
 
 [[Character Lore/Player Characters/Amdir Aeristel (Aaron)|Amdir]] · [[Character Lore/Player Characters/Morjor the Enlightened (Jack)|Morjor]] · [[Character Lore/Player Characters/Varin (Aiden)|Varin]] · [[Character Lore/Player Characters/Tearitus Dropius Pather (Dylan)|Tearitus]] · [[Character Lore/Player Characters/Panyr Wulkor|Panyr Wulkor]] · [[Character Lore/Player Characters/Tarth|Tarth]] · [[Character Lore/Modern Characters/Captain Kirk|Captain Kirk]]
 
-[[Character Lore/Campaign One/Wayfarers and their clients|Wayfarers and their clients]] · [[Character Lore/Campaign One/Shops and keepers|Shops and keepers]] · [[General Lore of Dayner/Religion/Gods of Dayner|Gods and faiths]]
+[[Character Lore/People and Places/Wayfarers and their clients|Wayfarers and their clients]] · [[Character Lore/People and Places/Shops and keepers|Shops and keepers]] · [[General Lore of Dayner/Religion/Gods of Dayner|Gods and faiths]]
 
 ## Sheyton and the northern road
 
@@ -19,7 +19,7 @@ The party began in Sheyton on [[Calendar/1225-02-09|February 9, 1225]]. Thirty s
 - [[Sessions/Notes/Session 5 Notes|5 · The four fountains]]
 - [[Sessions/Notes/Session 6 Notes|6 · The book’s first secret]]
 
-[[Character Lore/Campaign One/Sheyton and the northern road|People and places in this account]]
+[[Character Lore/People and Places/Sheyton and the northern road|People and places in this account]]
 
 ## The escort to Darwaeton
 
@@ -45,7 +45,7 @@ The party began in Sheyton on [[Calendar/1225-02-09|February 9, 1225]]. Thirty s
 - [[Sessions/Notes/Session 17 Notes|17 · Blood on the water]]
 - [[Sessions/Notes/Session 18 Notes|18 · Aboard the Wavecutter]]
 
-[[Character Lore/Campaign One/Rimduff and the Wavecutter|People and places in this account]]
+[[Character Lore/People and Places/Rimduff and the Wavecutter|People and places in this account]]
 
 ## The road to the crown
 
@@ -67,7 +67,7 @@ The party began in Sheyton on [[Calendar/1225-02-09|February 9, 1225]]. Thirty s
 - [[Sessions/Notes/Session 25 Notes|25 · Death of the final Spehlina]]
 - [[Sessions/Notes/Session 26 Notes|26 · The Darwaeton payout]]
 
-[[Character Lore/Campaign One/The lake expedition|People and places in this account]]
+[[Character Lore/People and Places/The lake expedition|People and places in this account]]
 
 ## The Ossian Vault
 
@@ -78,9 +78,13 @@ The party began in Sheyton on [[Calendar/1225-02-09|February 9, 1225]]. Thirty s
 - [[Sessions/Notes/Session 29 Notes|29 · Eye Golem and Ossian]]
 - [[Sessions/Notes/Session 30 Notes|30 · Vasskren and the door]]
 
-[[Sessions/The Ossian Vault|People and places in this account]]
+## The end of Campaign One
 
-## Dates still ahead in the record
+Immediately after the party left [[Sessions/The Ossian Vault|the Ossian Vault]], the elves who had gone in with them killed Varin and Morjor. The two knew too much. The elves wanted to keep the discoveries in the vault to themselves.
+
+[[Character Lore/Player Characters/Amdir Aeristel (Aaron)|Amdir]] was climbing the mountain at the time, following orders from [[Character Lore/Modern Characters/Father Maltrius Kael|Father Maltrius]].
+
+## Scheduled events
 
 - [[Calendar/1225-03-31|March 31]] · Expected return of the locator scroll.
 - [[Calendar/1225-04-23|April 23]] · Scheduled summit of Braewood and Islefield.

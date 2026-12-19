@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
+| **Divine rank** | 6 · Lesser deity (working rank). A revised rating of 13, intermediate deity, is under consideration. |
 | **Domains** | Witness, observation, memory, time |
 | **Attitude** | Neutral and non-intervening |
-| **Divine Rank** | Initial working placement: 6, lesser deity; under review following clarification of its temporal sight |
 | **Symbol** | An open eye with an hourglass pupil |
 | **Known Centre** | The Eye Chamber beneath the Ossian Vault |
 

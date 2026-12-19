@@ -25,6 +25,6 @@ Destroying parts of the sentinel made the remaining body more violent. Vasskren 
 
 ## Fate
 
-The party defeated Vasskren and recovered five magical shards from its remains. Together, those shards unlocked the final door of the Ossian Vault.
+The party defeated Vasskren and opened the door to the Eye Chamber. Either the sentinel’s five cores or Ossian’s fallback key could unlock it.
 
-[[Sessions/The Ossian Vault|The vault expedition and the three questions]] · [[Sessions/Notes/Session 30 Notes|Session 30]]
+[[Sessions/The Ossian Vault|The vault expedition and its aftermath]] · [[Sessions/Notes/Session 30 Notes|Session 30]]

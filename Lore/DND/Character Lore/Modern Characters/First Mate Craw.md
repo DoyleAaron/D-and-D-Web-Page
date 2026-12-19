@@ -4,4 +4,4 @@ Craw is a tall hobgoblin with orange-red skin, yellow eyes and a soldier's postu
 
 For three years he served as first mate aboard the *Crimson Tide*. He kept the roster, divided shares, organised raids and took command in Iona's absence.
 
-[[Character Lore/Campaign One/Rimduff and the Wavecutter|Rimduff and the Wavecutter]]
+[[Character Lore/People and Places/Rimduff and the Wavecutter|Rimduff and the Wavecutter]]

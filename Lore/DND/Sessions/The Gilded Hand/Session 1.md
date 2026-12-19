@@ -2,7 +2,7 @@
 
 **Campaign Two · Session 1**
 
-The recruits met at a warehouse. Hammund inspected the stage. Torvun nearly killed someone who tried to prank him. Garbonk stole an unspecified sum from a shoe. **Jared Bowen** was the first person they met outside the group. The account leaves the prankster and the owner of the shoe unnamed.
+The recruits met at a warehouse. Hammund inspected the stage. [[Character Lore/Player Characters/Torvun (Gilded Hand)|Torvun]] nearly killed someone who tried to prank him. Garbonk stole an unspecified sum from a shoe. **Jared Bowen** was the first person they met outside the group. The account leaves the prankster and the owner of the shoe unnamed.
 
 ## Selection
 

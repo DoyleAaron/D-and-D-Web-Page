@@ -347,7 +347,13 @@
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   }
 
+  // Keep links and saved pages from the original directory usable.
+  function currentPath(path) {
+    return path.replace(/^Character Lore\/Campaign One\//, 'Character Lore/People and Places/');
+  }
+
   async function loadContent(filePath) {
+    filePath = currentPath(filePath);
     const request = ++activeRequest;
     hideSearchResults();
     if (!pages.has(filePath)) {
@@ -367,6 +373,8 @@
       article.querySelectorAll('table').forEach(table => {
         const wrap = document.createElement('div');
         wrap.className = 'table-scroll';
+        if (filePath.endsWith('/Gods of Dayner.md')) wrap.classList.add('divine-ranks');
+        if (filePath.endsWith('/Crew register.md')) wrap.classList.add('crew-register');
         table.replaceWith(wrap);
         wrap.append(table);
       });
@@ -404,6 +412,7 @@
       const marker = el.dataset.map;
       return '<nav class="reading-links"><a href="map.html?settlement=' + encodeURIComponent(marker) + '">View on the world map →</a></nav>';
     }
+    if (el?.dataset.creature) return '<nav class="reading-links"><a href="?bestiary">← Beasts &amp; Creatures</a></nav>';
     if (!campaign) return '';
     const n = Number(el.dataset.session);
     const link = (node, label) => node
@@ -458,7 +467,7 @@
     for (const [file, page] of pages) {
       if (file.startsWith('Calendar/') || page.element?.dataset.session) continue;
       const name = file.split('/').pop().replace(/\.md$/, '').replace(/\s*\([^)]*\)$/, '');
-      if (name.length > 2 && !['Rook', 'Eimgend', 'Overview', 'Population', 'Race', 'Wealth Distribution'].includes(name)) {
+      if (name.length > 2 && !['Alan', 'Torvun', 'Alder', 'Rook', 'Eimgend', 'Overview', 'Population', 'Race', 'Wealth Distribution'].includes(name)) {
         terms.set(name.toLowerCase(), file);
       }
     }
@@ -466,7 +475,7 @@
       'Amdir': 'amdir aeristel', 'Morjor': 'morjor the enlightened', 'Tearitus': 'tearitus dropius pather',
       'Tearius': 'tearitus dropius pather', 'Captain Iona': 'captain iona frostwind', 'Marina': 'marina kirk',
       'Balthazar': 'balthazar the great wizard', 'Spehlina': 'the spehlina', 'Vasskren': 'vasskren the undying sentinel',
-      'Maltrius': 'father maltrius kael', 'Etheryia': 'gaia', 'Bram Stone': 'corporal bram stone'
+      'Thadius Ozen': 'prisoner 7', 'Selûne': 'selune', 'Maltrius': 'father maltrius kael', 'Etheryia': 'gaia', 'Bram Stone': 'corporal bram stone'
     })) {
       if (terms.has(name)) terms.set(alias.toLowerCase(), terms.get(name));
     }
@@ -521,7 +530,7 @@
       let path;
       if (href.startsWith('?file=')) path = new URLSearchParams(href).get('file');
       else if (href.endsWith('.md')) path = resolveRelativePath(currentFilePath, href);
-      if (!path && !link.hasAttribute('data-calendar')) continue;
+      if (!path && !link.hasAttribute('data-calendar') && href !== '?bestiary') continue;
       if (path) {
         link.href = '?file=' + encodeURIComponent(path);
         if (!link.classList.contains('auto-link')) link.classList.add('internal-link');
@@ -530,6 +539,7 @@
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
         if (path) loadContent(path);
+        else if (href === '?bestiary') showBestiary();
         else showCalendarView();
       });
     }
@@ -563,6 +573,7 @@
 
   function getIconForPath(path) {
     const p = path.toLowerCase();
+    if (pages.get(path)?.element?.dataset.creature) return 'fa-paw';
     if (p.includes('religion')) return 'fa-sun';
     if (p.includes('sessions')) return 'fa-book-open';
     if (p.includes('character')) return 'fa-user';
@@ -576,59 +587,30 @@
     return 'fa-scroll';
   }
 
-  // Pool of interesting lore files for random selection
-  const FEATURED_LORE_POOL = [
-    { file: "General Lore of Dayner/Religion/Gods of Dayner/Gaia.md", icon: "fa-globe", title: "Gaia", desc: "The maker of the Eye" },
-    { file: "Sessions/The Ossian Vault.md", icon: "fa-eye", title: "The Ossian Vault", desc: "One hour inside, one day outside" },
-    { file: "Sessions/The Gilded Hand/Crew register.md", icon: "fa-coins", title: "The crew register", desc: "All 21 crews of Sord" },
-    // Characters
-    { file: "Character Lore/Modern Characters/Queen Maera Braeden.md", icon: "fa-crown", title: "Queen Maera Braeden", desc: "Ruler of Braewood" },
-    { file: "Character Lore/Modern Characters/King Tarvin Braeden IV.md", icon: "fa-crown", title: "King Tarvin Braeden IV", desc: "The King of Braewood" },
-    { file: "Character Lore/Modern Characters/King Roden II.md", icon: "fa-crown", title: "King Roden II", desc: "A powerful monarch" },
-    { file: "Character Lore/Modern Characters/Queen Atheliana Aeristel.md", icon: "fa-crown", title: "Queen Atheliana", desc: "A noble queen" },
-    { file: "Character Lore/Modern Characters/Lord Adrian Silwynn.md", icon: "fa-user-tie", title: "Lord Adrian Silwynn", desc: "A lord of influence" },
-    { file: "Character Lore/Modern Characters/High Archon Lysanthe Kilmora.md", icon: "fa-hat-wizard", title: "High Archon Lysanthe", desc: "Master of arcane arts" },
-    { file: "Character Lore/Modern Characters/Commander Seral.md", icon: "fa-shield-alt", title: "Commander Seral", desc: "Military leader" },
-    { file: "Character Lore/Modern Characters/Scrit.md", icon: "fa-user-secret", title: "Scrit", desc: "A mysterious figure" },
-    { file: "Character Lore/Modern Characters/Envoy Pasan.md", icon: "fa-scroll", title: "Envoy Pasan", desc: "Diplomat and messenger" },
-    { file: "Character Lore/Modern Characters/Liora.md", icon: "fa-star", title: "Liora", desc: "A notable character" },
-    { file: "Character Lore/Historic Characters/Balthazar The Great Wizard.md", icon: "fa-hat-wizard", title: "Balthazar the Great", desc: "Gaia, the soul of Etheryia" },
-    { file: "Character Lore/Historic Characters/Pirate Queen Aris Steel-Eye.md", icon: "fa-skull-crossbones", title: "Pirate Queen Aris", desc: "Terror of the seas" },
-    { file: "Character Lore/Beasts & Creatures/Bagi the Brass Tempest.md", icon: "fa-dragon", title: "Bagi the Brass Tempest", desc: "A fearsome creature" },
-    { file: "Character Lore/Beasts & Creatures/The Spehlina.md", icon: "fa-ghost", title: "The Spehlina", desc: "The last guardian of Lavalto Lake" },
-    // Player Characters
-    { file: "Character Lore/Player Characters/Leontius (Ronan).md", icon: "fa-dice-d20", title: "Leontius", desc: "Player character" },
-    { file: "Character Lore/Player Characters/Amdir Aeristel (Aaron).md", icon: "fa-dice-d20", title: "Amdir Aeristel", desc: "Player character" },
-    { file: "Character Lore/Player Characters/Blorf of Clan Beren(Kirk).md", icon: "fa-dice-d20", title: "Blorf of Clan Beren", desc: "Player character" },
-    { file: "Character Lore/Player Characters/Morjor the Enlightened (Jack).md", icon: "fa-dice-d20", title: "Morjor the Enlightened", desc: "Player character" },
-    { file: "Character Lore/Player Characters/Varin (Aiden).md", icon: "fa-dice-d20", title: "Varin", desc: "Player character" },
-    // Kingdoms & Locations
-    { file: "Kingdoms/Braewood/Braewood.md", icon: "fa-chess-rook", title: "Braewood Kingdom", desc: "A mighty realm" },
-    { file: "Kingdoms/Islefield/Islefield.md", icon: "fa-chess-rook", title: "Islefield Kingdom", desc: "Southern elven kingdom" },
-    { file: "Kingdoms/Kluimont/Kluimont.md", icon: "fa-chess-rook", title: "Kluimont Kingdom", desc: "Northwestern islands" },
-    { file: "Kingdoms/Lavalto/Lavalto.md", icon: "fa-chess-rook", title: "Lavalto", desc: "Independent volcanic island" },
-    { file: "Kingdoms/Braewood/Capital/Braewood City.md", icon: "fa-city", title: "Braewood City", desc: "Capital of Braewood" },
-    { file: "Kingdoms/Braewood/Large Cities/Eaveton.md", icon: "fa-city", title: "Eaveton", desc: "A major city" },
-    { file: "Kingdoms/Braewood/Large Cities/Phine.md", icon: "fa-city", title: "Phine", desc: "Coastal city" },
-    { file: "Kingdoms/Braewood/POI/The Grand Span.md", icon: "fa-archway", title: "The Grand Span", desc: "Legendary bridge" },
-    { file: "Kingdoms/Braewood/POI/Meriver Mountains.md", icon: "fa-mountain", title: "Meriver Mountains", desc: "Towering peaks" },
-    { file: "Kingdoms/Braewood/Medium City/Sheyton/The Mogged Pigeon.md", icon: "fa-beer", title: "The Mogged Pigeon", desc: "Famous tavern" },
-    // Lore & History
-    { file: "General Lore of Dayner/Demographics/Population.md", icon: "fa-users", title: "Population", desc: "Peoples of Dayner" },
-    { file: "General Lore of Dayner/History/Ancient History.md", icon: "fa-book", title: "Ancient History", desc: "Tales of old" },
-    { file: "General Lore of Dayner/History/Historic Battles.md", icon: "fa-crossed-swords", title: "Historic Battles", desc: "Wars of the past" },
-    { file: "General Lore of Dayner/History/Recent History.md", icon: "fa-clock", title: "Recent History", desc: "Modern events" },
-    { file: "General Lore of Dayner/Religion/Gods of Dayner.md", icon: "fa-sun", title: "Gods of Dayner", desc: "Divine pantheon" },
-    { file: "General Lore of Dayner/Organizations/The Wayfarers Accord.md", icon: "fa-handshake", title: "The Wayfarers Accord", desc: "Adventurer's guild" },
-    { file: "General Lore of Dayner/Organizations/The Arcane Synod.md", icon: "fa-magic", title: "The Arcane Synod", desc: "Mage organization" },
-    { file: "General Lore of Dayner/Organizations/The Red Scarves.md", icon: "fa-mask", title: "The Red Scarves", desc: "Mysterious group" },
-    { file: "General Lore of Dayner/Politics/Power & Disputes.md", icon: "fa-balance-scale", title: "Power & Disputes", desc: "Political intrigue" },
-    { file: "General Lore of Dayner/Geography & Climate/Overview.md", icon: "fa-globe", title: "Geography Overview", desc: "Land and climate" }
-  ];
-
-  function getRandomFeaturedLore(count = 4) {
-    const shuffled = [...FEATURED_LORE_POOL].sort(() => Math.random() - 0.5);
-    return shuffled.slice(0, count);
+  function showBestiary() {
+    activeRequest++;
+    hideLoading();
+    hideSearchResults();
+    recordView('?bestiary');
+    document.querySelectorAll('.nav-item.active').forEach(item => item.classList.remove('active'));
+    const groups = new Map();
+    for (const page of pages.values()) {
+      const group = page.element?.dataset.creature;
+      if (!group) continue;
+      if (!groups.has(group)) groups.set(group, []);
+      groups.get(group).push(page);
+    }
+    const sections = Array.from(groups, ([group, entries]) => `
+      <section>
+        <h2>${escapeHtml(group)}</h2>
+        ${entries.map(page => `<a href="?file=${encodeURIComponent(page.path)}">${escapeHtml(page.title)}</a>`).join('')}
+      </section>`);
+    contentArea.innerHTML = `<article class="content-card">
+      <header class="content-header"><h1><i class="fas fa-paw"></i> Beasts &amp; Creatures</h1></header>
+      <div class="bestiary">${sections.join('')}</div>
+    </article>`;
+    setupContentLinks();
+    updateBreadcrumb('Beasts & Creatures');
   }
 
   function showHome() {
@@ -638,17 +620,19 @@
     hideSearchResults();
     document.querySelectorAll('.nav-item.active').forEach(i => i.classList.remove('active'));
 
-    // Get 4 random featured lore items
-    const randomLore = getRandomFeaturedLore(4);
-
-    // Build the feature cards HTML
-    const featureCardsHtml = randomLore.map(item => `
-      <div class="feature-card" data-action="load-file" data-file="${item.file}">
-        <div class="icon"><i class="fas ${item.icon}"></i></div>
-        <h3>${item.title}</h3>
-        <p>${item.desc}</p>
-      </div>
-    `).join('');
+    const discoveries = Array.from(pages.values()).filter(page => page.element && !page.element.dataset.session);
+    const featureCardsHtml = [];
+    while (featureCardsHtml.length < 4 && discoveries.length) {
+      const index = Math.floor(Math.random() * discoveries.length);
+      const [page] = discoveries.splice(index, 1);
+      const category = page.element.parentElement.previousElementSibling.querySelector('.menu-text')?.textContent;
+      featureCardsHtml.push(`
+        <a class="feature-card" href="?file=${encodeURIComponent(page.path)}">
+          <div class="icon"><i class="fas ${getIconForPath(page.path)}"></i></div>
+          <h3>${escapeHtml(page.title)}</h3>
+          <p>${escapeHtml(category || '')}</p>
+        </a>`);
+    }
 
     contentArea.innerHTML = `
       <section class="atlas-cover">
@@ -660,100 +644,34 @@
         </div>
       </section>
       <nav class="chronicles" aria-label="Campaigns">
-        ${['Thirty sessions from Sheyton to the Eye Chamber.', 'Fantastic 4 and the rival crews of Sord.', 'From the Copper Hearth to Avaranth’s lair.'].map((summary, index) => {
-          const hub = sidebar.querySelector(`[data-chronicle="${index + 1}"]`);
-          return `<a class="chronicle" href="?file=${encodeURIComponent(hub.dataset.file)}">
-            <span class="chapter-label">Campaign ${['I', 'II', 'III'][index]}</span>
-            <strong>${hub.textContent.trim()}</strong><span>${summary}</span>
-          </a>`;
-        }).join('')}
+        ${Array.from(sidebar.querySelectorAll('[data-chronicle]'), hub => `
+          <a class="chronicle" href="?file=${encodeURIComponent(hub.dataset.file)}">
+            <span class="chapter-label">Campaign ${hub.dataset.chronicle}</span>
+            <strong>${escapeHtml(hub.textContent.trim())}</strong>
+          </a>`).join('')}
       </nav>
       <nav class="atlas-links" aria-label="Browse Dayner">
-        <a href="?file=General%20Lore%20of%20Dayner%2FReligion%2FGods%20of%20Dayner.md"><i class="fas fa-sun"></i> Gods and faiths</a>
+        <a href="?bestiary"><i class="fas fa-paw"></i> Beasts &amp; Creatures</a>
+        <a href="?file=General%20Lore%20of%20Dayner%2FReligion%2FGods%20of%20Dayner.md"><i class="fas fa-sun"></i> Gods and divine ranks</a>
         <a href="?calendar" data-calendar><i class="fas fa-calendar-alt"></i> Campaign calendar</a>
-        <a href="?file=Character%20Lore%2FBeasts%20%26%20Creatures%2FThe%20Spehlina.md">The final Spehlina</a>
-        <a href="?file=General%20Lore%20of%20Dayner%2FReligion%2FGods%20of%20Dayner%2FGaia.md">Gaia and the Three</a>
+        <a href="hq.html"><i class="fas fa-coins"></i> Gilded Hand HQ</a>
       </nav>
       <div class="content-card">
         <h2><i class="fas fa-compass"></i> Discover lore</h2>
         <div class="info-grid">
-          ${featureCardsHtml}
+          ${featureCardsHtml.join('')}
         </div>
 
         <div style="text-align: center; margin-top: 1.5rem;">
-          <a class="btn btn-primary" href="hq.html">
-            <i class="fas fa-coins" aria-hidden="true"></i> Gilded Hand HQ
-          </a>
           <button class="btn btn-secondary" onclick="showHome()">
             <i class="fas fa-sync-alt"></i> Show Different Lore
-          </button>
-          <button class="btn btn-primary" onclick="showCalendarView()">
-            <i class="fas fa-calendar-alt"></i> Campaign Calendar
           </button>
         </div>
       </div>
     `;
 
     setupContentLinks();
-    bindFeatureCards();
-    
     updateBreadcrumb(null);
-  }
-  
-  function bindFeatureCards() {
-    document.querySelectorAll('.feature-card[data-action]').forEach(card => {
-      card.addEventListener('click', function() {
-        const action = this.dataset.action;
-        
-        // Add click animation
-        this.classList.add('clicked');
-        setTimeout(() => this.classList.remove('clicked'), 300);
-        
-        if (action === 'calendar') {
-          showCalendarView();
-        } else if (action === 'expand-menu') {
-          const menuName = this.dataset.menu;
-          scrollToSidebarMenu(menuName);
-        } else if (action === 'load-file') {
-          const file = this.dataset.file;
-          loadContent(file);
-        }
-      });
-    });
-  }
-  
-  function scrollToSidebarMenu(menuName) {
-    // Find the matching sidebar menu and scroll to it with highlight
-    const sidebar = document.getElementById('sidebar');
-    const menuItems = sidebar.querySelectorAll('.nav-item.has-submenu');
-    
-    menuItems.forEach(item => {
-      const textEl = item.querySelector('.menu-text');
-      if (!textEl) return;
-      
-      const text = textEl.textContent.trim();
-      if (text === menuName) {
-        // Find the next sibling submenu and expand it
-        let submenu = item.nextElementSibling;
-        while (submenu && !submenu.classList.contains('submenu')) {
-          submenu = submenu.nextElementSibling;
-        }
-        
-        if (submenu && !item.classList.contains('open')) {
-          item.classList.add('open');
-          submenu.classList.add('open');
-        }
-        
-        // Scroll sidebar to show this menu
-        setTimeout(() => {
-          item.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }, 100);
-        
-        // Add highlight animation
-        item.classList.add('highlight-pulse');
-        setTimeout(() => item.classList.remove('highlight-pulse'), 1500);
-      }
-    });
   }
 
   function updateBreadcrumb(filePath) {
@@ -767,6 +685,9 @@
 
     if (filePath) {
       const parts = filePath.replace(/\.md$/, '').split(/[\/\\]/);
+      if (pages.get(filePath)?.element?.dataset.creature) {
+        parts.splice(0, parts.length - 1, 'Character Lore', 'Beasts & Creatures');
+      }
       parts.forEach((part, index) => {
         const isLast = index === parts.length - 1;
         const displayName = part.replace(/_/g, ' ');
@@ -787,7 +708,7 @@
   // ========================================
   function getBookmarks() {
     try {
-      return JSON.parse(localStorage.getItem('bookmarks') || '[]');
+      return JSON.parse(localStorage.getItem('bookmarks') || '[]').map(b => ({ ...b, path: currentPath(b.path) }));
     } catch {
       return [];
     }
@@ -881,7 +802,7 @@
 
   function getRecentlyVisited() {
     try {
-      return JSON.parse(localStorage.getItem('recentlyVisited') || '[]');
+      return JSON.parse(localStorage.getItem('recentlyVisited') || '[]').map(r => ({ ...r, path: currentPath(r.path) }));
     } catch {
       return [];
     }
@@ -1120,7 +1041,8 @@
         }
         
         // Title exact match (highest priority)
-        if (titleLower === queryLower) score += 100;
+        const namesInTitle = titleLower.split(' · ').map(name => name.replace(/\s+\([^)]*\)$/, ''));
+        if (titleLower === queryLower || namesInTitle.includes(queryLower)) score += 100;
         // Title contains query
         else if (titleLower.includes(queryLower)) score += 50;
         // Title contains query words
@@ -1317,7 +1239,7 @@
         <h2>Campaign Calendar</h2>
         <div id="main-calendar"></div>
         <nav class="reading-links">
-          <a href="?file=Sessions%2FThe%20Ossian%20Vault.md">Time inside the Ossian Vault →</a>
+          <a href="?file=Sessions%2FThe%20Ossian%20Vault.md">The Ossian Vault and the end of Campaign One →</a>
         </nav>
       </div>`;
     renderCalendar();
@@ -1559,7 +1481,13 @@
     
     function openLocation() {
       const params = new URLSearchParams(location.search);
-      if (params.has('file')) loadContent(params.get('file'));
+      if (params.has('file')) {
+        const original = params.get('file');
+        const file = currentPath(original);
+        if (file !== original) history.replaceState(null, '', '?file=' + encodeURIComponent(file));
+        loadContent(file);
+      }
+      else if (params.has('bestiary')) showBestiary();
       else if (params.has('calendar')) showCalendarView();
       else showHome();
     }

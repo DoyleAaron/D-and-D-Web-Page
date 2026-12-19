@@ -4,7 +4,7 @@ The upper district caters to elven residents and affluent visitors. Its prices r
 
 These are the market’s listed prices and possible stock. Availability varies. Open a listing for the people, goods and services inside.
 
-[[Kingdoms/Islefield/Medium Cities/Yhey|Yhey town guide]] · [[Character Lore/Campaign One/Shops and keepers|Shops and keepers]]
+[[Kingdoms/Islefield/Medium Cities/Yhey|Yhey town guide]] · [[Character Lore/People and Places/Shops and keepers|Shops and keepers]]
 
 ## Upper district
 

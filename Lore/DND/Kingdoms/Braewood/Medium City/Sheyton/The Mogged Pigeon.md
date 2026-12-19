@@ -75,4 +75,4 @@ The Mogged Pigeon is located in Sheyton's working-class district, convenient to 
 
 ## February 9, 1225
 
-A girl burst in to raise the alarm about a robbery. The pursuit brought four strangers together, led them to Rook’s warehouse and ended in the cells. [[Sessions/Notes/Session 1 Notes|Session 1]] · [[Character Lore/Campaign One/Sheyton and the northern road|Sheyton and the northern road]]
+A girl burst in to raise the alarm about a robbery. The pursuit brought four strangers together, led them to Rook’s warehouse and ended in the cells. [[Sessions/Notes/Session 1 Notes|Session 1]] · [[Character Lore/People and Places/Sheyton and the northern road|Sheyton and the northern road]]

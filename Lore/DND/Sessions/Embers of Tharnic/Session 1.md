@@ -2,11 +2,11 @@
 
 **Embers of Tharnic · Session 1 · Harrowden**
 
-At the tavern, Alan tried an experiment with an oak leaf. Kio tried to make everyone feel included. Alder kept to himself.
+At the tavern, [[Character Lore/Player Characters/Alan (Jack)|Alan]] tried an experiment with an oak leaf. [[Character Lore/Player Characters/Kio|Kio]] tried to make everyone feel included. [[Character Lore/Player Characters/Alder|Alder]] kept to himself.
 
 ## Under the rubble
 
-The explosion left Alan and Alder making death saving throws. A cleric healed them. Torvun ran outside. Kio freed himself and helped Alan out, then the two of them pulled Crispin from the wreckage. Alder escaped in the shape of a rat.
+The explosion left Alan and Alder making death saving throws. A cleric healed them. [[Character Lore/Player Characters/Torvun|Torvun]] ran outside. Kio freed himself and helped Alan out, then the two of them pulled Crispin from the wreckage. Alder escaped in the shape of a rat.
 
 ## The road to the hall
 

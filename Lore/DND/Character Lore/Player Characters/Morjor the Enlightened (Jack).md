@@ -1,4 +1,6 @@
-**Name:** Morjor the Enlightened
+# Morjor the Enlightened
+
+**Status** · Deceased. Killed alongside [[Character Lore/Player Characters/Varin (Aiden)|Varin]] just outside [[Sessions/The Ossian Vault|the Ossian Vault]].
 
 ![Morjor](/static/images/Morjor.jpg)
 
@@ -57,3 +59,7 @@ He survived death saving throws on the lake and later found three blue-tipped ir
 Balthazar gave Morjor a ring once owned by the Queen of Islefield. He was asked to gather the magical components of the Trinity into it, return it to the Queen and take the place of her corrupt adviser. The ring also served as a safeguard against someone else uniting the Three.
 
 In [[Sessions/Notes/Session 30 Notes|Session 30]] the party asked to witness the moment the great queen lost the ring. The vision itself has yet to be recorded.
+
+## The end of the expedition
+
+The elves who entered the vault with Morjor and Varin believed the two knew too much. They killed both men as soon as the party emerged. [[Character Lore/Player Characters/Amdir Aeristel (Aaron)|Amdir]] was climbing the mountain under Father Maltrius’s orders at the time.

@@ -116,16 +116,17 @@ Inside the Ossian Vault, time passed at roughly one day outside for every hour w
 
 Gaia is the soul of Etheryia, the planet of which Dayner is a part. See [[General Lore of Dayner/Religion/Gods of Dayner/Gaia|Gaia]] and [[Sessions/The Ossian Vault|The Ossian Vault]].
 
-## Present Position
+### The killings outside the Ossian Vault
 
-As of the latest public record:
+The elves who accompanied the party into the vault killed [[Character Lore/Player Characters/Varin (Aiden)|Varin]] and [[Character Lore/Player Characters/Morjor the Enlightened (Jack)|Morjor]] immediately after they emerged. The elves judged that the two knew too much and wanted to keep the vault’s discoveries to themselves. [[Character Lore/Player Characters/Amdir Aeristel (Aaron)|Amdir]] was climbing the mountain under orders from [[Character Lore/Modern Characters/Father Maltrius Kael|Father Maltrius]]. The deaths ended [[Sessions/The Trinity of Balthazar|Campaign One]].
+
+## At the close of the campaign
 
 - The Spehlina crisis is over, but its corruption and intended use remain politically important.
 - The locator was due on [[Calendar/1225-03-31|March 31]] and the queens' summit was scheduled for [[Calendar/1225-04-23|April 23]].
-- The party possesses new knowledge about Balthazar, Avethis, and the Threefold artefacts.
 - Kluimont continues to guard its dragon and arcane secrets.
 - Lavalto remains divided among civic, pureblood, and infernal interests.
-- Islefield's hidden records have become the next major source of historical and political pressure.
+- Ossian’s last clue pointed to the sealed lower archive beneath Islefield.
 
 ---
 

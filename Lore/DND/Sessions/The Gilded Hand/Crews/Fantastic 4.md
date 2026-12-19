@@ -2,6 +2,8 @@
 
 The Gilded Hand put four level-three operatives together as a permanent crew. The older register lists **Edmund, Torvin, Garbonk and Bardus**. The first session names Hammund and Torvun. The third uses Thorvin for the person who helped Bardus. The accounts leave those names unresolved.
 
+[[Character Lore/Player Characters/Bardus (Aaron)|Bardus]] · [[Character Lore/Player Characters/Garbonk|Garbonk]] · [[Character Lore/Player Characters/Hammund|Hammund]] · [[Character Lore/Player Characters/Torvun (Gilded Hand)|Torvun]]
+
 ## In the warehouse
 
 Hammund inspected the stage. Torvun nearly killed someone over a prank and later deposited ten silver. Garbonk took money from a shoe. Bardus lost his ten silver gambling.

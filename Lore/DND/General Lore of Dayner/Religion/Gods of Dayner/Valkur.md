@@ -2,6 +2,7 @@
 
 | | |
 |---|---|
+| **Divine rank** | Unassigned |
 | **Domains** | Sailors, ships, courage, favourable winds |
 | **Alignment** | Chaotic Good |
 | **Symbol** | A cloud crossed by three lightning bolts |

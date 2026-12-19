@@ -61,4 +61,4 @@ Foreign sailors call the Rimduff Isles beautiful, profitable, and exhausting. A 
 
 ## A rescue in the islands
 
-[[Character Lore/Campaign One/Rimduff and the Wavecutter|Marina’s rescue and Iona’s fleet]] · [[Sessions/Notes/Session 16 Notes|Session 16]] · [[Sessions/Notes/Session 17 Notes|Session 17]]
+[[Character Lore/People and Places/Rimduff and the Wavecutter|Marina’s rescue and Iona’s fleet]] · [[Sessions/Notes/Session 16 Notes|Session 16]] · [[Sessions/Notes/Session 17 Notes|Session 17]]

@@ -4,7 +4,7 @@ Most days bring ordinary gear and consumables to the port. When premium cargo la
 
 These are the market’s listed prices and possible stock. Availability varies. Open a listing for the people, goods and services inside.
 
-[[Kingdoms/Braewood/Village/Adaham|Adaham town guide]] · [[Character Lore/Campaign One/Shops and keepers|Shops and keepers]]
+[[Kingdoms/Braewood/Village/Adaham|Adaham town guide]] · [[Character Lore/People and Places/Shops and keepers|Shops and keepers]]
 
 <details class="market">
 <summary>Tideglass Jewelers</summary>

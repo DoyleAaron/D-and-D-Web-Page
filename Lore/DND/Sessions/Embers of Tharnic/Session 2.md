@@ -2,7 +2,7 @@
 
 **Embers of Tharnic · Session 2**
 
-Alan nearly talked Eudo Pask and the troops into leaving. He tried *Suggestion* twice. Both attempts failed. In the ensuing fight Torvun came close to falling. The party defeated the force and killed Eudo.
+[[Character Lore/Player Characters/Alan (Jack)|Alan]] nearly talked Eudo Pask and the troops into leaving. He tried *Suggestion* twice. Both attempts failed. In the ensuing fight [[Character Lore/Player Characters/Torvun|Torvun]] came close to falling. The party defeated the force and killed Eudo.
 
 ## The bard's trail
 

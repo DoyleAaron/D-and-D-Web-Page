@@ -33,11 +33,11 @@ The party made strong progress through the central and eastern parts of the vaul
 
 The dungeon included undead and construct threats, including:
 
-- A gargoyle.
+- [[Character Lore/Beasts & Creatures/Vault gargoyles|A gargoyle]].
 - Weeping angels.
 - The Amethyst Golem.
-- Skeletons.
-- Ghouls.
+- [[Character Lore/Beasts & Creatures/Vault skeletons|Skeletons]].
+- [[Character Lore/Beasts & Creatures/Vault ghouls|Ghouls]].
 
 These encounters made the vault feel less like an abandoned ruin and more like a guarded structure still reacting to intruders.
 

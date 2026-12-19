@@ -8,6 +8,7 @@
 | **Race** | Human |
 | **Role** | Sailor and Battle Master |
 | **Affiliation** | Independent cargo captain; old friend of Captain Kirk |
+| **Faith** | [[General Lore of Dayner/Religion/Gods of Dayner/Tyr|Tyr]] · Respects Tyr in the Braewood military tradition. |
 
 ---
 
@@ -23,4 +24,4 @@ Harlan was one of the captains available to support the party's lake operation a
 
 Harlan calls Captain Kirk "old barnacle" and treats their long friendship as both a burden and an obligation he would never abandon.
 
-[[Character Lore/Campaign One/The lake expedition|Ships and allies]] · [[Sessions/Notes/Session 24 Notes|Session 24]] · [[Character Lore/Beasts & Creatures/The Spehlina|Fate of the last guardian]]
+[[Character Lore/People and Places/The lake expedition|Ships and allies]] · [[Sessions/Notes/Session 24 Notes|Session 24]] · [[Character Lore/Beasts & Creatures/The Spehlina|Fate of the last guardian]]

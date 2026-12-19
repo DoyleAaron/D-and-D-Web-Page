@@ -6,7 +6,7 @@
 |---|---|
 | **Race** | Human |
 | **Role** | Tempest cleric and pilgrim healer |
-| **Faith** | Bahamut |
+| **Faith** | [[General Lore of Dayner/Religion/Gods of Dayner/Bahamut|Bahamut]] |
 
 ---
 
@@ -24,4 +24,4 @@ Her command of water, lightning, radiant magic, and resurrection made her one of
 
 > "If there is a way to save the creature rather than kill it, we take it."
 
-[[Character Lore/Campaign One/The lake expedition|Ships and allies]] · [[Sessions/Notes/Session 24 Notes|Session 24]] · [[Character Lore/Beasts & Creatures/The Spehlina|Fate of the last guardian]]
+[[Character Lore/People and Places/The lake expedition|Ships and allies]] · [[Sessions/Notes/Session 24 Notes|Session 24]] · [[Character Lore/Beasts & Creatures/The Spehlina|Fate of the last guardian]]

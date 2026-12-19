@@ -29,7 +29,7 @@ The building blew up during the job. Varin saved Rekka Redtooth. The session lea
 - **Halden Cosse** inherited the wardenship at Resross and oversees prisoners and supplies. **Vessa Dorn** keeps the shrine near the town centre.
 - **Liriel Osse** has kept Sable's birth, death and lineage records for about 340 years. She has silver-white hair, pale grey eyes and remembers Amdir's birth.
 
-[[Character Lore/Campaign One/Shops and keepers|Shops and keepers]] · [[Character Lore/Campaign One/Rimduff and the Wavecutter|Rimduff and the Wavecutter]] · [[Character Lore/Campaign One/The lake expedition|The lake expedition]]
+[[Character Lore/People and Places/Shops and keepers|Shops and keepers]] · [[Character Lore/People and Places/Rimduff and the Wavecutter|Rimduff and the Wavecutter]] · [[Character Lore/People and Places/The lake expedition|The lake expedition]]
 
 ## Chapter staff
 

@@ -41,4 +41,4 @@ In [[Sessions/Notes/Session 25 Notes|Session 25]] the party and their allies kil
 
 The blast had been felt at the docks. The survivors returned to a shaken harbour and claimed the **10,000 gp** reward in [[Sessions/Notes/Session 26 Notes|Session 26]]. The [[Calendar/1225-03-14|March 14 entry]] records the payment and the subsequent approach by Islefield. The battle itself is recorded within the preceding week.
 
-[[General Lore of Dayner/Religion/Gods of Dayner/Bahamut|Bahamut]] · [[Character Lore/Campaign One/The lake expedition|The lake expedition]] · [[General Lore of Dayner/History/Recent History|Recent history]]
+[[General Lore of Dayner/Religion/Gods of Dayner/Bahamut|Bahamut]] · [[Character Lore/People and Places/The lake expedition|The lake expedition]] · [[General Lore of Dayner/History/Recent History|Recent history]]

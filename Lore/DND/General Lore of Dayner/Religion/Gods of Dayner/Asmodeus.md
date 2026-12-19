@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
+| **Divine rank** | 18 · Greater deity (working rank) |
 | **Domains** | Tyranny, contracts, hierarchy, infernal power |
 | **Alignment** | Lawful Evil |
-| **Divine Rank** | 18 - Greater deity (Dayner assignment using D&D's numerical system) |
 | **Symbol** | A red pentagram or ruby-tipped sceptre |
 | **Worship Centres** | Lavalto's infernal circles, hidden cults elsewhere |
 

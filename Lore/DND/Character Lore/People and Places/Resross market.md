@@ -4,7 +4,7 @@ The prison town’s shops serve guards, prison staff, workers from the Heights a
 
 These are the market’s listed prices and possible stock. Availability varies. Open a listing for the people, goods and services inside.
 
-[[Kingdoms/Islefield/Town/Resross|Resross town guide]] · [[Character Lore/Campaign One/Shops and keepers|Shops and keepers]]
+[[Kingdoms/Islefield/Town/Resross|Resross town guide]] · [[Character Lore/People and Places/Shops and keepers|Shops and keepers]]
 
 <details class="market">
 <summary>The Iron Tap — Tavern &amp; Inn</summary>

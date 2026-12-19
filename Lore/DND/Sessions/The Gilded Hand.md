@@ -2,6 +2,8 @@
 
 In [[Kingdoms/Kluimont/Town/Sord|Sord]], the Gilded Hand operates behind **Rook & Ledger**. Four recruits became Fantastic 4, competing with twenty other crews. Each started with ten silver pieces, a room, a lockable chest and two meals a day.
 
+[[Character Lore/Player Characters/Bardus (Aaron)|Bardus]] · [[Character Lore/Player Characters/Garbonk|Garbonk]] · [[Character Lore/Player Characters/Hammund|Hammund]] · [[Character Lore/Player Characters/Torvun (Gilded Hand)|Torvun]]
+
 ## The jobs
 
 - [[Sessions/The Gilded Hand/Session 1|1 · The warehouse]] — Jared Bowen, the selection and Dario's tour.

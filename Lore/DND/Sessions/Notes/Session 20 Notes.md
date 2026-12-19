@@ -9,7 +9,7 @@
 
 ## **2. The road from Adaham**
 
-Amdir rode a light brown horse named Friday, Varin a black horse called No Name and Morjor a brown horse named Tree. They came upon [[Character Lore/Modern Characters/Fen Aldwick|Fen Aldwick]], a courier in Islefield livery, pursued by two Pureblood Trackers, two bloodhounds and [[Character Lore/Modern Characters/Brother Tavnen|Brother Tavnen]].
+Amdir rode a light brown horse named [[Character Lore/Beasts & Creatures/The horses of Adaham|Friday]], Varin a black horse called No Name and Morjor a brown horse named Tree. They came upon [[Character Lore/Modern Characters/Fen Aldwick|Fen Aldwick]], a courier in Islefield livery, pursued by two Pureblood Trackers, two bloodhounds and [[Character Lore/Modern Characters/Brother Tavnen|Brother Tavnen]].
 
 The party won. Both trackers and one hound fled. The other hound died. Tavnen fell and escaped in mist. No Name died in the fight.
 

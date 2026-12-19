@@ -8,4 +8,4 @@ Iona was twelve when she saw Captain Kirk kill Admiral Varn Frostwind after his 
 
 She spent fifteen years building the fleet and reputation she needed for revenge. Marina's capture gave her leverage over Kirk. The vendetta came into the open in the Sapphire Strait in [[Sessions/Notes/Session 17 Notes|Session 17]].
 
-[[Character Lore/Modern Characters/First Mate Craw|First Mate Craw]] · [[Character Lore/Campaign One/Rimduff and the Wavecutter|The five ships]]
+[[Character Lore/Modern Characters/First Mate Craw|First Mate Craw]] · [[Character Lore/People and Places/Rimduff and the Wavecutter|The five ships]]
